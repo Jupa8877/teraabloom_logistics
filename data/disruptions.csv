@@ -1,0 +1,2202 @@
+disruption_id,shipment_id,disruption_type,start_date,end_date,impacted_location
+D000001,SH000004,Customs Hold,2023-12-27,2023-12-28,Ethiopia - New Stephanie
+D000002,SH000006,Port Congestion,2024-04-23,2024-04-27,Peru - New Mariotown
+D000003,SH000007,Strike,2024-03-31,2024-04-04,Rwanda - West Natashaport
+D000004,SH000010,Strike,2025-03-19,2025-03-20,Mexico - North John
+D000005,SH000011,Strike,2023-09-11,2023-09-13,Costa Rica - North Jessicaland
+D000006,SH000012,Carrier Delay,2024-07-06,2024-07-07,El Salvador - East Donna
+D000007,SH000015,Carrier Delay,2025-10-06,2025-10-07,Peru - West Allison
+D000008,SH000017,Carrier Delay,2025-07-14,2025-07-15,India - Brandtside
+D000009,SH000019,Carrier Delay,2023-06-22,2023-06-24,Vietnam - Lake Larry
+D000010,SH000027,Weather Delay,2025-09-08,2025-09-09,Guatemala - Samuelhaven
+D000011,SH000028,Strike,2024-05-24,2024-05-25,Vietnam - Martinezbury
+D000012,SH000029,Strike,2025-12-20,2025-12-24,Panama - West Andrewside
+D000013,SH000030,Customs Hold,2024-09-30,2024-10-04,Kenya - New Jeffrey
+D000014,SH000031,Strike,2025-11-19,2025-11-20,Mexico - Lake Crystalbury
+D000015,SH000035,Weather Delay,2023-05-06,2023-05-07,Indonesia - North Micheleland
+D000016,SH000037,Inspection,2023-04-24,2023-04-25,Ethiopia - West Elizabeth
+D000017,SH000042,Port Congestion,2024-08-23,2024-08-24,Colombia - New David
+D000018,SH000044,Documentation Issue,2025-07-02,2025-07-03,Brazil - Sanchezfort
+D000019,SH000045,Strike,2023-01-30,2023-02-02,Burundi - Leeville
+D000020,SH000049,Strike,2025-07-29,2025-07-30,Vietnam - Gomezchester
+D000021,SH000051,Strike,2025-05-21,2025-05-26,Ethiopia - Shieldston
+D000022,SH000052,Documentation Issue,2023-01-23,2023-01-24,Peru - North Richardmouth
+D000023,SH000056,Documentation Issue,2023-07-05,2023-07-06,Rwanda - East Jamesside
+D000024,SH000058,Strike,2025-03-18,2025-03-19,Kenya - Taylorburgh
+D000025,SH000060,Strike,2023-12-12,2023-12-14,Panama - Stevenland
+D000026,SH000062,Strike,2023-12-03,2023-12-05,Costa Rica - Mortonside
+D000027,SH000065,Strike,2023-04-02,2023-04-04,Thailand - North Deniseside
+D000028,SH000066,Inspection,2024-06-20,2024-06-21,Indonesia - North Sarabury
+D000029,SH000068,Port Congestion,2025-11-01,2025-11-03,Colombia - South Todd
+D000030,SH000069,Documentation Issue,2025-10-09,2025-10-10,Costa Rica - Port Richard
+D000031,SH000072,Strike,2023-02-14,2023-02-16,Kenya - East Nicholasfurt
+D000032,SH000073,Carrier Delay,2025-10-16,2025-10-20,Mexico - Saramouth
+D000033,SH000075,Customs Hold,2024-10-03,2024-10-10,Costa Rica - Rodneyside
+D000034,SH000079,Port Congestion,2024-12-26,2025-01-06,Mexico - Mooreport
+D000035,SH000081,Inspection,2024-09-24,2024-09-28,Brazil - North Beth
+D000036,SH000082,Documentation Issue,2024-04-03,2024-04-05,Vietnam - Lake Leeton
+D000037,SH000085,Documentation Issue,2025-01-13,2025-01-14,India - Shawhaven
+D000038,SH000087,Inspection,2024-06-16,2024-06-17,Kenya - North Susan
+D000039,SH000088,Port Congestion,2024-07-26,2024-07-28,Mexico - Port Jacobland
+D000040,SH000090,Inspection,2023-04-07,2023-04-10,Mexico - South David
+D000041,SH000091,Documentation Issue,2023-01-27,2023-01-28,Brazil - New Brooke
+D000042,SH000096,Strike,2023-06-19,2023-06-20,Ethiopia - South Dianeshire
+D000043,SH000099,Customs Hold,2023-04-13,2023-04-18,Burundi - Sarahborough
+D000044,SH000100,Customs Hold,2024-12-09,2024-12-11,Burundi - Johnfurt
+D000045,SH000101,Weather Delay,2025-05-06,2025-05-07,Costa Rica - Lake Debbie
+D000046,SH000104,Inspection,2023-08-06,2023-08-07,Costa Rica - Stewartland
+D000047,SH000106,Customs Hold,2024-01-03,2024-01-07,Mexico - South Christineshire
+D000048,SH000110,Weather Delay,2024-09-28,2024-09-30,India - North Amandahaven
+D000049,SH000111,Customs Hold,2025-11-21,2025-11-23,Indonesia - Davidstad
+D000050,SH000112,Customs Hold,2024-06-07,2024-06-09,Peru - East Mikeburgh
+D000051,SH000115,Strike,2024-12-07,2024-12-08,Peru - Bassport
+D000052,SH000116,Strike,2025-04-21,2025-04-22,Ethiopia - Lake Lisaport
+D000053,SH000117,Port Congestion,2024-07-04,2024-07-09,Costa Rica - East Josephville
+D000054,SH000118,Weather Delay,2024-04-13,2024-04-14,Rwanda - West Juan
+D000055,SH000119,Documentation Issue,2025-01-13,2025-01-16,Ethiopia - Lake Matthew
+D000056,SH000121,Port Congestion,2025-03-02,2025-03-04,Indonesia - Williamview
+D000057,SH000124,Inspection,2023-01-31,2023-02-01,Brazil - North Cynthiaview
+D000058,SH000125,Port Congestion,2023-03-08,2023-03-14,Burundi - North Matthewberg
+D000059,SH000127,Documentation Issue,2025-08-07,2025-08-10,Tanzania - Evanmouth
+D000060,SH000128,Carrier Delay,2025-04-22,2025-04-23,Ethiopia - Hoffmanville
+D000061,SH000129,Carrier Delay,2023-12-07,2023-12-09,Indonesia - Lake Rebeccaside
+D000062,SH000130,Strike,2024-09-22,2024-09-25,Vietnam - Port Mikeside
+D000063,SH000133,Carrier Delay,2023-07-25,2023-07-28,Tanzania - South David
+D000064,SH000136,Carrier Delay,2025-01-10,2025-01-12,Peru - Michaelton
+D000065,SH000139,Carrier Delay,2026-01-26,2026-01-27,Tanzania - Jasonbury
+D000066,SH000140,Documentation Issue,2023-07-23,2023-07-29,Tanzania - West Kimberlychester
+D000067,SH000141,Documentation Issue,2025-06-13,2025-06-14,Mexico - East Michelle
+D000068,SH000142,Weather Delay,2023-09-03,2023-09-05,Ethiopia - South Angel
+D000069,SH000145,Documentation Issue,2025-04-11,2025-04-12,Costa Rica - Kimberlychester
+D000070,SH000146,Documentation Issue,2025-04-23,2025-04-27,Peru - West Erik
+D000071,SH000147,Inspection,2025-02-13,2025-02-14,Indonesia - South Monicafort
+D000072,SH000148,Carrier Delay,2024-10-17,2024-10-21,Colombia - East Lisa
+D000073,SH000149,Customs Hold,2024-03-08,2024-03-13,Indonesia - Baileybury
+D000074,SH000150,Documentation Issue,2024-01-04,2024-01-05,Peru - North Donna
+D000075,SH000153,Weather Delay,2023-06-23,2023-06-24,Costa Rica - Murphyland
+D000076,SH000157,Strike,2025-05-23,2025-05-27,Vietnam - Michaelhaven
+D000077,SH000160,Port Congestion,2023-10-02,2023-10-03,Mexico - Frazierside
+D000078,SH000163,Inspection,2024-12-25,2024-12-26,Indonesia - Sheilaville
+D000079,SH000164,Inspection,2024-01-01,2024-01-04,Colombia - Gregoryview
+D000080,SH000165,Carrier Delay,2025-08-03,2025-08-04,Indonesia - North Candacestad
+D000081,SH000166,Customs Hold,2025-07-02,2025-07-04,Peru - Samuelhaven
+D000082,SH000171,Strike,2023-11-23,2023-11-27,Peru - South Rachelborough
+D000083,SH000172,Documentation Issue,2025-12-28,2025-12-31,Burundi - Bradleychester
+D000084,SH000173,Customs Hold,2023-06-10,2023-06-11,Tanzania - New Saraside
+D000085,SH000175,Weather Delay,2025-12-21,2025-12-24,Mexico - West Ryan
+D000086,SH000176,Inspection,2025-03-29,2025-03-31,Peru - Cindyville
+D000087,SH000183,Strike,2023-07-11,2023-07-12,Burundi - Williamchester
+D000088,SH000190,Port Congestion,2024-07-13,2024-07-20,Mexico - Richardport
+D000089,SH000191,Carrier Delay,2023-06-22,2023-06-28,Ethiopia - East Robert
+D000090,SH000194,Documentation Issue,2023-10-20,2023-10-21,Ethiopia - Byrdburgh
+D000091,SH000195,Carrier Delay,2025-05-14,2025-05-15,Colombia - Richardtown
+D000092,SH000196,Carrier Delay,2024-12-17,2024-12-18,Nicaragua - Justinchester
+D000093,SH000198,Port Congestion,2025-01-02,2025-01-03,Vietnam - Stevenmouth
+D000094,SH000199,Customs Hold,2023-09-24,2023-09-25,Peru - New Thomas
+D000095,SH000201,Weather Delay,2023-04-21,2023-04-22,Costa Rica - Lake Christopher
+D000096,SH000203,Customs Hold,2025-07-29,2025-07-30,Costa Rica - Clarencebury
+D000097,SH000204,Port Congestion,2024-10-18,2024-10-21,Kenya - Jeffreyborough
+D000098,SH000207,Documentation Issue,2023-03-17,2023-03-20,Mexico - North Brandon
+D000099,SH000210,Weather Delay,2025-11-06,2025-11-08,Peru - Carrland
+D000100,SH000211,Documentation Issue,2025-04-08,2025-04-11,Rwanda - Perryshire
+D000101,SH000215,Inspection,2024-11-22,2024-11-23,Mexico - Lake Heather
+D000102,SH000218,Strike,2023-12-06,2023-12-09,Tanzania - Rossberg
+D000103,SH000220,Strike,2024-10-30,2024-10-31,Rwanda - Port Michelleville
+D000104,SH000223,Port Congestion,2025-01-14,2025-01-17,Costa Rica - Robinsonhaven
+D000105,SH000224,Customs Hold,2024-08-07,2024-08-09,Brazil - Williamsbury
+D000106,SH000225,Customs Hold,2023-05-23,2023-05-24,Vietnam - South Dennismouth
+D000107,SH000228,Inspection,2024-01-14,2024-01-16,Burundi - Stephaniemouth
+D000108,SH000232,Customs Hold,2024-02-23,2024-02-27,Mexico - Rivasside
+D000109,SH000234,Weather Delay,2024-10-04,2024-10-08,Burundi - Merrittfort
+D000110,SH000236,Port Congestion,2025-02-05,2025-02-06,Peru - Greenbury
+D000111,SH000238,Customs Hold,2025-12-23,2025-12-25,El Salvador - Katiehaven
+D000112,SH000239,Documentation Issue,2023-11-28,2023-11-30,Brazil - Simsview
+D000113,SH000241,Weather Delay,2023-03-14,2023-03-15,Rwanda - Jonesport
+D000114,SH000242,Strike,2023-06-12,2023-06-13,Vietnam - West Matthew
+D000115,SH000243,Inspection,2025-06-06,2025-06-09,Ethiopia - East Edwardfurt
+D000116,SH000244,Strike,2023-12-16,2023-12-17,Kenya - Lake Jason
+D000117,SH000248,Inspection,2023-11-09,2023-11-11,Rwanda - Russellside
+D000118,SH000250,Documentation Issue,2024-01-22,2024-01-23,Kenya - Perryborough
+D000119,SH000252,Documentation Issue,2024-05-21,2024-05-22,Peru - Priceshire
+D000120,SH000256,Inspection,2024-09-22,2024-09-23,Costa Rica - Port Nicoleshire
+D000121,SH000258,Strike,2025-03-17,2025-03-19,Ethiopia - Woodsstad
+D000122,SH000259,Inspection,2025-09-12,2025-09-13,Peru - Karenchester
+D000123,SH000261,Port Congestion,2024-02-20,2024-02-22,Nicaragua - South Jeffrey
+D000124,SH000263,Inspection,2025-11-07,2025-11-09,Thailand - Tuckerfurt
+D000125,SH000264,Customs Hold,2023-05-02,2023-05-03,Colombia - Elizabethfurt
+D000126,SH000267,Customs Hold,2023-03-20,2023-03-22,Indonesia - Port Tanner
+D000127,SH000271,Carrier Delay,2025-12-02,2025-12-04,Indonesia - New Amanda
+D000128,SH000273,Inspection,2024-01-25,2024-01-26,Kenya - Vargastown
+D000129,SH000274,Carrier Delay,2025-04-09,2025-04-12,Brazil - Lake Roymouth
+D000130,SH000279,Port Congestion,2025-03-08,2025-03-10,Ethiopia - North Jorge
+D000131,SH000280,Carrier Delay,2025-07-27,2025-07-28,Ethiopia - Jasonmouth
+D000132,SH000282,Carrier Delay,2023-02-06,2023-02-08,Panama - Kathleenfurt
+D000133,SH000283,Customs Hold,2023-12-29,2024-01-01,Ethiopia - Karenchester
+D000134,SH000284,Strike,2025-06-30,2025-07-03,Costa Rica - Maryfort
+D000135,SH000286,Customs Hold,2025-03-07,2025-03-08,Burundi - Lake Amberstad
+D000136,SH000291,Documentation Issue,2023-06-21,2023-06-22,Peru - Lake Casey
+D000137,SH000294,Carrier Delay,2024-12-03,2024-12-05,Rwanda - Port Anthonybury
+D000138,SH000297,Weather Delay,2025-01-14,2025-01-15,Tanzania - Port Andrew
+D000139,SH000298,Customs Hold,2023-03-23,2023-03-25,Vietnam - East David
+D000140,SH000303,Customs Hold,2025-01-17,2025-01-18,Tanzania - New Staciemouth
+D000141,SH000309,Inspection,2025-08-23,2025-08-25,Tanzania - Katieburgh
+D000142,SH000311,Inspection,2024-06-13,2024-06-14,Costa Rica - Port Loriport
+D000143,SH000312,Strike,2023-10-01,2023-10-02,Indonesia - New Anthonyport
+D000144,SH000313,Port Congestion,2025-06-14,2025-06-15,Burundi - Sandersborough
+D000145,SH000314,Inspection,2023-12-23,2023-12-24,Nicaragua - New Hannahbury
+D000146,SH000317,Port Congestion,2025-05-20,2025-05-21,Ethiopia - Lake Kendraville
+D000147,SH000321,Documentation Issue,2023-05-12,2023-05-16,Indonesia - West Amandastad
+D000148,SH000323,Strike,2023-08-05,2023-08-07,Ethiopia - New Deborahtown
+D000149,SH000324,Port Congestion,2024-05-17,2024-05-20,Mexico - Shortville
+D000150,SH000326,Inspection,2025-03-07,2025-03-08,Nicaragua - Yumouth
+D000151,SH000330,Weather Delay,2024-06-11,2024-06-19,Ethiopia - South Gregory
+D000152,SH000331,Inspection,2024-09-19,2024-09-20,Burundi - Christinaside
+D000153,SH000332,Port Congestion,2024-06-18,2024-06-23,Tanzania - Marshallshire
+D000154,SH000337,Weather Delay,2025-03-31,2025-04-02,Costa Rica - Marcusbury
+D000155,SH000339,Port Congestion,2023-11-01,2023-11-04,Rwanda - West Nicolebury
+D000156,SH000340,Inspection,2023-12-17,2023-12-21,Costa Rica - Hudsonfurt
+D000157,SH000341,Port Congestion,2025-06-17,2025-06-20,Kenya - Anthonymouth
+D000158,SH000342,Carrier Delay,2023-05-04,2023-05-06,El Salvador - South Jason
+D000159,SH000344,Port Congestion,2023-11-19,2023-11-20,Brazil - Matthewview
+D000160,SH000350,Customs Hold,2025-05-28,2025-05-29,Mexico - New Stacyland
+D000161,SH000351,Inspection,2026-01-05,2026-01-10,Vietnam - Lake Richard
+D000162,SH000355,Strike,2025-07-29,2025-07-31,Burundi - Lake Thomas
+D000163,SH000357,Customs Hold,2024-09-16,2024-09-17,Peru - Westtown
+D000164,SH000358,Inspection,2023-08-05,2023-08-09,Vietnam - West Jeffreybury
+D000165,SH000359,Weather Delay,2025-04-21,2025-04-23,Mexico - Elizabethstad
+D000166,SH000369,Strike,2024-01-23,2024-01-24,Kenya - Transtad
+D000167,SH000371,Documentation Issue,2024-10-25,2024-10-30,Vietnam - Barajasside
+D000168,SH000372,Inspection,2023-01-25,2023-01-27,Mexico - Michaelmouth
+D000169,SH000374,Customs Hold,2023-06-07,2023-06-11,Costa Rica - Kristopherbury
+D000170,SH000375,Inspection,2025-07-04,2025-07-06,Vietnam - Lake Jamesville
+D000171,SH000377,Customs Hold,2024-01-22,2024-01-23,Vietnam - East Javier
+D000172,SH000378,Weather Delay,2023-08-18,2023-08-19,Peru - Hillshire
+D000173,SH000381,Inspection,2025-10-07,2025-10-09,Thailand - Tinaborough
+D000174,SH000382,Documentation Issue,2023-04-06,2023-04-08,Ethiopia - Jeremyburgh
+D000175,SH000383,Weather Delay,2024-01-01,2024-01-02,Vietnam - Alexisside
+D000176,SH000384,Customs Hold,2025-06-24,2025-06-25,Vietnam - West Brandon
+D000177,SH000387,Port Congestion,2023-07-17,2023-07-19,Peru - New Kellyberg
+D000178,SH000391,Documentation Issue,2024-12-21,2024-12-26,Peru - Garciatown
+D000179,SH000393,Customs Hold,2023-06-18,2023-06-21,Guatemala - Taylormouth
+D000180,SH000395,Inspection,2023-04-07,2023-04-13,Nicaragua - Jackton
+D000181,SH000399,Strike,2025-03-09,2025-03-12,Mexico - Shelleyfort
+D000182,SH000402,Weather Delay,2023-10-24,2023-10-27,Ethiopia - Port Cameronfort
+D000183,SH000403,Inspection,2024-02-25,2024-02-28,Tanzania - New Crystalton
+D000184,SH000404,Customs Hold,2023-12-18,2023-12-21,Tanzania - East Lisa
+D000185,SH000409,Weather Delay,2024-04-13,2024-04-16,Costa Rica - Christopherbury
+D000186,SH000411,Documentation Issue,2024-08-09,2024-08-12,Ethiopia - New Kathybury
+D000187,SH000413,Port Congestion,2025-10-11,2025-10-14,Rwanda - Hayesmouth
+D000188,SH000415,Strike,2023-03-24,2023-03-25,India - Michellechester
+D000189,SH000416,Port Congestion,2024-02-14,2024-02-15,Ethiopia - Ashleyton
+D000190,SH000417,Inspection,2024-01-05,2024-01-08,Costa Rica - Port Jaredborough
+D000191,SH000420,Weather Delay,2023-06-12,2023-06-14,Indonesia - Donnaburgh
+D000192,SH000424,Customs Hold,2025-03-14,2025-03-15,Ethiopia - East Andrea
+D000193,SH000425,Port Congestion,2026-01-09,2026-01-10,Indonesia - North Ricky
+D000194,SH000428,Strike,2024-04-15,2024-04-16,India - Carterbury
+D000195,SH000432,Customs Hold,2024-01-06,2024-01-09,Ethiopia - Jasminemouth
+D000196,SH000437,Strike,2024-10-15,2024-10-16,El Salvador - Lake Jesusview
+D000197,SH000438,Inspection,2024-01-18,2024-01-20,Indonesia - South Danny
+D000198,SH000443,Customs Hold,2023-06-01,2023-06-03,Kenya - Lake Edward
+D000199,SH000448,Carrier Delay,2024-10-31,2024-11-03,Burundi - Margaretland
+D000200,SH000449,Strike,2023-01-25,2023-01-26,Peru - East Laurashire
+D000201,SH000450,Documentation Issue,2025-08-06,2025-08-07,Kenya - Scottmouth
+D000202,SH000451,Inspection,2025-01-29,2025-01-30,Mexico - Hollyview
+D000203,SH000452,Strike,2024-09-06,2024-09-09,Mexico - Kimton
+D000204,SH000455,Inspection,2025-11-24,2025-11-26,Indonesia - Navarroview
+D000205,SH000456,Port Congestion,2024-01-29,2024-01-31,Tanzania - North Jeremyshire
+D000206,SH000459,Strike,2024-04-13,2024-04-15,Burundi - Port Emilyview
+D000207,SH000460,Strike,2024-01-27,2024-01-29,Rwanda - Port Katelynfort
+D000208,SH000465,Strike,2023-05-08,2023-05-09,Kenya - Moonburgh
+D000209,SH000466,Customs Hold,2024-06-19,2024-06-20,Brazil - Waltersfort
+D000210,SH000467,Carrier Delay,2024-01-10,2024-01-11,Ethiopia - South Michaelmouth
+D000211,SH000468,Weather Delay,2024-06-15,2024-06-18,Panama - Elizabethburgh
+D000212,SH000470,Customs Hold,2024-01-28,2024-01-31,Peru - Robertfort
+D000213,SH000473,Carrier Delay,2024-10-30,2024-11-01,Nicaragua - Elainefurt
+D000214,SH000476,Inspection,2024-04-01,2024-04-02,Kenya - South Christopherview
+D000215,SH000479,Weather Delay,2025-04-01,2025-04-05,Vietnam - Darrellfurt
+D000216,SH000480,Port Congestion,2023-05-20,2023-05-22,Panama - Lake Mollymouth
+D000217,SH000481,Documentation Issue,2023-07-19,2023-07-20,Colombia - Brownhaven
+D000218,SH000482,Inspection,2024-09-17,2024-09-18,Costa Rica - Cindyfort
+D000219,SH000484,Carrier Delay,2024-03-18,2024-03-22,Mexico - Wolfborough
+D000220,SH000485,Documentation Issue,2024-06-27,2024-06-28,Vietnam - Andreaport
+D000221,SH000487,Strike,2024-05-04,2024-05-06,Peru - Gilmorefort
+D000222,SH000489,Strike,2023-01-31,2023-02-01,Tanzania - North Teresabury
+D000223,SH000490,Strike,2024-11-24,2024-11-25,Nicaragua - West Andrea
+D000224,SH000491,Weather Delay,2023-07-09,2023-07-11,Rwanda - Davisville
+D000225,SH000493,Strike,2024-07-02,2024-07-04,Kenya - Valentineberg
+D000226,SH000494,Customs Hold,2024-09-17,2024-09-19,Ethiopia - Cantuport
+D000227,SH000498,Carrier Delay,2024-11-17,2024-11-18,Vietnam - Robertfort
+D000228,SH000500,Customs Hold,2025-12-21,2025-12-24,Ethiopia - Sanchezside
+D000229,SH000506,Carrier Delay,2024-01-15,2024-01-17,Rwanda - South James
+D000230,SH000507,Strike,2024-11-21,2024-11-26,Mexico - Port Chad
+D000231,SH000508,Carrier Delay,2025-05-27,2025-05-29,Brazil - Morganhaven
+D000232,SH000509,Strike,2023-09-08,2023-09-13,Costa Rica - Loriport
+D000233,SH000512,Carrier Delay,2024-08-18,2024-08-19,Mexico - Maryshire
+D000234,SH000516,Customs Hold,2025-01-07,2025-01-10,Colombia - Grimesmouth
+D000235,SH000517,Documentation Issue,2023-08-07,2023-08-09,Nicaragua - Reedside
+D000236,SH000518,Customs Hold,2023-01-19,2023-01-21,Peru - Gibsonmouth
+D000237,SH000519,Carrier Delay,2025-02-27,2025-02-28,Ethiopia - Lake John
+D000238,SH000520,Port Congestion,2023-05-19,2023-05-20,Vietnam - Hallchester
+D000239,SH000523,Inspection,2025-04-19,2025-04-20,Panama - West Juliefurt
+D000240,SH000525,Port Congestion,2024-07-07,2024-07-09,Ethiopia - Mcneilberg
+D000241,SH000527,Inspection,2024-12-21,2024-12-24,Nicaragua - Hannaberg
+D000242,SH000529,Strike,2024-10-27,2024-10-28,Rwanda - Mollymouth
+D000243,SH000534,Inspection,2025-11-26,2025-11-28,El Salvador - New Reneetown
+D000244,SH000537,Strike,2024-04-26,2024-04-27,Mexico - South Monica
+D000245,SH000538,Carrier Delay,2023-11-28,2023-11-30,Kenya - North Terrance
+D000246,SH000539,Weather Delay,2026-01-10,2026-01-12,Burundi - Matthewfurt
+D000247,SH000541,Customs Hold,2025-01-23,2025-01-24,Brazil - Port Markside
+D000248,SH000549,Inspection,2025-03-31,2025-04-01,Rwanda - Finleyfort
+D000249,SH000555,Documentation Issue,2025-12-25,2025-12-27,Mexico - New Caseyport
+D000250,SH000556,Inspection,2025-03-10,2025-03-12,Vietnam - Lake Christopher
+D000251,SH000557,Customs Hold,2024-08-17,2024-08-18,Indonesia - Port Cynthiaville
+D000252,SH000564,Carrier Delay,2025-04-02,2025-04-03,Brazil - Jacksonport
+D000253,SH000565,Strike,2026-01-07,2026-01-09,Vietnam - North Markton
+D000254,SH000566,Weather Delay,2024-04-15,2024-04-16,Peru - Michaelchester
+D000255,SH000567,Customs Hold,2025-04-14,2025-04-15,Tanzania - East Amanda
+D000256,SH000568,Weather Delay,2025-02-25,2025-02-28,Ethiopia - East Gregory
+D000257,SH000569,Inspection,2023-05-20,2023-05-22,Peru - Harveybury
+D000258,SH000573,Carrier Delay,2023-05-28,2023-05-30,Guatemala - Durhamberg
+D000259,SH000574,Weather Delay,2025-03-27,2025-03-29,Indonesia - South Dana
+D000260,SH000576,Weather Delay,2023-08-07,2023-08-08,Tanzania - Scotttown
+D000261,SH000577,Carrier Delay,2025-10-22,2025-10-24,Indonesia - Santanaside
+D000262,SH000578,Documentation Issue,2024-07-06,2024-07-08,Tanzania - North Scott
+D000263,SH000579,Carrier Delay,2023-07-12,2023-07-15,Thailand - Vanessaport
+D000264,SH000580,Strike,2024-07-10,2024-07-12,Peru - Vaughnmouth
+D000265,SH000581,Strike,2024-05-01,2024-05-05,El Salvador - Jamesfurt
+D000266,SH000583,Documentation Issue,2023-12-28,2023-12-29,Burundi - Rodriguezfurt
+D000267,SH000584,Documentation Issue,2025-01-20,2025-01-23,Ethiopia - Baileyport
+D000268,SH000586,Weather Delay,2025-01-21,2025-01-26,Brazil - Port Dominiqueview
+D000269,SH000587,Inspection,2025-12-11,2025-12-12,El Salvador - New Michelleton
+D000270,SH000588,Port Congestion,2024-08-22,2024-08-25,India - Wallport
+D000271,SH000589,Documentation Issue,2023-11-23,2023-11-25,Peru - New Laurie
+D000272,SH000590,Carrier Delay,2024-04-12,2024-04-15,Colombia - Lake James
+D000273,SH000592,Strike,2025-01-10,2025-01-13,Mexico - Ericaberg
+D000274,SH000593,Customs Hold,2025-03-31,2025-04-02,Indonesia - Lake Debbieport
+D000275,SH000595,Documentation Issue,2024-08-27,2024-08-28,Peru - Johnsonstad
+D000276,SH000602,Documentation Issue,2025-11-23,2025-11-26,Nicaragua - North Renee
+D000277,SH000603,Port Congestion,2023-11-10,2023-11-13,Mexico - Julieburgh
+D000278,SH000606,Weather Delay,2025-10-11,2025-10-13,Brazil - East Kristin
+D000279,SH000607,Port Congestion,2025-01-05,2025-01-06,Rwanda - Alyssaview
+D000280,SH000609,Carrier Delay,2023-12-21,2023-12-24,Indonesia - West Robin
+D000281,SH000610,Customs Hold,2024-05-02,2024-05-05,Brazil - Coffeyport
+D000282,SH000611,Carrier Delay,2024-03-20,2024-03-26,Vietnam - Lindamouth
+D000283,SH000612,Weather Delay,2023-10-22,2023-10-23,Peru - East Karenbury
+D000284,SH000614,Carrier Delay,2024-10-22,2024-10-24,Indonesia - Coffeyside
+D000285,SH000615,Weather Delay,2024-07-13,2024-07-15,Peru - Christopherfurt
+D000286,SH000619,Port Congestion,2025-08-26,2025-08-29,Kenya - West Amandamouth
+D000287,SH000621,Weather Delay,2026-01-02,2026-01-04,Panama - Emilyview
+D000288,SH000622,Weather Delay,2024-02-17,2024-02-18,Brazil - Carsonstad
+D000289,SH000623,Strike,2025-12-18,2025-12-22,Peru - Lake Jesustown
+D000290,SH000630,Strike,2025-11-10,2025-11-11,Brazil - Rosebury
+D000291,SH000632,Carrier Delay,2024-03-13,2024-03-15,Peru - Lake Madisonport
+D000292,SH000633,Port Congestion,2024-09-23,2024-09-25,Colombia - Wilsonton
+D000293,SH000636,Port Congestion,2025-11-23,2025-11-28,Guatemala - West Wendyville
+D000294,SH000637,Carrier Delay,2025-06-12,2025-06-13,Vietnam - East Paigeberg
+D000295,SH000639,Documentation Issue,2024-03-01,2024-03-02,Rwanda - Chavezside
+D000296,SH000641,Strike,2024-06-25,2024-06-27,Vietnam - Matthewsberg
+D000297,SH000643,Port Congestion,2023-11-25,2023-11-28,Peru - Penafort
+D000298,SH000646,Documentation Issue,2025-03-25,2025-03-30,Vietnam - Crosbyview
+D000299,SH000648,Customs Hold,2025-02-18,2025-02-19,El Salvador - Lake Mitchellmouth
+D000300,SH000650,Weather Delay,2025-12-24,2025-12-25,Brazil - Sampsonstad
+D000301,SH000656,Inspection,2024-12-23,2024-12-26,Rwanda - Lake Michaelstad
+D000302,SH000657,Weather Delay,2025-07-12,2025-07-14,Peru - South Joshuaville
+D000303,SH000658,Strike,2025-08-22,2025-08-24,Peru - Davisborough
+D000304,SH000660,Carrier Delay,2025-01-21,2025-01-22,Peru - North Kristinbury
+D000305,SH000663,Inspection,2025-03-06,2025-03-10,Panama - Port Anne
+D000306,SH000665,Weather Delay,2025-09-07,2025-09-10,Vietnam - Port Kathyborough
+D000307,SH000666,Inspection,2025-03-17,2025-03-21,Vietnam - Port Molly
+D000308,SH000667,Port Congestion,2023-01-26,2023-01-27,Brazil - Kimtown
+D000309,SH000669,Carrier Delay,2023-01-28,2023-01-30,Panama - Micheleberg
+D000310,SH000676,Weather Delay,2023-03-17,2023-03-18,Guatemala - New John
+D000311,SH000677,Weather Delay,2025-11-24,2025-11-27,Kenya - North Donna
+D000312,SH000678,Port Congestion,2024-10-09,2024-10-12,Costa Rica - East Alexisbury
+D000313,SH000680,Weather Delay,2024-07-13,2024-07-16,India - Alfredview
+D000314,SH000689,Strike,2024-08-10,2024-08-12,Brazil - East Judyhaven
+D000315,SH000691,Documentation Issue,2024-10-17,2024-10-18,Peru - Lake Brycemouth
+D000316,SH000692,Carrier Delay,2025-01-11,2025-01-15,Mexico - Williamville
+D000317,SH000693,Carrier Delay,2024-05-07,2024-05-08,Indonesia - Gordonton
+D000318,SH000694,Documentation Issue,2024-02-08,2024-02-10,Ethiopia - Stephentown
+D000319,SH000695,Documentation Issue,2024-08-01,2024-08-03,Burundi - South Melaniechester
+D000320,SH000696,Customs Hold,2024-12-13,2024-12-14,Ethiopia - South Jennifermouth
+D000321,SH000697,Weather Delay,2025-12-16,2025-12-17,Vietnam - North Marcberg
+D000322,SH000698,Strike,2023-06-14,2023-06-15,Mexico - East Joshuashire
+D000323,SH000699,Strike,2023-01-14,2023-01-15,Burundi - Oscarhaven
+D000324,SH000700,Strike,2025-10-27,2025-10-29,Rwanda - Shawnchester
+D000325,SH000703,Strike,2024-01-30,2024-01-31,Ethiopia - Port Jacquelineside
+D000326,SH000704,Carrier Delay,2025-02-09,2025-02-10,Ethiopia - South Shannon
+D000327,SH000706,Strike,2023-03-03,2023-03-04,Ethiopia - South Matthew
+D000328,SH000707,Strike,2026-01-05,2026-01-06,Vietnam - Rossville
+D000329,SH000709,Weather Delay,2023-02-16,2023-02-18,Ethiopia - Ronaldview
+D000330,SH000714,Strike,2023-12-14,2023-12-16,Rwanda - Stephaniefort
+D000331,SH000716,Weather Delay,2025-05-22,2025-05-23,Vietnam - North Marieland
+D000332,SH000717,Port Congestion,2024-10-20,2024-10-21,Thailand - Davisstad
+D000333,SH000720,Carrier Delay,2025-11-22,2025-11-25,Kenya - New Brian
+D000334,SH000721,Strike,2024-11-06,2024-11-11,Panama - Elizabethchester
+D000335,SH000733,Weather Delay,2026-01-13,2026-01-14,Indonesia - Morganchester
+D000336,SH000734,Inspection,2024-12-20,2024-12-22,India - West Carolinestad
+D000337,SH000736,Strike,2023-05-31,2023-06-02,Vietnam - New Williamberg
+D000338,SH000738,Customs Hold,2023-07-10,2023-07-11,Tanzania - Walkerville
+D000339,SH000739,Customs Hold,2025-10-31,2025-11-04,Peru - Meganstad
+D000340,SH000740,Inspection,2025-10-03,2025-10-08,Indonesia - Port Joshuabury
+D000341,SH000744,Strike,2024-12-10,2024-12-12,Tanzania - Bruceside
+D000342,SH000745,Port Congestion,2023-04-06,2023-04-07,Burundi - New Sarahview
+D000343,SH000749,Weather Delay,2023-09-23,2023-09-26,Brazil - East Joshuaport
+D000344,SH000750,Inspection,2024-02-22,2024-02-24,Mexico - Michaelburgh
+D000345,SH000751,Carrier Delay,2025-07-11,2025-07-13,El Salvador - New Diane
+D000346,SH000753,Documentation Issue,2024-12-31,2025-01-05,Brazil - East Joycetown
+D000347,SH000755,Carrier Delay,2023-11-08,2023-11-10,Mexico - Lake Alyssafurt
+D000348,SH000756,Carrier Delay,2025-03-26,2025-04-01,Indonesia - Chavezburgh
+D000349,SH000757,Port Congestion,2023-10-25,2023-10-27,Costa Rica - Larrymouth
+D000350,SH000758,Documentation Issue,2025-10-29,2025-10-31,Brazil - North Ericton
+D000351,SH000763,Weather Delay,2023-05-21,2023-05-22,Thailand - West Scottchester
+D000352,SH000766,Customs Hold,2026-01-01,2026-01-03,Vietnam - Lawsonchester
+D000353,SH000767,Inspection,2024-02-06,2024-02-08,Costa Rica - Jasonhaven
+D000354,SH000774,Carrier Delay,2024-01-29,2024-01-30,Nicaragua - West Russellport
+D000355,SH000775,Customs Hold,2024-06-08,2024-06-11,Colombia - Roseport
+D000356,SH000776,Documentation Issue,2024-08-09,2024-08-12,Panama - East Randallton
+D000357,SH000782,Customs Hold,2025-04-06,2025-04-08,Rwanda - East Kevinborough
+D000358,SH000786,Port Congestion,2023-10-11,2023-10-14,Costa Rica - Port Jonathan
+D000359,SH000788,Carrier Delay,2024-02-24,2024-03-01,Guatemala - Davidfort
+D000360,SH000794,Customs Hold,2024-12-31,2025-01-01,Indonesia - Thompsonfurt
+D000361,SH000795,Customs Hold,2024-06-05,2024-06-07,Nicaragua - New Angelica
+D000362,SH000797,Weather Delay,2023-02-23,2023-02-26,Panama - Charleston
+D000363,SH000800,Inspection,2024-07-05,2024-07-09,El Salvador - Smithland
+D000364,SH000802,Documentation Issue,2024-09-25,2024-09-29,Burundi - Barbarashire
+D000365,SH000803,Documentation Issue,2024-02-17,2024-02-20,Indonesia - Mckinneychester
+D000366,SH000807,Weather Delay,2025-01-09,2025-01-12,Kenya - Dariustown
+D000367,SH000810,Weather Delay,2025-05-17,2025-05-20,India - Georgemouth
+D000368,SH000812,Customs Hold,2023-09-30,2023-10-02,Tanzania - Christopherville
+D000369,SH000815,Strike,2023-11-24,2023-11-26,Ethiopia - South Brianna
+D000370,SH000818,Documentation Issue,2024-09-24,2024-09-27,Ethiopia - South Monicamouth
+D000371,SH000819,Documentation Issue,2023-04-05,2023-04-07,Vietnam - West Kimberly
+D000372,SH000820,Strike,2023-08-11,2023-08-12,Brazil - New Cynthiahaven
+D000373,SH000821,Documentation Issue,2024-11-21,2024-11-25,Peru - Port Michael
+D000374,SH000822,Inspection,2024-04-06,2024-04-07,Indonesia - East Curtis
+D000375,SH000825,Customs Hold,2025-04-02,2025-04-03,Peru - Jamesberg
+D000376,SH000826,Port Congestion,2023-08-02,2023-08-04,Indonesia - East Stephaniefort
+D000377,SH000828,Inspection,2025-11-06,2025-11-07,Colombia - Webstershire
+D000378,SH000830,Strike,2023-04-12,2023-04-13,Indonesia - Maldonadoshire
+D000379,SH000834,Carrier Delay,2024-06-30,2024-07-01,Indonesia - Michellemouth
+D000380,SH000836,Customs Hold,2023-07-19,2023-07-23,Nicaragua - South Carlos
+D000381,SH000838,Inspection,2025-12-15,2025-12-17,Kenya - Welchview
+D000382,SH000843,Port Congestion,2025-12-20,2025-12-21,Costa Rica - West Williamport
+D000383,SH000844,Port Congestion,2023-03-09,2023-03-12,Costa Rica - Hayeston
+D000384,SH000846,Customs Hold,2024-11-11,2024-11-12,Guatemala - Marieland
+D000385,SH000847,Documentation Issue,2024-04-12,2024-04-14,Thailand - New Brookefurt
+D000386,SH000852,Customs Hold,2025-06-15,2025-06-16,Costa Rica - Carpenterton
+D000387,SH000854,Weather Delay,2023-10-25,2023-10-27,Indonesia - Stoutshire
+D000388,SH000857,Documentation Issue,2024-02-17,2024-02-21,Thailand - West Cassidy
+D000389,SH000859,Documentation Issue,2025-06-28,2025-06-29,Ethiopia - North Shannon
+D000390,SH000860,Customs Hold,2025-10-13,2025-10-15,Ethiopia - Toniland
+D000391,SH000861,Customs Hold,2023-02-15,2023-02-17,Kenya - North John
+D000392,SH000862,Strike,2024-12-19,2024-12-21,Indonesia - Ritterhaven
+D000393,SH000863,Inspection,2025-07-19,2025-07-21,Brazil - West Nathan
+D000394,SH000864,Carrier Delay,2025-03-25,2025-03-26,Peru - Paulmouth
+D000395,SH000866,Strike,2024-05-19,2024-05-20,Rwanda - Port Crystalmouth
+D000396,SH000868,Inspection,2024-09-12,2024-09-17,Indonesia - West Codyfurt
+D000397,SH000869,Strike,2025-09-05,2025-09-06,Mexico - Johnathanberg
+D000398,SH000870,Documentation Issue,2025-01-31,2025-02-01,Brazil - Christopherberg
+D000399,SH000880,Customs Hold,2025-05-19,2025-05-20,Colombia - Kylefurt
+D000400,SH000882,Strike,2025-06-27,2025-06-29,Mexico - New Jeanne
+D000401,SH000889,Carrier Delay,2023-10-21,2023-10-23,Thailand - West Angelicamouth
+D000402,SH000895,Weather Delay,2023-11-30,2023-12-02,Vietnam - Lake Jacqueline
+D000403,SH000900,Customs Hold,2025-10-05,2025-10-07,Rwanda - Lake Ellenhaven
+D000404,SH000902,Port Congestion,2025-05-12,2025-05-15,Ethiopia - Andrewport
+D000405,SH000912,Documentation Issue,2023-03-09,2023-03-11,Tanzania - East Matthew
+D000406,SH000913,Documentation Issue,2025-07-18,2025-07-19,Mexico - Leeberg
+D000407,SH000919,Customs Hold,2024-06-16,2024-06-17,India - North Kenneth
+D000408,SH000920,Documentation Issue,2023-02-02,2023-02-05,Colombia - New Kellihaven
+D000409,SH000925,Customs Hold,2023-02-20,2023-02-23,Indonesia - Lake Matthewberg
+D000410,SH000927,Carrier Delay,2026-01-01,2026-01-05,Mexico - Mooreburgh
+D000411,SH000929,Customs Hold,2024-11-18,2024-11-19,Mexico - Lake Samuel
+D000412,SH000933,Inspection,2024-12-29,2024-12-31,Indonesia - Diazbury
+D000413,SH000935,Inspection,2023-06-09,2023-06-13,Thailand - Bishopmouth
+D000414,SH000936,Weather Delay,2025-07-08,2025-07-09,Mexico - New John
+D000415,SH000937,Carrier Delay,2024-09-13,2024-09-14,Ethiopia - Mckeeborough
+D000416,SH000938,Inspection,2023-02-13,2023-02-14,Tanzania - Erikashire
+D000417,SH000939,Inspection,2023-03-19,2023-03-20,Ethiopia - Murrayport
+D000418,SH000940,Documentation Issue,2024-02-13,2024-02-19,Peru - Shawchester
+D000419,SH000941,Inspection,2024-02-18,2024-02-21,Ethiopia - Port James
+D000420,SH000943,Inspection,2025-03-01,2025-03-02,Vietnam - Port John
+D000421,SH000944,Strike,2023-05-13,2023-05-16,Vietnam - Sawyerside
+D000422,SH000947,Weather Delay,2024-01-02,2024-01-05,Rwanda - Lake Meghanville
+D000423,SH000948,Customs Hold,2023-11-29,2023-11-30,Indonesia - Christopherburgh
+D000424,SH000950,Inspection,2023-03-12,2023-03-15,Peru - Shannonhaven
+D000425,SH000951,Inspection,2023-09-06,2023-09-08,Ethiopia - Port Samuel
+D000426,SH000953,Customs Hold,2023-04-17,2023-04-20,Nicaragua - Port Shannon
+D000427,SH000955,Port Congestion,2025-09-13,2025-09-14,Tanzania - Sarahchester
+D000428,SH000958,Documentation Issue,2025-03-02,2025-03-05,Ethiopia - South Waynebury
+D000429,SH000961,Port Congestion,2025-02-03,2025-02-04,Ethiopia - Vangstad
+D000430,SH000963,Strike,2024-07-11,2024-07-13,Thailand - North Lucas
+D000431,SH000964,Inspection,2024-07-15,2024-07-17,Mexico - Port Jennifermouth
+D000432,SH000965,Strike,2023-02-15,2023-02-17,Costa Rica - East Benjamin
+D000433,SH000967,Weather Delay,2024-10-18,2024-10-22,Mexico - Hortonberg
+D000434,SH000969,Weather Delay,2024-12-29,2024-12-30,Indonesia - Westtown
+D000435,SH000970,Carrier Delay,2023-03-18,2023-03-21,Costa Rica - North Jonathanberg
+D000436,SH000971,Weather Delay,2025-04-04,2025-04-06,Rwanda - Rodriguezport
+D000437,SH000972,Carrier Delay,2024-12-09,2024-12-11,Indonesia - West David
+D000438,SH000975,Weather Delay,2024-01-06,2024-01-08,Tanzania - South Danielle
+D000439,SH000976,Documentation Issue,2025-04-06,2025-04-07,Colombia - Brownfort
+D000440,SH000980,Carrier Delay,2025-12-29,2025-12-30,Mexico - Lake Zacharybury
+D000441,SH000987,Strike,2024-01-21,2024-01-22,Indonesia - West Ruben
+D000442,SH000988,Strike,2025-12-22,2025-12-26,Brazil - Johnchester
+D000443,SH000991,Carrier Delay,2023-06-02,2023-06-03,Ethiopia - Lake Elizabeth
+D000444,SH000995,Customs Hold,2024-04-11,2024-04-15,Brazil - Carloshaven
+D000445,SH000996,Customs Hold,2024-06-08,2024-06-09,Peru - South Morganton
+D000446,SH000997,Carrier Delay,2024-12-08,2024-12-10,Brazil - Zavalaview
+D000447,SH000999,Documentation Issue,2024-10-26,2024-10-27,Indonesia - West Kristinastad
+D000448,SH001001,Inspection,2024-12-11,2024-12-13,Indonesia - Lake Diane
+D000449,SH001003,Customs Hold,2025-12-01,2025-12-02,India - Port Bonniemouth
+D000450,SH001012,Port Congestion,2025-03-13,2025-03-14,Ethiopia - North Michael
+D000451,SH001015,Strike,2023-12-01,2023-12-03,Thailand - Lisaburgh
+D000452,SH001016,Carrier Delay,2024-12-25,2024-12-26,Indonesia - Pollardfort
+D000453,SH001018,Weather Delay,2024-07-23,2024-07-24,Costa Rica - Port Dennis
+D000454,SH001020,Carrier Delay,2024-03-24,2024-03-26,Mexico - Johnsonborough
+D000455,SH001021,Customs Hold,2023-09-17,2023-09-18,Ethiopia - Port Jameston
+D000456,SH001022,Carrier Delay,2025-10-17,2025-10-18,Thailand - Sarahhaven
+D000457,SH001026,Carrier Delay,2023-01-20,2023-01-24,Mexico - Haysside
+D000458,SH001027,Documentation Issue,2024-08-18,2024-08-20,Costa Rica - Kingborough
+D000459,SH001028,Documentation Issue,2024-02-01,2024-02-04,Nicaragua - Michaelton
+D000460,SH001030,Carrier Delay,2023-08-20,2023-08-21,Colombia - Joshuastad
+D000461,SH001035,Strike,2024-04-22,2024-04-23,Costa Rica - Prestonmouth
+D000462,SH001038,Carrier Delay,2025-02-18,2025-02-21,Ethiopia - Morganburgh
+D000463,SH001041,Weather Delay,2024-11-29,2024-12-01,Guatemala - Holtstad
+D000464,SH001046,Port Congestion,2023-06-10,2023-06-11,Brazil - Lauriechester
+D000465,SH001048,Inspection,2024-04-26,2024-04-27,Indonesia - South Carrieburgh
+D000466,SH001049,Documentation Issue,2023-11-07,2023-11-08,Costa Rica - Manuelland
+D000467,SH001050,Strike,2024-01-11,2024-01-12,Costa Rica - Donnaport
+D000468,SH001053,Documentation Issue,2023-02-14,2023-02-16,Ethiopia - Morrisonchester
+D000469,SH001054,Documentation Issue,2024-07-25,2024-07-26,Brazil - Lake Scott
+D000470,SH001055,Carrier Delay,2024-09-09,2024-09-11,Costa Rica - Williamsstad
+D000471,SH001057,Documentation Issue,2024-03-07,2024-03-09,Guatemala - Hillton
+D000472,SH001059,Weather Delay,2023-07-27,2023-07-28,Vietnam - Lake Danastad
+D000473,SH001060,Port Congestion,2024-06-21,2024-06-23,India - North Douglas
+D000474,SH001061,Inspection,2026-01-20,2026-01-21,Thailand - Johnsonland
+D000475,SH001064,Port Congestion,2025-08-17,2025-08-20,Brazil - Port Deanna
+D000476,SH001066,Carrier Delay,2024-11-05,2024-11-07,Brazil - Patrickshire
+D000477,SH001068,Weather Delay,2024-07-28,2024-07-30,Costa Rica - New Ericmouth
+D000478,SH001069,Inspection,2024-01-23,2024-01-28,Ethiopia - Nathanland
+D000479,SH001071,Weather Delay,2024-01-27,2024-01-29,Kenya - New Michael
+D000480,SH001072,Strike,2025-12-01,2025-12-03,El Salvador - Debrabury
+D000481,SH001075,Weather Delay,2024-10-14,2024-10-15,Ethiopia - North Jillfort
+D000482,SH001077,Carrier Delay,2023-02-04,2023-02-07,Burundi - Mcintyreville
+D000483,SH001079,Customs Hold,2025-12-29,2025-12-31,Peru - Kimberlymouth
+D000484,SH001082,Inspection,2024-04-04,2024-04-06,Vietnam - New Justin
+D000485,SH001088,Port Congestion,2025-04-10,2025-04-12,Rwanda - Gonzalezberg
+D000486,SH001090,Port Congestion,2025-11-17,2025-11-18,Peru - South Geraldmouth
+D000487,SH001091,Documentation Issue,2025-11-07,2025-11-08,Ethiopia - Port Evelynmouth
+D000488,SH001093,Strike,2023-09-18,2023-09-20,Rwanda - Jennaside
+D000489,SH001097,Weather Delay,2025-01-27,2025-01-28,El Salvador - Patriciaburgh
+D000490,SH001101,Inspection,2025-04-03,2025-04-04,Ethiopia - Port Michael
+D000491,SH001104,Inspection,2025-02-04,2025-02-07,Mexico - North Tracie
+D000492,SH001106,Port Congestion,2024-02-12,2024-02-14,Mexico - East Kristy
+D000493,SH001107,Carrier Delay,2025-12-29,2026-01-02,Tanzania - West Angelastad
+D000494,SH001113,Customs Hold,2023-08-31,2023-09-02,Tanzania - Laraside
+D000495,SH001114,Documentation Issue,2025-07-09,2025-07-10,Kenya - New Nicole
+D000496,SH001118,Customs Hold,2023-11-22,2023-11-26,Peru - West Raymondfort
+D000497,SH001119,Weather Delay,2023-02-28,2023-03-01,Vietnam - Hammondshire
+D000498,SH001122,Documentation Issue,2023-01-19,2023-01-20,Peru - East Teresaland
+D000499,SH001126,Customs Hold,2024-08-04,2024-08-05,Vietnam - Owenshaven
+D000500,SH001130,Customs Hold,2024-01-05,2024-01-06,Rwanda - Davidside
+D000501,SH001132,Customs Hold,2026-01-01,2026-01-02,Brazil - Port Tammy
+D000502,SH001134,Port Congestion,2023-09-08,2023-09-12,Vietnam - Shawton
+D000503,SH001135,Customs Hold,2023-11-11,2023-11-12,Indonesia - New Ericburgh
+D000504,SH001138,Carrier Delay,2023-02-28,2023-03-02,Indonesia - West Sarah
+D000505,SH001144,Inspection,2024-03-17,2024-03-18,Ethiopia - West Stacey
+D000506,SH001146,Documentation Issue,2025-11-14,2025-11-16,Kenya - Meghanview
+D000507,SH001149,Carrier Delay,2023-10-25,2023-10-26,Peru - Lake Stephanie
+D000508,SH001154,Weather Delay,2024-07-06,2024-07-07,Vietnam - Davidport
+D000509,SH001156,Weather Delay,2025-11-25,2025-11-26,Nicaragua - New Danielleshire
+D000510,SH001160,Strike,2025-04-08,2025-04-10,Kenya - East Donna
+D000511,SH001163,Port Congestion,2023-06-20,2023-06-24,Vietnam - Meganshire
+D000512,SH001165,Strike,2024-02-25,2024-02-26,Peru - Port Michelleland
+D000513,SH001167,Strike,2023-07-04,2023-07-05,Brazil - Lake Kelliview
+D000514,SH001168,Documentation Issue,2025-12-23,2025-12-25,Kenya - Port Ashley
+D000515,SH001170,Documentation Issue,2023-03-01,2023-03-02,India - South Pamelaside
+D000516,SH001172,Documentation Issue,2023-09-02,2023-09-08,Costa Rica - Dawnport
+D000517,SH001173,Weather Delay,2025-04-10,2025-04-11,Indonesia - Sanchezfurt
+D000518,SH001174,Carrier Delay,2023-08-22,2023-08-24,Costa Rica - Shawnton
+D000519,SH001178,Customs Hold,2024-10-22,2024-10-24,Vietnam - South Robert
+D000520,SH001179,Strike,2025-12-29,2025-12-30,Vietnam - Harrisberg
+D000521,SH001181,Inspection,2024-12-11,2024-12-12,Vietnam - Michellemouth
+D000522,SH001182,Strike,2023-11-29,2023-11-30,Vietnam - Theresaberg
+D000523,SH001184,Inspection,2024-07-08,2024-07-12,Brazil - Zacharyville
+D000524,SH001189,Customs Hold,2024-12-28,2025-01-01,Mexico - Johnville
+D000525,SH001194,Weather Delay,2023-12-31,2024-01-03,Burundi - Shannonberg
+D000526,SH001198,Weather Delay,2023-02-07,2023-02-11,Brazil - North Kellyfurt
+D000527,SH001199,Weather Delay,2025-03-16,2025-03-18,Mexico - Wrightburgh
+D000528,SH001200,Documentation Issue,2025-06-12,2025-06-13,Vietnam - Sarahmouth
+D000529,SH001203,Inspection,2023-04-09,2023-04-11,Colombia - Port Erik
+D000530,SH001206,Port Congestion,2025-03-06,2025-03-10,Ethiopia - Jimenezport
+D000531,SH001207,Strike,2025-06-30,2025-07-01,Rwanda - Johnsonfurt
+D000532,SH001208,Inspection,2023-05-12,2023-05-13,Brazil - Levyborough
+D000533,SH001212,Weather Delay,2024-05-20,2024-05-21,Peru - Brandonport
+D000534,SH001213,Inspection,2024-04-15,2024-04-17,Kenya - Harperfort
+D000535,SH001214,Customs Hold,2024-10-30,2024-11-02,Indonesia - Amandaville
+D000536,SH001216,Weather Delay,2023-06-02,2023-06-07,Peru - Andersonview
+D000537,SH001221,Customs Hold,2024-04-08,2024-04-09,Costa Rica - Kathrynstad
+D000538,SH001222,Customs Hold,2025-05-12,2025-05-15,Vietnam - South Brettside
+D000539,SH001223,Carrier Delay,2025-01-07,2025-01-10,Ethiopia - West Angela
+D000540,SH001225,Strike,2023-11-10,2023-11-12,Colombia - South Williamside
+D000541,SH001229,Documentation Issue,2025-08-29,2025-09-01,Tanzania - Marciaville
+D000542,SH001232,Customs Hold,2025-03-03,2025-03-04,Ethiopia - North Phillip
+D000543,SH001237,Strike,2025-07-02,2025-07-05,Indonesia - Angelastad
+D000544,SH001241,Documentation Issue,2024-02-24,2024-02-27,Peru - East Carrie
+D000545,SH001242,Port Congestion,2024-01-31,2024-02-01,Burundi - Porterton
+D000546,SH001246,Weather Delay,2023-02-04,2023-02-07,Ethiopia - East Jenniferfort
+D000547,SH001247,Carrier Delay,2024-12-13,2024-12-14,Ethiopia - Hernandezhaven
+D000548,SH001253,Customs Hold,2023-12-05,2023-12-09,Indonesia - West Sarah
+D000549,SH001257,Customs Hold,2023-10-25,2023-10-28,Nicaragua - Franciscoport
+D000550,SH001258,Strike,2025-01-12,2025-01-15,India - Williamhaven
+D000551,SH001260,Carrier Delay,2025-11-20,2025-11-21,Mexico - Ericksonport
+D000552,SH001262,Documentation Issue,2025-09-08,2025-09-09,Guatemala - Cabrerastad
+D000553,SH001264,Carrier Delay,2023-03-27,2023-03-28,Kenya - Emilychester
+D000554,SH001270,Carrier Delay,2023-07-10,2023-07-15,Tanzania - Lauratown
+D000555,SH001274,Strike,2025-12-14,2025-12-15,Brazil - Bakershire
+D000556,SH001275,Documentation Issue,2023-06-30,2023-07-02,Nicaragua - Lake Brett
+D000557,SH001277,Strike,2023-03-22,2023-03-24,India - Jacksonfurt
+D000558,SH001281,Port Congestion,2024-06-24,2024-06-27,Vietnam - Port Erin
+D000559,SH001284,Carrier Delay,2024-10-18,2024-10-21,Tanzania - New Stacyville
+D000560,SH001285,Customs Hold,2025-11-23,2025-11-25,Brazil - North Scott
+D000561,SH001287,Port Congestion,2024-06-03,2024-06-06,Indonesia - Hernandezborough
+D000562,SH001288,Documentation Issue,2025-03-12,2025-03-15,Mexico - Shawfort
+D000563,SH001289,Port Congestion,2025-03-09,2025-03-12,Peru - Lake Devinborough
+D000564,SH001291,Strike,2024-04-06,2024-04-07,Peru - Whitneyfort
+D000565,SH001293,Customs Hold,2025-05-31,2025-06-01,Nicaragua - Edwardsburgh
+D000566,SH001294,Port Congestion,2026-01-05,2026-01-07,Brazil - Barrmouth
+D000567,SH001295,Port Congestion,2025-01-24,2025-01-25,Brazil - Ericaview
+D000568,SH001298,Weather Delay,2025-11-06,2025-11-08,Ethiopia - Leebury
+D000569,SH001299,Port Congestion,2024-03-02,2024-03-05,Indonesia - Angelabury
+D000570,SH001302,Port Congestion,2023-06-17,2023-06-19,Vietnam - Kellieborough
+D000571,SH001304,Strike,2023-03-19,2023-03-20,Burundi - Stewartstad
+D000572,SH001305,Carrier Delay,2025-11-12,2025-11-15,El Salvador - Keithshire
+D000573,SH001306,Carrier Delay,2025-06-03,2025-06-07,Ethiopia - Huangfurt
+D000574,SH001312,Port Congestion,2025-11-02,2025-11-04,Kenya - Stephanieberg
+D000575,SH001314,Customs Hold,2023-10-22,2023-10-23,Rwanda - Bobbyland
+D000576,SH001317,Carrier Delay,2024-02-14,2024-02-15,Indonesia - Sandraview
+D000577,SH001319,Inspection,2023-08-01,2023-08-03,Brazil - Lewisside
+D000578,SH001320,Strike,2025-06-19,2025-06-20,Rwanda - Sarahview
+D000579,SH001322,Inspection,2023-09-06,2023-09-08,Guatemala - North Christina
+D000580,SH001325,Documentation Issue,2023-03-11,2023-03-12,Costa Rica - East Brent
+D000581,SH001326,Customs Hold,2024-09-20,2024-09-21,Vietnam - Lake Jesse
+D000582,SH001328,Strike,2024-11-30,2024-12-04,Thailand - South Markfort
+D000583,SH001329,Inspection,2024-10-25,2024-10-26,Costa Rica - Lake Kellitown
+D000584,SH001330,Customs Hold,2023-03-23,2023-03-25,Panama - South Denise
+D000585,SH001332,Customs Hold,2025-12-01,2025-12-02,Costa Rica - Woodsborough
+D000586,SH001339,Customs Hold,2023-05-12,2023-05-13,Brazil - Manuelton
+D000587,SH001340,Carrier Delay,2024-03-10,2024-03-11,Peru - Lake Audreyside
+D000588,SH001342,Documentation Issue,2023-06-09,2023-06-14,Tanzania - East Robertburgh
+D000589,SH001346,Documentation Issue,2025-04-21,2025-04-25,Vietnam - Port Randyfort
+D000590,SH001348,Port Congestion,2024-02-13,2024-02-14,Panama - Lake Suzanne
+D000591,SH001353,Customs Hold,2024-10-07,2024-10-13,Costa Rica - Nancytown
+D000592,SH001355,Inspection,2026-01-30,2026-01-31,Thailand - Ashleyville
+D000593,SH001356,Carrier Delay,2025-10-05,2025-10-07,Burundi - Justinside
+D000594,SH001357,Carrier Delay,2023-07-02,2023-07-03,Costa Rica - Smallberg
+D000595,SH001359,Port Congestion,2025-12-27,2026-01-02,Mexico - Nelsonville
+D000596,SH001361,Inspection,2025-02-20,2025-02-22,Ethiopia - Franciscomouth
+D000597,SH001363,Carrier Delay,2024-10-24,2024-10-27,Brazil - Jennifertown
+D000598,SH001365,Carrier Delay,2024-03-06,2024-03-09,Colombia - Krystalshire
+D000599,SH001367,Carrier Delay,2023-09-30,2023-10-02,El Salvador - East Cheryl
+D000600,SH001374,Weather Delay,2025-06-19,2025-06-22,India - Wilcoxhaven
+D000601,SH001375,Port Congestion,2024-03-05,2024-03-06,Vietnam - Christopherville
+D000602,SH001377,Documentation Issue,2023-04-15,2023-04-16,Ethiopia - East Thomas
+D000603,SH001378,Weather Delay,2025-08-02,2025-08-07,Burundi - North Jose
+D000604,SH001380,Weather Delay,2023-05-29,2023-05-31,India - South Karen
+D000605,SH001381,Weather Delay,2024-11-28,2024-11-29,Costa Rica - Kevinshire
+D000606,SH001382,Weather Delay,2025-05-01,2025-05-03,Mexico - West Desireebury
+D000607,SH001400,Port Congestion,2024-12-23,2024-12-25,Nicaragua - Lake Davidport
+D000608,SH001409,Inspection,2025-04-23,2025-04-25,Vietnam - South Gina
+D000609,SH001411,Weather Delay,2023-02-21,2023-02-22,Mexico - Hannahport
+D000610,SH001414,Carrier Delay,2025-06-25,2025-06-26,Mexico - Christinabury
+D000611,SH001417,Documentation Issue,2026-01-07,2026-01-08,Mexico - South Eric
+D000612,SH001418,Inspection,2025-07-08,2025-07-09,Indonesia - Robertside
+D000613,SH001419,Strike,2026-01-05,2026-01-06,Vietnam - Toddborough
+D000614,SH001420,Strike,2023-08-31,2023-09-01,Vietnam - Lake Karen
+D000615,SH001424,Port Congestion,2023-01-27,2023-01-29,Burundi - New Seanstad
+D000616,SH001425,Carrier Delay,2023-08-10,2023-08-12,Vietnam - New Danielside
+D000617,SH001427,Documentation Issue,2024-12-25,2024-12-30,Indonesia - New Amanda
+D000618,SH001430,Carrier Delay,2024-08-29,2024-09-01,Ethiopia - West Melissa
+D000619,SH001434,Inspection,2025-08-20,2025-08-21,Burundi - Wilsonborough
+D000620,SH001436,Carrier Delay,2024-02-14,2024-02-16,Brazil - Davishaven
+D000621,SH001442,Documentation Issue,2025-08-15,2025-08-19,Peru - Stokesmouth
+D000622,SH001443,Strike,2025-03-22,2025-03-24,Vietnam - New Robert
+D000623,SH001450,Inspection,2023-12-03,2023-12-05,Peru - New Stevenport
+D000624,SH001451,Customs Hold,2023-10-19,2023-10-20,Vietnam - South Jonathantown
+D000625,SH001454,Weather Delay,2025-10-02,2025-10-03,Nicaragua - New Charles
+D000626,SH001456,Customs Hold,2024-03-10,2024-03-11,Colombia - Cooperland
+D000627,SH001459,Port Congestion,2024-06-19,2024-06-21,Ethiopia - North Valeriefort
+D000628,SH001461,Inspection,2023-06-01,2023-06-03,Mexico - West Robertberg
+D000629,SH001462,Carrier Delay,2023-05-30,2023-06-01,Vietnam - Brooksfurt
+D000630,SH001463,Documentation Issue,2024-03-29,2024-04-02,Costa Rica - Kanefurt
+D000631,SH001465,Customs Hold,2025-10-24,2025-10-30,Brazil - Millerside
+D000632,SH001467,Port Congestion,2024-11-07,2024-11-08,Ethiopia - Lake Michelle
+D000633,SH001468,Documentation Issue,2023-11-28,2023-12-01,Rwanda - East Victoriafurt
+D000634,SH001477,Port Congestion,2023-09-03,2023-09-06,Mexico - Lake Tiffany
+D000635,SH001479,Customs Hold,2023-02-27,2023-03-01,Costa Rica - Port Andrewport
+D000636,SH001483,Inspection,2023-06-17,2023-06-22,Ethiopia - Nunezside
+D000637,SH001486,Inspection,2026-01-14,2026-01-18,Vietnam - Patelbury
+D000638,SH001487,Inspection,2025-03-27,2025-03-28,Mexico - South Michael
+D000639,SH001488,Inspection,2024-11-12,2024-11-13,Mexico - Jacobville
+D000640,SH001491,Documentation Issue,2024-09-29,2024-09-30,Vietnam - Port Donnatown
+D000641,SH001493,Strike,2024-03-03,2024-03-04,Mexico - East Carlos
+D000642,SH001499,Inspection,2023-02-07,2023-02-14,Brazil - South Carlaton
+D000643,SH001501,Customs Hold,2025-12-22,2025-12-23,Costa Rica - Lake Bradley
+D000644,SH001502,Weather Delay,2024-10-23,2024-10-25,India - Youngborough
+D000645,SH001503,Documentation Issue,2024-11-18,2024-11-20,Peru - East Williamport
+D000646,SH001506,Weather Delay,2024-10-10,2024-10-12,Costa Rica - Port Sabrina
+D000647,SH001508,Documentation Issue,2023-12-28,2023-12-30,Mexico - Barbaramouth
+D000648,SH001509,Strike,2025-12-06,2025-12-10,Guatemala - West Nancy
+D000649,SH001510,Strike,2023-03-24,2023-03-26,Nicaragua - South Kevin
+D000650,SH001512,Port Congestion,2025-04-19,2025-04-20,Panama - New Stacyburgh
+D000651,SH001514,Weather Delay,2025-08-12,2025-08-15,Burundi - Peterston
+D000652,SH001516,Customs Hold,2025-07-22,2025-07-24,Costa Rica - Shellyfurt
+D000653,SH001517,Inspection,2023-10-29,2023-10-30,Peru - Heatherchester
+D000654,SH001518,Customs Hold,2023-12-03,2023-12-06,Ethiopia - West Nicholas
+D000655,SH001519,Customs Hold,2025-02-26,2025-03-01,Kenya - Allenbury
+D000656,SH001525,Documentation Issue,2023-11-16,2023-11-18,Vietnam - Meredithberg
+D000657,SH001527,Customs Hold,2024-12-25,2024-12-27,Kenya - Melendezside
+D000658,SH001528,Inspection,2025-10-20,2025-10-26,Mexico - Faulknerside
+D000659,SH001530,Weather Delay,2024-07-28,2024-07-30,Panama - South John
+D000660,SH001531,Inspection,2025-10-18,2025-10-19,Mexico - West Deborah
+D000661,SH001533,Strike,2023-08-26,2023-08-29,Ethiopia - Booneland
+D000662,SH001534,Weather Delay,2025-06-17,2025-06-20,India - North Joseph
+D000663,SH001535,Port Congestion,2025-04-16,2025-04-17,Mexico - Port Charlesshire
+D000664,SH001536,Port Congestion,2023-08-02,2023-08-07,Peru - South Jason
+D000665,SH001537,Port Congestion,2025-01-17,2025-01-18,Ethiopia - Kevintown
+D000666,SH001542,Port Congestion,2023-12-06,2023-12-09,Kenya - East Suzanne
+D000667,SH001544,Strike,2023-11-26,2023-11-27,Brazil - Lake Yvonnefort
+D000668,SH001545,Carrier Delay,2024-09-11,2024-09-14,Ethiopia - Lake Cassandra
+D000669,SH001547,Carrier Delay,2024-04-26,2024-04-30,Peru - South Rose
+D000670,SH001550,Customs Hold,2024-10-24,2024-10-25,Guatemala - Kimberlyfurt
+D000671,SH001551,Customs Hold,2023-10-12,2023-10-13,Rwanda - Fergusonstad
+D000672,SH001554,Carrier Delay,2023-11-11,2023-11-12,El Salvador - Josehaven
+D000673,SH001556,Port Congestion,2024-12-17,2024-12-18,Indonesia - Owensfort
+D000674,SH001557,Weather Delay,2023-02-14,2023-02-15,Tanzania - Robinstad
+D000675,SH001559,Strike,2023-03-10,2023-03-12,Costa Rica - Robertshire
+D000676,SH001562,Carrier Delay,2023-07-06,2023-07-08,Costa Rica - Lake Dustin
+D000677,SH001564,Documentation Issue,2023-03-25,2023-03-26,Brazil - Angelashire
+D000678,SH001568,Inspection,2025-11-16,2025-11-18,Vietnam - Phillipsborough
+D000679,SH001570,Strike,2025-10-13,2025-10-14,Peru - Jerryshire
+D000680,SH001571,Documentation Issue,2023-08-05,2023-08-08,Peru - South Andrea
+D000681,SH001574,Carrier Delay,2024-08-21,2024-08-24,Costa Rica - Jonathanfort
+D000682,SH001575,Weather Delay,2024-01-03,2024-01-07,Burundi - Murraystad
+D000683,SH001578,Customs Hold,2023-02-19,2023-02-21,Colombia - East Jennifer
+D000684,SH001579,Carrier Delay,2024-11-19,2024-11-22,El Salvador - Whiteside
+D000685,SH001582,Strike,2025-10-07,2025-10-09,Nicaragua - New Arthurland
+D000686,SH001585,Weather Delay,2023-09-27,2023-09-28,Peru - Port Adamberg
+D000687,SH001587,Carrier Delay,2024-06-10,2024-06-11,Vietnam - North Jasmine
+D000688,SH001592,Port Congestion,2023-05-17,2023-05-19,Kenya - East Williamstad
+D000689,SH001596,Customs Hold,2025-08-06,2025-08-09,Costa Rica - New Danafort
+D000690,SH001597,Documentation Issue,2025-03-25,2025-03-30,Ethiopia - Smithside
+D000691,SH001599,Carrier Delay,2025-08-30,2025-09-01,Ethiopia - Smithhaven
+D000692,SH001603,Strike,2024-02-07,2024-02-08,Indonesia - Amandaport
+D000693,SH001606,Port Congestion,2023-08-01,2023-08-02,Nicaragua - New Lisachester
+D000694,SH001607,Inspection,2024-03-15,2024-03-20,Rwanda - North Samantha
+D000695,SH001608,Customs Hold,2025-07-17,2025-07-18,Peru - East James
+D000696,SH001610,Weather Delay,2024-08-26,2024-08-29,Rwanda - Lisaview
+D000697,SH001612,Port Congestion,2025-06-29,2025-07-01,Panama - Millerfurt
+D000698,SH001617,Documentation Issue,2024-05-29,2024-05-30,Brazil - Cunninghambury
+D000699,SH001622,Weather Delay,2024-10-31,2024-11-01,Peru - Gabriellaland
+D000700,SH001625,Weather Delay,2024-12-05,2024-12-10,Vietnam - North Richardfurt
+D000701,SH001627,Customs Hold,2024-10-28,2024-10-29,Peru - Browntown
+D000702,SH001630,Port Congestion,2023-06-13,2023-06-15,Costa Rica - North Vincent
+D000703,SH001631,Weather Delay,2025-05-23,2025-05-27,Vietnam - Newmanmouth
+D000704,SH001633,Strike,2025-06-10,2025-06-13,Peru - New Samanthabury
+D000705,SH001634,Strike,2023-06-13,2023-06-15,Indonesia - Port Heather
+D000706,SH001637,Inspection,2023-11-06,2023-11-07,Peru - Nelsonland
+D000707,SH001638,Port Congestion,2024-11-21,2024-11-22,Burundi - Rachelshire
+D000708,SH001642,Inspection,2024-10-14,2024-10-15,Costa Rica - East Sarahmouth
+D000709,SH001644,Carrier Delay,2024-08-13,2024-08-17,Costa Rica - East Brendafurt
+D000710,SH001646,Documentation Issue,2024-10-28,2024-10-29,Kenya - West Franciscobury
+D000711,SH001648,Documentation Issue,2023-11-13,2023-11-17,Mexico - Rhodesside
+D000712,SH001649,Customs Hold,2023-11-27,2023-11-30,Vietnam - Patrickberg
+D000713,SH001652,Port Congestion,2025-07-24,2025-07-25,Peru - New Juliestad
+D000714,SH001655,Port Congestion,2025-06-22,2025-06-24,Brazil - North Samuelland
+D000715,SH001656,Weather Delay,2024-11-19,2024-11-22,Ethiopia - Cassiefurt
+D000716,SH001658,Customs Hold,2025-05-13,2025-05-14,Ethiopia - Anthonyview
+D000717,SH001659,Strike,2023-07-19,2023-07-22,Peru - Henrystad
+D000718,SH001660,Strike,2023-12-04,2023-12-05,Ethiopia - Reynoldsshire
+D000719,SH001661,Carrier Delay,2025-04-17,2025-04-18,Ethiopia - Millerport
+D000720,SH001663,Documentation Issue,2025-04-14,2025-04-16,Mexico - Lake Charles
+D000721,SH001665,Weather Delay,2024-08-23,2024-08-25,Peru - Ericberg
+D000722,SH001666,Port Congestion,2023-04-29,2023-04-30,India - Stewartville
+D000723,SH001668,Strike,2024-04-02,2024-04-03,Peru - North Sherrymouth
+D000724,SH001670,Weather Delay,2024-09-01,2024-09-02,Rwanda - Kathleenville
+D000725,SH001672,Inspection,2023-05-04,2023-05-08,Kenya - North Jacob
+D000726,SH001674,Port Congestion,2025-12-23,2025-12-26,Indonesia - Hawkinshaven
+D000727,SH001676,Weather Delay,2023-03-17,2023-03-18,Mexico - Garcialand
+D000728,SH001683,Customs Hold,2025-09-11,2025-09-12,Rwanda - Angelamouth
+D000729,SH001685,Weather Delay,2025-04-10,2025-04-12,Rwanda - Smithchester
+D000730,SH001688,Inspection,2024-04-30,2024-05-04,Rwanda - Maxwellside
+D000731,SH001690,Weather Delay,2023-08-07,2023-08-09,Kenya - New Adriana
+D000732,SH001691,Carrier Delay,2023-07-07,2023-07-08,Indonesia - Jacksonview
+D000733,SH001692,Carrier Delay,2024-10-04,2024-10-07,Ethiopia - Josephberg
+D000734,SH001697,Inspection,2024-11-26,2024-12-01,Indonesia - East Ryanchester
+D000735,SH001698,Strike,2023-03-13,2023-03-14,Ethiopia - Toddland
+D000736,SH001700,Documentation Issue,2023-04-19,2023-04-24,Ethiopia - Johnathanbury
+D000737,SH001702,Carrier Delay,2024-05-15,2024-05-16,Vietnam - Wheelerborough
+D000738,SH001703,Port Congestion,2023-03-16,2023-03-17,Mexico - Rodriguezport
+D000739,SH001704,Weather Delay,2023-09-01,2023-09-03,Kenya - South Martinfurt
+D000740,SH001708,Carrier Delay,2024-09-20,2024-09-21,El Salvador - Scottchester
+D000741,SH001710,Strike,2024-03-25,2024-03-28,El Salvador - West Malik
+D000742,SH001711,Weather Delay,2023-07-04,2023-07-07,Thailand - South Leon
+D000743,SH001714,Documentation Issue,2025-04-13,2025-04-15,Colombia - Novakport
+D000744,SH001715,Weather Delay,2023-12-10,2023-12-11,Ethiopia - Faulknerbury
+D000745,SH001717,Carrier Delay,2025-01-12,2025-01-14,Thailand - Nicholasfurt
+D000746,SH001721,Port Congestion,2024-08-29,2024-09-02,India - Danielshire
+D000747,SH001722,Carrier Delay,2024-02-24,2024-02-26,Kenya - New Wendy
+D000748,SH001724,Port Congestion,2024-01-31,2024-02-02,Vietnam - Lake Katrina
+D000749,SH001729,Strike,2023-04-07,2023-04-10,Mexico - Lake Stevenborough
+D000750,SH001736,Documentation Issue,2025-07-15,2025-07-18,Burundi - Salinasland
+D000751,SH001738,Weather Delay,2024-11-07,2024-11-08,Rwanda - Chambersberg
+D000752,SH001739,Port Congestion,2025-02-22,2025-02-23,Brazil - Johnberg
+D000753,SH001743,Customs Hold,2023-12-30,2024-01-01,Ethiopia - Mccormickland
+D000754,SH001745,Weather Delay,2024-09-18,2024-09-20,Ethiopia - Ewingfort
+D000755,SH001747,Customs Hold,2023-12-04,2023-12-07,Costa Rica - Fergusonchester
+D000756,SH001748,Port Congestion,2023-11-23,2023-11-27,Rwanda - Port Tanyaside
+D000757,SH001749,Documentation Issue,2025-11-28,2025-12-01,Peru - North Kaylastad
+D000758,SH001750,Customs Hold,2023-11-29,2023-12-01,Nicaragua - Lake Cheyenne
+D000759,SH001756,Inspection,2023-02-15,2023-02-18,Mexico - Rasmussenmouth
+D000760,SH001759,Port Congestion,2023-08-13,2023-08-16,Peru - Rodriguezville
+D000761,SH001761,Customs Hold,2025-11-15,2025-11-16,Costa Rica - Jeffreyhaven
+D000762,SH001763,Inspection,2025-12-10,2025-12-13,Ethiopia - South Neil
+D000763,SH001764,Port Congestion,2025-11-22,2025-11-23,Rwanda - Bartonshire
+D000764,SH001767,Inspection,2025-07-05,2025-07-06,Tanzania - West Whitney
+D000765,SH001768,Documentation Issue,2023-04-16,2023-04-19,Tanzania - Garciachester
+D000766,SH001770,Inspection,2024-06-28,2024-07-01,Costa Rica - North Marieberg
+D000767,SH001771,Documentation Issue,2025-12-27,2025-12-28,Vietnam - Larrymouth
+D000768,SH001773,Documentation Issue,2023-12-15,2023-12-16,Peru - New Timothy
+D000769,SH001777,Port Congestion,2025-04-23,2025-04-26,Burundi - Davismouth
+D000770,SH001780,Carrier Delay,2025-01-23,2025-01-26,Rwanda - Carloston
+D000771,SH001782,Documentation Issue,2023-08-25,2023-08-26,Peru - North Melindaville
+D000772,SH001784,Strike,2024-12-26,2024-12-27,Indonesia - Lake John
+D000773,SH001785,Documentation Issue,2025-04-14,2025-04-15,Kenya - New Ethan
+D000774,SH001786,Documentation Issue,2023-12-13,2023-12-15,Indonesia - Mullenbury
+D000775,SH001787,Documentation Issue,2023-10-02,2023-10-03,Peru - Sotoburgh
+D000776,SH001794,Strike,2023-08-29,2023-08-30,Ethiopia - Fosterborough
+D000777,SH001798,Customs Hold,2024-04-28,2024-04-29,Costa Rica - Vargasfurt
+D000778,SH001801,Strike,2025-11-18,2025-11-19,Brazil - Lake Jasonview
+D000779,SH001802,Strike,2024-09-07,2024-09-09,Ethiopia - New Cristianside
+D000780,SH001803,Customs Hold,2024-02-27,2024-03-01,El Salvador - West Mark
+D000781,SH001804,Customs Hold,2024-07-04,2024-07-06,Mexico - Wilsonfort
+D000782,SH001808,Customs Hold,2025-12-03,2025-12-05,Mexico - Candicefurt
+D000783,SH001813,Port Congestion,2025-08-19,2025-08-23,Rwanda - West Michaelmouth
+D000784,SH001814,Port Congestion,2023-03-01,2023-03-02,Rwanda - Port Emily
+D000785,SH001816,Port Congestion,2025-10-22,2025-10-25,Nicaragua - Samanthashire
+D000786,SH001819,Weather Delay,2023-06-23,2023-06-25,Burundi - Lake Dennisville
+D000787,SH001820,Port Congestion,2023-10-30,2023-11-03,Mexico - West Daryl
+D000788,SH001821,Inspection,2024-01-02,2024-01-04,Brazil - Heatherhaven
+D000789,SH001823,Weather Delay,2023-08-13,2023-08-14,Burundi - Barnesberg
+D000790,SH001825,Carrier Delay,2023-08-31,2023-09-01,Brazil - Hendersonfort
+D000791,SH001826,Carrier Delay,2023-08-21,2023-08-26,Burundi - New Garrett
+D000792,SH001828,Port Congestion,2025-11-04,2025-11-05,Tanzania - Donaldmouth
+D000793,SH001831,Documentation Issue,2024-06-23,2024-06-24,Rwanda - Harveystad
+D000794,SH001833,Strike,2023-11-09,2023-11-12,Mexico - South Derrickfurt
+D000795,SH001834,Inspection,2024-07-28,2024-07-29,Burundi - Ortizfort
+D000796,SH001839,Strike,2023-11-02,2023-11-04,Vietnam - Mckinneymouth
+D000797,SH001840,Documentation Issue,2023-11-15,2023-11-17,Kenya - Jacksonshire
+D000798,SH001841,Carrier Delay,2023-03-06,2023-03-09,Vietnam - Port Kathleenport
+D000799,SH001842,Inspection,2026-01-22,2026-01-25,Ethiopia - West Jeffreyport
+D000800,SH001844,Carrier Delay,2024-06-05,2024-06-09,El Salvador - Port Stephen
+D000801,SH001846,Carrier Delay,2026-01-23,2026-01-27,Ethiopia - Dunnville
+D000802,SH001848,Weather Delay,2025-07-17,2025-07-19,Mexico - West Kimberlystad
+D000803,SH001849,Customs Hold,2025-05-02,2025-05-05,Brazil - Port Jenniferside
+D000804,SH001853,Weather Delay,2025-06-03,2025-06-04,Costa Rica - South Curtis
+D000805,SH001854,Documentation Issue,2023-12-08,2023-12-10,El Salvador - West Nancy
+D000806,SH001856,Customs Hold,2025-02-01,2025-02-05,El Salvador - South Joseland
+D000807,SH001860,Inspection,2023-12-14,2023-12-16,Ethiopia - Grimesville
+D000808,SH001861,Documentation Issue,2025-07-11,2025-07-15,Nicaragua - East Lisa
+D000809,SH001862,Carrier Delay,2023-08-01,2023-08-02,Tanzania - Michellechester
+D000810,SH001863,Customs Hold,2023-09-18,2023-09-22,Indonesia - New Donald
+D000811,SH001865,Customs Hold,2024-05-31,2024-06-02,Vietnam - Port Jamie
+D000812,SH001868,Weather Delay,2023-12-18,2023-12-19,Costa Rica - New Michaelview
+D000813,SH001870,Weather Delay,2023-08-21,2023-08-23,Vietnam - West Tiffany
+D000814,SH001875,Documentation Issue,2025-03-28,2025-03-29,Indonesia - Keithview
+D000815,SH001876,Weather Delay,2023-09-19,2023-09-24,Costa Rica - East Sydneychester
+D000816,SH001878,Port Congestion,2025-09-16,2025-09-18,Tanzania - West Michelleberg
+D000817,SH001880,Port Congestion,2025-03-27,2025-03-30,Brazil - East Dustin
+D000818,SH001882,Documentation Issue,2025-12-24,2025-12-27,Guatemala - Mariafurt
+D000819,SH001883,Customs Hold,2024-09-11,2024-09-14,Costa Rica - Thomasview
+D000820,SH001884,Inspection,2025-06-03,2025-06-07,Vietnam - Brooksland
+D000821,SH001886,Strike,2024-09-29,2024-09-30,Indonesia - South Zacharyview
+D000822,SH001891,Weather Delay,2024-04-17,2024-04-18,Vietnam - Shawnfort
+D000823,SH001892,Inspection,2025-04-12,2025-04-13,Ethiopia - Brandiland
+D000824,SH001894,Weather Delay,2023-10-31,2023-11-03,Mexico - Reidstad
+D000825,SH001896,Customs Hold,2025-11-01,2025-11-02,Burundi - Port Amandaborough
+D000826,SH001897,Customs Hold,2024-03-26,2024-03-27,Kenya - Summersfort
+D000827,SH001899,Customs Hold,2024-08-17,2024-08-18,Nicaragua - Marcusport
+D000828,SH001900,Strike,2025-04-06,2025-04-09,Vietnam - Amyberg
+D000829,SH001901,Customs Hold,2024-09-14,2024-09-16,India - Kramerton
+D000830,SH001903,Strike,2025-08-17,2025-08-22,Vietnam - North Conniemouth
+D000831,SH001905,Strike,2024-05-30,2024-06-05,Ethiopia - North Sarahburgh
+D000832,SH001906,Customs Hold,2023-10-13,2023-10-15,Burundi - Bryantchester
+D000833,SH001909,Inspection,2025-01-22,2025-01-23,Tanzania - Lake Regina
+D000834,SH001911,Carrier Delay,2024-09-11,2024-09-14,Brazil - Erikview
+D000835,SH001912,Customs Hold,2025-07-19,2025-07-21,Nicaragua - Lake Michaelland
+D000836,SH001913,Strike,2025-05-08,2025-05-09,Rwanda - Elizabethburgh
+D000837,SH001915,Strike,2024-09-17,2024-09-18,Ethiopia - South Conniebury
+D000838,SH001916,Strike,2025-06-07,2025-06-11,Tanzania - Riosville
+D000839,SH001917,Carrier Delay,2025-08-16,2025-08-17,Ethiopia - East Thomasberg
+D000840,SH001921,Customs Hold,2023-09-22,2023-09-25,Rwanda - New Erin
+D000841,SH001925,Port Congestion,2024-12-25,2024-12-26,Kenya - North Heatherville
+D000842,SH001926,Inspection,2023-07-30,2023-08-03,Costa Rica - Bensonfort
+D000843,SH001930,Documentation Issue,2023-04-09,2023-04-10,Thailand - East Patrickville
+D000844,SH001933,Strike,2023-05-02,2023-05-04,Brazil - West Michaelport
+D000845,SH001934,Documentation Issue,2023-06-27,2023-06-29,Rwanda - South Kiara
+D000846,SH001937,Inspection,2023-10-07,2023-10-08,El Salvador - Lake Victoria
+D000847,SH001943,Customs Hold,2023-12-22,2023-12-23,Burundi - North Alyssa
+D000848,SH001944,Port Congestion,2024-11-01,2024-11-03,Nicaragua - New Debramouth
+D000849,SH001946,Inspection,2025-09-05,2025-09-08,Vietnam - Jenniferberg
+D000850,SH001947,Strike,2023-12-12,2023-12-16,Costa Rica - Jensenmouth
+D000851,SH001948,Strike,2024-02-16,2024-02-18,Costa Rica - North Peggy
+D000852,SH001955,Weather Delay,2024-11-29,2024-12-01,Brazil - Port David
+D000853,SH001956,Weather Delay,2025-12-16,2025-12-20,Peru - Bellchester
+D000854,SH001957,Inspection,2026-01-30,2026-01-31,Colombia - Kyliebury
+D000855,SH001958,Strike,2023-02-17,2023-02-19,Peru - Deannabury
+D000856,SH001959,Customs Hold,2024-05-13,2024-05-16,India - Kimberlytown
+D000857,SH001963,Strike,2023-03-12,2023-03-15,Nicaragua - Jamiehaven
+D000858,SH001964,Documentation Issue,2025-09-01,2025-09-03,Brazil - Lake Peter
+D000859,SH001967,Carrier Delay,2023-05-07,2023-05-09,Rwanda - Port Rachaelbury
+D000860,SH001976,Weather Delay,2024-11-05,2024-11-06,Ethiopia - Cruzbury
+D000861,SH001977,Customs Hold,2025-12-10,2025-12-11,Kenya - Littleland
+D000862,SH001978,Port Congestion,2025-12-11,2025-12-14,Guatemala - West Sarahberg
+D000863,SH001982,Weather Delay,2023-09-13,2023-09-15,India - Valenciashire
+D000864,SH001983,Port Congestion,2025-12-15,2025-12-16,Guatemala - Diazburgh
+D000865,SH001986,Port Congestion,2025-07-23,2025-07-24,Indonesia - Bestland
+D000866,SH001989,Strike,2024-12-10,2024-12-13,Vietnam - New Carlosview
+D000867,SH001990,Weather Delay,2024-04-26,2024-04-28,Guatemala - North Sandra
+D000868,SH001991,Weather Delay,2024-11-14,2024-11-15,Rwanda - Hunterhaven
+D000869,SH002000,Weather Delay,2024-06-26,2024-06-29,Costa Rica - Hendersonfurt
+D000870,SH002005,Carrier Delay,2024-01-05,2024-01-07,Brazil - Lake Amandaberg
+D000871,SH002006,Inspection,2023-11-12,2023-11-17,Mexico - Christopherland
+D000872,SH002007,Strike,2024-03-12,2024-03-13,Ethiopia - Port Eric
+D000873,SH002012,Customs Hold,2023-11-28,2023-11-29,Brazil - Peterland
+D000874,SH002013,Documentation Issue,2024-01-01,2024-01-08,Burundi - Hollybury
+D000875,SH002014,Carrier Delay,2025-12-24,2025-12-27,Tanzania - East Christopherchester
+D000876,SH002016,Port Congestion,2024-03-10,2024-03-11,Brazil - South Cherylton
+D000877,SH002017,Inspection,2023-08-24,2023-08-25,Peru - Elizabethburgh
+D000878,SH002024,Strike,2025-08-04,2025-08-07,Ethiopia - North Jeantown
+D000879,SH002025,Customs Hold,2024-04-04,2024-04-05,Kenya - South Stephanie
+D000880,SH002027,Strike,2024-08-29,2024-08-30,Burundi - Garyberg
+D000881,SH002028,Customs Hold,2024-11-28,2024-11-29,Tanzania - Jessicaville
+D000882,SH002031,Port Congestion,2023-08-14,2023-08-15,Colombia - West Lindsayview
+D000883,SH002032,Strike,2025-02-07,2025-02-10,Ethiopia - West Jennifershire
+D000884,SH002033,Documentation Issue,2023-12-13,2023-12-15,Ethiopia - South Spencerstad
+D000885,SH002034,Weather Delay,2024-08-12,2024-08-13,Rwanda - South Micheleburgh
+D000886,SH002039,Inspection,2025-02-15,2025-02-16,Kenya - Ericville
+D000887,SH002040,Inspection,2024-06-15,2024-06-17,Mexico - East Joycetown
+D000888,SH002042,Weather Delay,2024-08-11,2024-08-13,Rwanda - Port Michellebury
+D000889,SH002046,Inspection,2025-11-07,2025-11-09,Thailand - South Michaelberg
+D000890,SH002047,Weather Delay,2026-01-21,2026-01-23,Ethiopia - Port Austin
+D000891,SH002050,Port Congestion,2025-09-26,2025-09-29,Ethiopia - Walkerbury
+D000892,SH002052,Carrier Delay,2023-04-01,2023-04-03,Nicaragua - Moonmouth
+D000893,SH002057,Carrier Delay,2024-05-22,2024-05-25,Vietnam - Margaretshire
+D000894,SH002058,Inspection,2024-08-27,2024-08-29,Costa Rica - Davidton
+D000895,SH002059,Inspection,2024-06-28,2024-07-01,Guatemala - East Linda
+D000896,SH002060,Inspection,2024-01-02,2024-01-03,Peru - South Caseymouth
+D000897,SH002061,Carrier Delay,2024-08-01,2024-08-02,Indonesia - Kiaraport
+D000898,SH002062,Port Congestion,2024-12-19,2024-12-21,Rwanda - Christophermouth
+D000899,SH002067,Port Congestion,2023-08-02,2023-08-04,Indonesia - West Jamesshire
+D000900,SH002071,Strike,2024-04-13,2024-04-14,Nicaragua - Jodibury
+D000901,SH002072,Documentation Issue,2025-04-20,2025-04-21,Brazil - Richardsonfort
+D000902,SH002075,Inspection,2024-05-26,2024-05-27,Kenya - Lake Rachel
+D000903,SH002076,Documentation Issue,2024-04-13,2024-04-17,Burundi - East Adam
+D000904,SH002078,Customs Hold,2023-03-18,2023-03-20,Vietnam - Johnsonside
+D000905,SH002079,Documentation Issue,2025-01-20,2025-01-22,Peru - Cynthiatown
+D000906,SH002085,Carrier Delay,2025-12-07,2025-12-08,Nicaragua - Aaronfurt
+D000907,SH002086,Port Congestion,2023-01-14,2023-01-17,Costa Rica - Daltonhaven
+D000908,SH002087,Documentation Issue,2025-05-12,2025-05-16,Burundi - South Travis
+D000909,SH002088,Documentation Issue,2026-01-14,2026-01-16,Mexico - East Jenniferland
+D000910,SH002091,Weather Delay,2025-03-02,2025-03-06,Costa Rica - East Phyllishaven
+D000911,SH002093,Documentation Issue,2024-07-07,2024-07-10,Indonesia - Haynesstad
+D000912,SH002094,Carrier Delay,2023-02-13,2023-02-16,Rwanda - Villegasland
+D000913,SH002095,Carrier Delay,2024-06-21,2024-06-24,Rwanda - New Dennisfurt
+D000914,SH002096,Inspection,2025-07-06,2025-07-07,Rwanda - New Ashleychester
+D000915,SH002097,Documentation Issue,2024-10-22,2024-10-25,Ethiopia - East Kelly
+D000916,SH002098,Customs Hold,2024-10-14,2024-10-19,Vietnam - Sarafurt
+D000917,SH002099,Customs Hold,2024-06-16,2024-06-19,Vietnam - Louisview
+D000918,SH002103,Weather Delay,2023-10-17,2023-10-19,El Salvador - North Sherry
+D000919,SH002109,Customs Hold,2025-06-25,2025-06-29,Brazil - Port Kayla
+D000920,SH002113,Strike,2023-09-12,2023-09-15,Ethiopia - East Danielmouth
+D000921,SH002115,Documentation Issue,2026-01-05,2026-01-06,Kenya - Edwardsville
+D000922,SH002119,Weather Delay,2023-02-25,2023-02-26,Vietnam - Tamiborough
+D000923,SH002121,Customs Hold,2024-07-09,2024-07-13,Peru - Parkerview
+D000924,SH002123,Carrier Delay,2025-07-28,2025-07-29,Guatemala - North Ericport
+D000925,SH002124,Weather Delay,2025-06-03,2025-06-06,Peru - East Marymouth
+D000926,SH002125,Inspection,2024-10-13,2024-10-14,Costa Rica - North Jennifer
+D000927,SH002126,Carrier Delay,2025-07-26,2025-07-27,El Salvador - Randyton
+D000928,SH002127,Documentation Issue,2025-03-19,2025-03-22,Ethiopia - Jorgeburgh
+D000929,SH002128,Customs Hold,2025-12-12,2025-12-15,Nicaragua - South Melissaside
+D000930,SH002129,Customs Hold,2023-12-14,2023-12-18,Thailand - North Steven
+D000931,SH002132,Weather Delay,2025-03-19,2025-03-21,Costa Rica - North Alexander
+D000932,SH002133,Carrier Delay,2024-05-12,2024-05-15,Costa Rica - East James
+D000933,SH002137,Weather Delay,2023-03-03,2023-03-05,Burundi - Watsonland
+D000934,SH002139,Port Congestion,2023-02-02,2023-02-04,Vietnam - Samanthaland
+D000935,SH002140,Customs Hold,2025-09-05,2025-09-06,Ethiopia - North Jamesmouth
+D000936,SH002142,Carrier Delay,2025-08-16,2025-08-18,Mexico - North Rebecca
+D000937,SH002143,Documentation Issue,2023-09-19,2023-09-21,Mexico - Davidmouth
+D000938,SH002145,Inspection,2023-03-21,2023-03-22,Tanzania - East Sandrachester
+D000939,SH002146,Port Congestion,2024-01-27,2024-01-28,Panama - Crawfordfurt
+D000940,SH002151,Inspection,2023-05-17,2023-05-20,Vietnam - Thompsonborough
+D000941,SH002153,Carrier Delay,2023-02-02,2023-02-03,Vietnam - West Joshua
+D000942,SH002156,Carrier Delay,2025-11-18,2025-11-19,Vietnam - North Christina
+D000943,SH002158,Inspection,2025-04-12,2025-04-13,Indonesia - Lake Kenneth
+D000944,SH002159,Customs Hold,2025-01-09,2025-01-13,Rwanda - Andradefort
+D000945,SH002160,Weather Delay,2025-08-29,2025-08-30,Vietnam - North Joshuaberg
+D000946,SH002166,Strike,2023-07-11,2023-07-12,Brazil - Gonzalezhaven
+D000947,SH002167,Port Congestion,2025-04-25,2025-04-27,Rwanda - Lake Virginia
+D000948,SH002168,Inspection,2025-07-12,2025-07-16,Ethiopia - South Kimberlystad
+D000949,SH002170,Inspection,2024-06-08,2024-06-10,Brazil - Stephensfort
+D000950,SH002171,Inspection,2024-04-29,2024-05-01,Peru - Robertahaven
+D000951,SH002174,Weather Delay,2024-11-18,2024-11-19,Tanzania - Paulburgh
+D000952,SH002175,Strike,2024-05-10,2024-05-13,Peru - West Carlatown
+D000953,SH002176,Strike,2023-03-04,2023-03-05,Vietnam - Brianfort
+D000954,SH002177,Weather Delay,2024-12-05,2024-12-06,Peru - Katiebury
+D000955,SH002178,Inspection,2023-10-18,2023-10-19,Burundi - North John
+D000956,SH002181,Strike,2025-11-05,2025-11-07,Ethiopia - West Amanda
+D000957,SH002185,Carrier Delay,2023-06-21,2023-06-22,Indonesia - Port Wendybury
+D000958,SH002187,Weather Delay,2025-02-20,2025-02-21,Thailand - Kellyburgh
+D000959,SH002189,Customs Hold,2023-04-14,2023-04-15,Peru - East Brittany
+D000960,SH002191,Customs Hold,2024-12-25,2024-12-26,Indonesia - Robintown
+D000961,SH002193,Inspection,2024-02-17,2024-02-20,Vietnam - Staceyshire
+D000962,SH002194,Weather Delay,2024-04-25,2024-04-28,Brazil - New Stacy
+D000963,SH002196,Documentation Issue,2023-02-11,2023-02-14,Vietnam - Weaverburgh
+D000964,SH002200,Weather Delay,2023-09-27,2023-09-28,Mexico - Johnsonton
+D000965,SH002204,Inspection,2024-12-21,2024-12-23,Indonesia - New Jeffery
+D000966,SH002206,Strike,2025-11-20,2025-11-22,Peru - Smithborough
+D000967,SH002207,Inspection,2025-09-18,2025-09-22,Peru - West Jennifer
+D000968,SH002215,Carrier Delay,2023-06-09,2023-06-12,Peru - Brianberg
+D000969,SH002216,Documentation Issue,2024-04-23,2024-04-26,Vietnam - Port Daniel
+D000970,SH002222,Port Congestion,2025-08-10,2025-08-13,Mexico - Susanstad
+D000971,SH002225,Weather Delay,2023-08-03,2023-08-05,Peru - Willismouth
+D000972,SH002227,Strike,2024-01-04,2024-01-07,Indonesia - Marcusburgh
+D000973,SH002228,Strike,2024-05-31,2024-06-06,Colombia - Connerfort
+D000974,SH002232,Strike,2024-03-15,2024-03-17,Nicaragua - Grantside
+D000975,SH002235,Carrier Delay,2024-02-14,2024-02-15,Thailand - Jeffreyshire
+D000976,SH002240,Port Congestion,2024-01-23,2024-01-24,Indonesia - South Kurt
+D000977,SH002241,Inspection,2024-10-28,2024-10-31,Costa Rica - Davidtown
+D000978,SH002242,Inspection,2025-08-19,2025-08-20,Ethiopia - Rosalesshire
+D000979,SH002245,Weather Delay,2024-08-22,2024-08-26,Indonesia - East Carriebury
+D000980,SH002246,Weather Delay,2023-03-14,2023-03-17,Rwanda - South Donaldland
+D000981,SH002248,Customs Hold,2023-09-29,2023-09-30,Burundi - West Toni
+D000982,SH002249,Inspection,2024-01-07,2024-01-08,Ethiopia - Lake Nicole
+D000983,SH002251,Customs Hold,2024-06-01,2024-06-02,Brazil - Port Jennamouth
+D000984,SH002252,Carrier Delay,2024-05-16,2024-05-18,Kenya - Smithborough
+D000985,SH002255,Strike,2024-03-09,2024-03-10,Rwanda - Lake Carlos
+D000986,SH002262,Inspection,2025-09-26,2025-09-27,Burundi - Kristintown
+D000987,SH002265,Port Congestion,2023-05-31,2023-06-01,Thailand - South Samuelchester
+D000988,SH002267,Port Congestion,2023-06-03,2023-06-04,Burundi - South Trevor
+D000989,SH002275,Strike,2024-10-23,2024-10-26,Indonesia - Bellfurt
+D000990,SH002277,Documentation Issue,2025-08-02,2025-08-03,Peru - Port Timothyshire
+D000991,SH002281,Port Congestion,2025-01-02,2025-01-06,Indonesia - East Shannon
+D000992,SH002284,Inspection,2024-05-27,2024-05-30,Ethiopia - West Andrewview
+D000993,SH002285,Port Congestion,2025-01-21,2025-01-26,Mexico - North Matthewfurt
+D000994,SH002286,Customs Hold,2024-07-18,2024-07-19,Indonesia - Lake Charles
+D000995,SH002289,Carrier Delay,2023-10-22,2023-10-23,Rwanda - West Brookefort
+D000996,SH002302,Inspection,2025-05-30,2025-06-01,Kenya - South Sherriburgh
+D000997,SH002307,Inspection,2024-12-19,2024-12-20,Colombia - Mooreville
+D000998,SH002308,Customs Hold,2024-05-06,2024-05-07,Nicaragua - Jamieborough
+D000999,SH002312,Inspection,2024-08-12,2024-08-15,Vietnam - Terryside
+D001000,SH002314,Inspection,2025-07-01,2025-07-02,Peru - Donnaport
+D001001,SH002319,Customs Hold,2026-01-28,2026-01-29,Brazil - North Brandon
+D001002,SH002320,Weather Delay,2025-07-23,2025-07-26,Peru - Hernandezstad
+D001003,SH002321,Carrier Delay,2023-09-28,2023-09-30,Brazil - South Christopherfort
+D001004,SH002322,Customs Hold,2023-05-19,2023-05-21,Tanzania - North Anthony
+D001005,SH002323,Port Congestion,2023-11-25,2023-11-27,Kenya - Lake Kelly
+D001006,SH002328,Inspection,2025-11-20,2025-11-21,Nicaragua - South Meganport
+D001007,SH002332,Carrier Delay,2024-01-03,2024-01-07,Ethiopia - Ruizview
+D001008,SH002334,Strike,2024-11-08,2024-11-11,Brazil - Lake Amyburgh
+D001009,SH002335,Strike,2025-04-18,2025-04-19,Brazil - Nicolestad
+D001010,SH002336,Carrier Delay,2024-09-15,2024-09-18,Ethiopia - South Bradley
+D001011,SH002337,Strike,2023-03-13,2023-03-17,Kenya - Marshallbury
+D001012,SH002338,Weather Delay,2023-04-19,2023-04-24,Ethiopia - Anneberg
+D001013,SH002339,Weather Delay,2024-01-08,2024-01-09,Nicaragua - North Elizabethside
+D001014,SH002341,Port Congestion,2023-08-29,2023-09-03,Brazil - Arellanoshire
+D001015,SH002348,Port Congestion,2023-08-02,2023-08-08,Ethiopia - New Bruce
+D001016,SH002350,Documentation Issue,2024-12-20,2024-12-21,Vietnam - Cardenaschester
+D001017,SH002355,Weather Delay,2025-11-17,2025-11-19,Rwanda - Armstrongbury
+D001018,SH002358,Carrier Delay,2023-07-04,2023-07-06,Ethiopia - Evansfurt
+D001019,SH002360,Customs Hold,2024-01-19,2024-01-20,Rwanda - New Ashleyhaven
+D001020,SH002361,Customs Hold,2023-02-07,2023-02-09,Vietnam - North Stacy
+D001021,SH002362,Documentation Issue,2025-09-19,2025-09-20,Vietnam - Thompsonburgh
+D001022,SH002363,Documentation Issue,2025-12-14,2025-12-17,Vietnam - Port James
+D001023,SH002368,Inspection,2023-06-07,2023-06-12,Ethiopia - South Christianchester
+D001024,SH002370,Documentation Issue,2023-06-26,2023-06-30,Peru - Port Courtney
+D001025,SH002371,Inspection,2024-06-02,2024-06-03,Burundi - Luisland
+D001026,SH002372,Customs Hold,2026-01-16,2026-01-17,Peru - South Angelaside
+D001027,SH002373,Documentation Issue,2025-12-15,2025-12-20,Brazil - Melissahaven
+D001028,SH002375,Carrier Delay,2024-01-26,2024-01-27,Burundi - Starktown
+D001029,SH002376,Strike,2024-02-29,2024-03-02,Indonesia - Rodriguezberg
+D001030,SH002380,Strike,2025-03-19,2025-03-22,Kenya - New Brianna
+D001031,SH002381,Weather Delay,2024-10-06,2024-10-08,Indonesia - North Annaville
+D001032,SH002382,Port Congestion,2026-01-03,2026-01-05,Peru - Mikaylastad
+D001033,SH002385,Carrier Delay,2024-01-04,2024-01-07,India - Bakerfort
+D001034,SH002387,Documentation Issue,2023-10-12,2023-10-13,Vietnam - Johnsonview
+D001035,SH002388,Customs Hold,2024-10-10,2024-10-14,Rwanda - Thomasfurt
+D001036,SH002390,Customs Hold,2025-12-12,2025-12-16,Indonesia - South Pamelamouth
+D001037,SH002392,Port Congestion,2025-08-19,2025-08-20,El Salvador - North Julie
+D001038,SH002396,Port Congestion,2024-04-28,2024-04-29,Peru - Pennytown
+D001039,SH002398,Customs Hold,2024-06-28,2024-06-30,Mexico - Lisaport
+D001040,SH002399,Carrier Delay,2025-11-28,2025-11-30,Mexico - Juanfort
+D001041,SH002400,Inspection,2024-01-26,2024-01-27,Colombia - Port Jeremyport
+D001042,SH002403,Documentation Issue,2025-01-21,2025-01-22,Rwanda - Schroedermouth
+D001043,SH002404,Port Congestion,2025-07-27,2025-07-28,Vietnam - Jessicaland
+D001044,SH002405,Inspection,2024-04-21,2024-04-23,Mexico - South Jason
+D001045,SH002406,Weather Delay,2025-06-30,2025-07-01,Tanzania - Figueroahaven
+D001046,SH002407,Customs Hold,2023-09-10,2023-09-11,Rwanda - Lorihaven
+D001047,SH002409,Carrier Delay,2024-01-04,2024-01-08,Kenya - North Larry
+D001048,SH002411,Customs Hold,2025-01-06,2025-01-07,Ethiopia - Taylorhaven
+D001049,SH002412,Inspection,2023-06-18,2023-06-19,Costa Rica - East Jamesborough
+D001050,SH002415,Port Congestion,2024-07-27,2024-07-30,Mexico - East Antonioton
+D001051,SH002416,Weather Delay,2024-02-08,2024-02-09,Indonesia - Janetview
+D001052,SH002417,Inspection,2025-01-04,2025-01-07,Thailand - Madisonhaven
+D001053,SH002421,Inspection,2023-06-28,2023-06-30,Burundi - Reidville
+D001054,SH002423,Customs Hold,2026-01-19,2026-01-20,Mexico - East Nathanmouth
+D001055,SH002424,Documentation Issue,2024-10-04,2024-10-05,Vietnam - Port Thomas
+D001056,SH002425,Strike,2024-03-11,2024-03-13,Brazil - Maxview
+D001057,SH002426,Port Congestion,2025-04-12,2025-04-14,El Salvador - West Anthonyton
+D001058,SH002427,Port Congestion,2024-11-06,2024-11-08,Rwanda - Port Ashley
+D001059,SH002429,Carrier Delay,2023-08-14,2023-08-19,Ethiopia - Port Jeffrey
+D001060,SH002430,Documentation Issue,2024-05-24,2024-05-28,Brazil - Lake Jamie
+D001061,SH002436,Documentation Issue,2024-08-14,2024-08-17,Brazil - Palmertown
+D001062,SH002439,Strike,2024-10-25,2024-10-28,Nicaragua - Buckburgh
+D001063,SH002440,Documentation Issue,2025-08-14,2025-08-17,Vietnam - East Johnnyport
+D001064,SH002441,Port Congestion,2023-09-16,2023-09-18,Peru - Rodneyfurt
+D001065,SH002448,Strike,2024-08-12,2024-08-15,Tanzania - Stephenborough
+D001066,SH002451,Port Congestion,2023-11-30,2023-12-06,Mexico - Turnerhaven
+D001067,SH002452,Strike,2023-07-21,2023-07-23,Indonesia - Silvatown
+D001068,SH002457,Documentation Issue,2023-02-14,2023-02-15,Ethiopia - Annaport
+D001069,SH002462,Strike,2024-04-23,2024-04-24,Brazil - Gabriellefort
+D001070,SH002466,Port Congestion,2023-03-05,2023-03-08,Peru - West Vanessamouth
+D001071,SH002467,Inspection,2023-09-09,2023-09-11,Vietnam - Joseport
+D001072,SH002468,Carrier Delay,2023-08-05,2023-08-06,Kenya - East Zachary
+D001073,SH002470,Weather Delay,2024-10-27,2024-10-29,Vietnam - North Linda
+D001074,SH002472,Customs Hold,2025-04-23,2025-04-30,Peru - Guerreroberg
+D001075,SH002474,Inspection,2025-11-13,2025-11-15,Kenya - Lake Tylerport
+D001076,SH002476,Carrier Delay,2024-11-12,2024-11-16,Guatemala - Rebeccafurt
+D001077,SH002477,Weather Delay,2025-02-28,2025-03-02,Peru - Doyleshire
+D001078,SH002478,Weather Delay,2023-01-31,2023-02-04,Vietnam - West Jessica
+D001079,SH002479,Customs Hold,2025-04-28,2025-05-01,Costa Rica - Lake Amanda
+D001080,SH002480,Inspection,2024-05-14,2024-05-15,Mexico - Knoxstad
+D001081,SH002483,Strike,2024-05-27,2024-05-30,Burundi - Meganside
+D001082,SH002486,Strike,2025-05-31,2025-06-02,Indonesia - West Connor
+D001083,SH002488,Customs Hold,2023-03-08,2023-03-11,Indonesia - Lake Jonathan
+D001084,SH002492,Weather Delay,2024-09-14,2024-09-16,Kenya - Lake Rachel
+D001085,SH002493,Strike,2025-05-19,2025-05-24,Peru - East Michaelport
+D001086,SH002494,Documentation Issue,2025-04-14,2025-04-16,Peru - Frenchmouth
+D001087,SH002496,Documentation Issue,2023-07-21,2023-07-24,Ethiopia - Jorgeport
+D001088,SH002497,Strike,2023-06-10,2023-06-11,Mexico - Yorkfort
+D001089,SH002500,Customs Hold,2023-08-20,2023-08-24,Brazil - Port Cynthiashire
+D001090,SH002502,Documentation Issue,2025-05-01,2025-05-02,Mexico - South Pamelahaven
+D001091,SH002505,Customs Hold,2025-07-23,2025-07-24,Peru - Port Erinhaven
+D001092,SH002506,Port Congestion,2023-06-02,2023-06-04,India - Robertberg
+D001093,SH002511,Inspection,2025-12-05,2025-12-06,Mexico - East Matthew
+D001094,SH002516,Documentation Issue,2026-01-07,2026-01-09,Rwanda - Thomasburgh
+D001095,SH002517,Carrier Delay,2023-04-30,2023-05-02,Peru - South Marvinburgh
+D001096,SH002520,Strike,2023-08-10,2023-08-15,Costa Rica - Cynthiatown
+D001097,SH002521,Port Congestion,2023-05-02,2023-05-04,Burundi - Hillburgh
+D001098,SH002523,Customs Hold,2023-09-13,2023-09-16,Panama - South Kristen
+D001099,SH002525,Customs Hold,2023-03-27,2023-03-29,Ethiopia - East Christinachester
+D001100,SH002529,Inspection,2024-02-27,2024-02-28,Kenya - Pattersonfort
+D001101,SH002530,Port Congestion,2023-09-29,2023-09-30,Ethiopia - Smithside
+D001102,SH002531,Weather Delay,2025-08-18,2025-08-19,Mexico - Lake Nathan
+D001103,SH002532,Weather Delay,2024-06-03,2024-06-04,Rwanda - West Katherinehaven
+D001104,SH002533,Customs Hold,2025-05-11,2025-05-12,Mexico - North Erica
+D001105,SH002534,Strike,2025-02-09,2025-02-11,Peru - East Heather
+D001106,SH002537,Carrier Delay,2024-11-04,2024-11-09,Kenya - Larryville
+D001107,SH002539,Inspection,2024-05-11,2024-05-15,Ethiopia - Gordonport
+D001108,SH002542,Customs Hold,2023-11-11,2023-11-16,Vietnam - North Madison
+D001109,SH002543,Weather Delay,2025-02-24,2025-02-25,Ethiopia - Stacymouth
+D001110,SH002544,Inspection,2025-09-03,2025-09-05,Rwanda - Ryanberg
+D001111,SH002546,Strike,2025-08-15,2025-08-17,Peru - Wendyfort
+D001112,SH002548,Customs Hold,2025-07-07,2025-07-10,Brazil - Karenburgh
+D001113,SH002549,Documentation Issue,2025-03-14,2025-03-15,Ethiopia - Smithbury
+D001114,SH002554,Carrier Delay,2024-05-05,2024-05-06,Burundi - East Jessica
+D001115,SH002556,Documentation Issue,2025-06-21,2025-06-25,Vietnam - North Michael
+D001116,SH002557,Inspection,2025-11-02,2025-11-04,Costa Rica - South Nancyview
+D001117,SH002561,Carrier Delay,2025-06-07,2025-06-08,Brazil - New Virginiaville
+D001118,SH002564,Port Congestion,2024-02-09,2024-02-12,Rwanda - North Hannahchester
+D001119,SH002566,Inspection,2025-08-21,2025-08-24,Peru - Jamesside
+D001120,SH002571,Inspection,2024-04-16,2024-04-18,Rwanda - Thomasberg
+D001121,SH002576,Inspection,2025-01-26,2025-01-27,Peru - Lake Gina
+D001122,SH002579,Inspection,2024-12-06,2024-12-08,Vietnam - West Robertville
+D001123,SH002580,Strike,2024-11-16,2024-11-18,Guatemala - Cindyberg
+D001124,SH002581,Customs Hold,2023-04-05,2023-04-06,Colombia - Rivasville
+D001125,SH002583,Customs Hold,2023-10-19,2023-10-20,Mexico - West Danielville
+D001126,SH002585,Customs Hold,2025-03-24,2025-03-30,Costa Rica - Gonzalezborough
+D001127,SH002588,Port Congestion,2023-08-08,2023-08-10,Kenya - Marieborough
+D001128,SH002589,Inspection,2024-05-14,2024-05-15,Vietnam - Jadeport
+D001129,SH002590,Weather Delay,2025-11-18,2025-11-20,Peru - North Amy
+D001130,SH002591,Port Congestion,2025-06-20,2025-06-21,Indonesia - Lake Sarah
+D001131,SH002592,Weather Delay,2025-12-25,2025-12-28,Ethiopia - Jimmytown
+D001132,SH002593,Inspection,2024-07-22,2024-07-23,Mexico - North Maryfort
+D001133,SH002594,Strike,2025-07-07,2025-07-09,Mexico - North Kimberly
+D001134,SH002596,Inspection,2024-11-01,2024-11-03,Burundi - Lake Jenniferview
+D001135,SH002597,Documentation Issue,2023-12-03,2023-12-06,Panama - South Vanessa
+D001136,SH002598,Port Congestion,2025-01-26,2025-01-27,India - Josephton
+D001137,SH002599,Carrier Delay,2025-06-16,2025-06-17,Peru - Port Greggton
+D001138,SH002601,Carrier Delay,2023-10-31,2023-11-05,Kenya - Michaelmouth
+D001139,SH002602,Carrier Delay,2023-12-23,2023-12-25,Costa Rica - Rodgersville
+D001140,SH002605,Carrier Delay,2023-03-11,2023-03-14,Indonesia - North Melissaburgh
+D001141,SH002607,Carrier Delay,2023-03-30,2023-04-01,Guatemala - Michaelmouth
+D001142,SH002608,Customs Hold,2023-12-01,2023-12-05,Vietnam - Natalieland
+D001143,SH002611,Documentation Issue,2026-01-04,2026-01-06,Ethiopia - Lisaburgh
+D001144,SH002612,Port Congestion,2023-05-05,2023-05-10,Burundi - South Ricardomouth
+D001145,SH002615,Weather Delay,2023-09-11,2023-09-13,Peru - Maryfort
+D001146,SH002617,Port Congestion,2025-12-27,2025-12-30,Peru - Banksburgh
+D001147,SH002619,Carrier Delay,2023-08-06,2023-08-08,El Salvador - East Heatherton
+D001148,SH002626,Carrier Delay,2025-10-13,2025-10-14,Brazil - North Robert
+D001149,SH002627,Strike,2023-02-16,2023-02-17,El Salvador - Phammouth
+D001150,SH002639,Carrier Delay,2023-04-20,2023-04-23,Peru - New Noah
+D001151,SH002640,Strike,2025-11-11,2025-11-12,Ethiopia - Cherylberg
+D001152,SH002641,Inspection,2024-09-22,2024-09-23,El Salvador - Knappville
+D001153,SH002643,Carrier Delay,2023-06-23,2023-06-26,Thailand - Alexanderland
+D001154,SH002646,Carrier Delay,2026-01-10,2026-01-11,Indonesia - Dianatown
+D001155,SH002647,Carrier Delay,2024-05-05,2024-05-06,Peru - Lake Morgan
+D001156,SH002649,Carrier Delay,2024-01-24,2024-01-29,Rwanda - South Dorothybury
+D001157,SH002652,Inspection,2025-04-09,2025-04-13,Indonesia - Reedfurt
+D001158,SH002653,Carrier Delay,2023-04-29,2023-05-01,Mexico - Port Margaret
+D001159,SH002654,Carrier Delay,2023-08-11,2023-08-14,Ethiopia - North Dawnburgh
+D001160,SH002655,Weather Delay,2023-12-11,2023-12-13,Brazil - Christianburgh
+D001161,SH002656,Documentation Issue,2025-12-15,2025-12-18,Ethiopia - Port Travisbury
+D001162,SH002657,Inspection,2024-01-16,2024-01-19,Indonesia - Taraton
+D001163,SH002659,Weather Delay,2025-09-24,2025-09-25,Thailand - New Dawn
+D001164,SH002660,Weather Delay,2025-03-27,2025-03-28,Vietnam - Montoyaland
+D001165,SH002663,Weather Delay,2024-07-07,2024-07-08,Indonesia - Wallaceshire
+D001166,SH002664,Weather Delay,2024-09-09,2024-09-10,Burundi - Millerfort
+D001167,SH002665,Documentation Issue,2023-11-26,2023-11-29,Panama - Stewartfort
+D001168,SH002667,Inspection,2024-09-27,2024-09-28,Thailand - North Richardton
+D001169,SH002669,Inspection,2024-06-04,2024-06-09,Rwanda - Port Christopherport
+D001170,SH002671,Carrier Delay,2024-03-11,2024-03-12,Tanzania - Lake Emily
+D001171,SH002672,Customs Hold,2025-05-11,2025-05-12,Indonesia - Michaelton
+D001172,SH002676,Customs Hold,2024-06-17,2024-06-18,Colombia - Port Shawn
+D001173,SH002677,Inspection,2025-02-28,2025-03-01,Tanzania - Moranstad
+D001174,SH002678,Port Congestion,2024-06-17,2024-06-22,Mexico - Wilsonbury
+D001175,SH002679,Strike,2023-10-22,2023-10-24,Indonesia - West Michaelport
+D001176,SH002680,Strike,2025-09-03,2025-09-04,Brazil - Jacquelineton
+D001177,SH002685,Port Congestion,2024-05-02,2024-05-07,Peru - South Donald
+D001178,SH002690,Port Congestion,2025-10-27,2025-10-28,Ethiopia - Rodriguezborough
+D001179,SH002692,Carrier Delay,2023-12-18,2023-12-19,Rwanda - North Sarah
+D001180,SH002693,Customs Hold,2023-06-15,2023-06-19,Vietnam - Lewisborough
+D001181,SH002695,Customs Hold,2025-11-05,2025-11-08,Colombia - Danielchester
+D001182,SH002696,Inspection,2024-10-28,2024-11-02,Peru - Lake Maryshire
+D001183,SH002702,Port Congestion,2024-01-09,2024-01-11,Vietnam - Port Patriciamouth
+D001184,SH002703,Carrier Delay,2023-02-26,2023-02-28,Burundi - South Adam
+D001185,SH002706,Documentation Issue,2025-07-24,2025-07-25,Rwanda - New Savannahshire
+D001186,SH002708,Weather Delay,2023-10-25,2023-10-27,Ethiopia - Glassburgh
+D001187,SH002710,Strike,2024-01-08,2024-01-12,Vietnam - Lake Lisa
+D001188,SH002712,Weather Delay,2024-12-20,2024-12-21,India - South Dianemouth
+D001189,SH002716,Port Congestion,2024-03-07,2024-03-08,Vietnam - Barnesbury
+D001190,SH002721,Carrier Delay,2024-05-28,2024-05-29,Indonesia - Raymondmouth
+D001191,SH002723,Weather Delay,2024-03-30,2024-04-01,Peru - Shawnberg
+D001192,SH002727,Port Congestion,2024-09-26,2024-09-30,Kenya - South Carrie
+D001193,SH002728,Port Congestion,2025-12-13,2025-12-14,Brazil - Meganside
+D001194,SH002730,Inspection,2025-02-10,2025-02-11,Peru - Jenniferside
+D001195,SH002731,Weather Delay,2025-04-28,2025-05-03,Costa Rica - East Jason
+D001196,SH002733,Customs Hold,2025-02-13,2025-02-14,Tanzania - Glendaberg
+D001197,SH002737,Carrier Delay,2025-09-05,2025-09-09,Burundi - New Amy
+D001198,SH002739,Documentation Issue,2023-09-27,2023-09-28,Brazil - Jenniferstad
+D001199,SH002743,Inspection,2025-09-19,2025-09-20,Mexico - Aguilarchester
+D001200,SH002744,Customs Hold,2023-10-21,2023-10-24,Ethiopia - Nataliechester
+D001201,SH002745,Customs Hold,2026-01-01,2026-01-02,Burundi - New Danielfurt
+D001202,SH002747,Carrier Delay,2024-01-19,2024-01-21,Vietnam - North Ellen
+D001203,SH002752,Carrier Delay,2023-09-29,2023-09-30,Burundi - West Karen
+D001204,SH002756,Customs Hold,2023-05-09,2023-05-11,Mexico - West Frances
+D001205,SH002760,Strike,2025-10-18,2025-10-19,Mexico - Port Bryan
+D001206,SH002761,Carrier Delay,2025-10-26,2025-10-30,Vietnam - Jamesside
+D001207,SH002762,Inspection,2025-06-18,2025-06-19,Rwanda - West Lisaville
+D001208,SH002763,Strike,2024-03-10,2024-03-11,Costa Rica - Lake Deborah
+D001209,SH002764,Carrier Delay,2024-04-11,2024-04-12,El Salvador - Youngport
+D001210,SH002766,Customs Hold,2024-05-22,2024-05-24,Tanzania - South Paulmouth
+D001211,SH002767,Customs Hold,2023-10-19,2023-10-22,Costa Rica - North Juliaborough
+D001212,SH002774,Documentation Issue,2023-07-15,2023-07-17,Brazil - Greerstad
+D001213,SH002776,Documentation Issue,2025-10-16,2025-10-17,Panama - Port Jenny
+D001214,SH002778,Port Congestion,2023-05-22,2023-05-23,Ethiopia - West Shane
+D001215,SH002779,Inspection,2024-09-20,2024-09-23,Panama - East Sydneyhaven
+D001216,SH002781,Carrier Delay,2023-04-22,2023-04-24,Brazil - South Billyview
+D001217,SH002783,Carrier Delay,2023-04-11,2023-04-16,Costa Rica - Davidshire
+D001218,SH002784,Weather Delay,2024-08-01,2024-08-02,Peru - Adammouth
+D001219,SH002787,Port Congestion,2024-03-08,2024-03-11,Peru - North Eric
+D001220,SH002788,Inspection,2025-11-08,2025-11-10,Brazil - Candiceport
+D001221,SH002789,Inspection,2023-04-21,2023-04-23,Kenya - Tylerside
+D001222,SH002792,Documentation Issue,2025-08-26,2025-08-27,Kenya - Charlesmouth
+D001223,SH002793,Customs Hold,2024-07-18,2024-07-22,Burundi - East Abigail
+D001224,SH002794,Documentation Issue,2024-11-05,2024-11-08,Kenya - South Amy
+D001225,SH002795,Carrier Delay,2023-12-16,2023-12-18,Costa Rica - Davisbury
+D001226,SH002800,Weather Delay,2023-10-23,2023-10-24,Ethiopia - Lake Martin
+D001227,SH002804,Carrier Delay,2025-11-09,2025-11-11,Vietnam - Kellyhaven
+D001228,SH002805,Documentation Issue,2023-04-11,2023-04-12,Kenya - Barajastown
+D001229,SH002806,Inspection,2023-05-07,2023-05-12,Costa Rica - Lake Michaelbury
+D001230,SH002807,Customs Hold,2024-03-13,2024-03-14,Guatemala - North Felicia
+D001231,SH002809,Weather Delay,2023-09-12,2023-09-13,Mexico - Patrickville
+D001232,SH002811,Weather Delay,2025-12-02,2025-12-03,Mexico - Scottport
+D001233,SH002813,Port Congestion,2025-03-28,2025-03-31,Ethiopia - New Lynnstad
+D001234,SH002814,Carrier Delay,2025-08-09,2025-08-10,Ethiopia - Tuckerport
+D001235,SH002816,Weather Delay,2025-10-15,2025-10-18,Costa Rica - West Willie
+D001236,SH002817,Strike,2024-11-10,2024-11-13,Tanzania - East Teresaside
+D001237,SH002819,Weather Delay,2023-08-16,2023-08-18,Burundi - Lake Cameronborough
+D001238,SH002821,Strike,2024-11-19,2024-11-21,Ethiopia - Houstonborough
+D001239,SH002826,Documentation Issue,2025-02-02,2025-02-04,Peru - Lucasland
+D001240,SH002827,Strike,2024-03-11,2024-03-14,Costa Rica - North Stephen
+D001241,SH002828,Port Congestion,2024-10-11,2024-10-12,Vietnam - Benjaminland
+D001242,SH002830,Carrier Delay,2024-03-29,2024-04-03,Vietnam - East Lauraside
+D001243,SH002832,Inspection,2025-11-29,2025-11-30,Ethiopia - New Lorraineview
+D001244,SH002835,Customs Hold,2023-03-25,2023-03-26,Ethiopia - Hughesfurt
+D001245,SH002836,Weather Delay,2024-03-16,2024-03-19,Ethiopia - Stewartfurt
+D001246,SH002838,Documentation Issue,2025-03-10,2025-03-12,India - New Adamland
+D001247,SH002839,Carrier Delay,2024-05-20,2024-05-21,El Salvador - Lake Melaniestad
+D001248,SH002844,Strike,2026-01-15,2026-01-20,Ethiopia - West Kristinport
+D001249,SH002846,Inspection,2024-09-28,2024-09-29,Ethiopia - West Kathymouth
+D001250,SH002848,Documentation Issue,2025-04-18,2025-04-19,Ethiopia - Fostertown
+D001251,SH002849,Weather Delay,2024-05-23,2024-05-25,Peru - Moorebury
+D001252,SH002850,Port Congestion,2025-03-01,2025-03-02,Ethiopia - Lake Peter
+D001253,SH002851,Strike,2025-08-07,2025-08-09,Peru - Susanberg
+D001254,SH002852,Customs Hold,2023-01-30,2023-02-02,Tanzania - Ericastad
+D001255,SH002854,Customs Hold,2024-05-22,2024-05-24,Brazil - New Nancyberg
+D001256,SH002855,Inspection,2025-07-10,2025-07-11,Vietnam - North Adamfurt
+D001257,SH002860,Port Congestion,2024-12-01,2024-12-04,Brazil - West Jasonstad
+D001258,SH002861,Carrier Delay,2023-12-12,2023-12-18,Ethiopia - South Rebecca
+D001259,SH002864,Inspection,2024-01-18,2024-01-20,Rwanda - East Jack
+D001260,SH002865,Customs Hold,2025-11-25,2025-11-28,Kenya - Jamesburgh
+D001261,SH002868,Weather Delay,2025-07-08,2025-07-09,Brazil - Port Karenside
+D001262,SH002873,Port Congestion,2024-12-22,2024-12-25,Mexico - Newmanland
+D001263,SH002874,Port Congestion,2023-12-03,2023-12-06,Peru - Emilyview
+D001264,SH002875,Carrier Delay,2024-05-21,2024-05-23,India - East Jessicafort
+D001265,SH002878,Documentation Issue,2024-04-28,2024-04-30,Ethiopia - Michaelbury
+D001266,SH002883,Customs Hold,2023-08-14,2023-08-16,Vietnam - West Christineborough
+D001267,SH002888,Strike,2025-04-01,2025-04-02,Nicaragua - Toddmouth
+D001268,SH002890,Weather Delay,2023-12-30,2023-12-31,Kenya - Heatherberg
+D001269,SH002891,Inspection,2023-08-30,2023-09-02,Peru - Lindseychester
+D001270,SH002893,Weather Delay,2025-09-23,2025-09-27,Costa Rica - North Lawrence
+D001271,SH002895,Carrier Delay,2026-01-13,2026-01-15,Brazil - Lake Jodi
+D001272,SH002901,Weather Delay,2023-10-17,2023-10-19,Peru - Hillstad
+D001273,SH002903,Port Congestion,2025-10-25,2025-10-27,Indonesia - Lake Jessica
+D001274,SH002905,Port Congestion,2023-03-29,2023-03-30,Peru - Fordstad
+D001275,SH002907,Customs Hold,2023-07-14,2023-07-15,Vietnam - Tonyville
+D001276,SH002916,Port Congestion,2025-12-31,2026-01-02,Brazil - Lake Catherine
+D001277,SH002917,Weather Delay,2023-09-04,2023-09-06,Thailand - Micheleberg
+D001278,SH002918,Carrier Delay,2023-09-27,2023-09-30,Ethiopia - West Jessica
+D001279,SH002921,Inspection,2024-05-19,2024-05-22,Vietnam - Lake Charlestown
+D001280,SH002924,Port Congestion,2025-08-29,2025-08-31,Vietnam - Port Bonniefurt
+D001281,SH002925,Inspection,2023-09-08,2023-09-11,Indonesia - North Andrea
+D001282,SH002927,Carrier Delay,2024-08-29,2024-08-31,Peru - Valdezberg
+D001283,SH002929,Documentation Issue,2024-04-24,2024-04-26,Burundi - Philipshire
+D001284,SH002930,Inspection,2024-06-07,2024-06-08,Peru - Dennishaven
+D001285,SH002938,Weather Delay,2024-12-08,2024-12-09,Vietnam - South Michaeltown
+D001286,SH002944,Carrier Delay,2024-05-09,2024-05-12,Tanzania - Port Tamara
+D001287,SH002948,Customs Hold,2024-04-15,2024-04-17,Peru - Port Willie
+D001288,SH002952,Port Congestion,2024-12-10,2024-12-13,Burundi - Mooreshire
+D001289,SH002954,Inspection,2024-04-12,2024-04-13,Mexico - Lake Jessica
+D001290,SH002955,Weather Delay,2023-06-11,2023-06-12,Guatemala - Billyfort
+D001291,SH002956,Weather Delay,2024-09-16,2024-09-17,Rwanda - North Joseph
+D001292,SH002957,Documentation Issue,2025-08-07,2025-08-10,Ethiopia - North Elizabeth
+D001293,SH002958,Port Congestion,2025-05-29,2025-05-31,Mexico - Paulmouth
+D001294,SH002961,Port Congestion,2025-06-07,2025-06-08,Peru - North Tinamouth
+D001295,SH002963,Weather Delay,2025-11-12,2025-11-13,Tanzania - Lake Tanyaview
+D001296,SH002964,Customs Hold,2024-06-01,2024-06-04,Brazil - Bethshire
+D001297,SH002966,Strike,2025-03-23,2025-03-24,Vietnam - South Desiree
+D001298,SH002972,Documentation Issue,2025-02-02,2025-02-03,Peru - Brianaland
+D001299,SH002973,Documentation Issue,2024-11-12,2024-11-13,Nicaragua - Nicholasbury
+D001300,SH002976,Inspection,2024-01-09,2024-01-10,Rwanda - Gomezstad
+D001301,SH002977,Port Congestion,2023-01-25,2023-01-29,Mexico - Sparkstown
+D001302,SH002978,Documentation Issue,2023-04-30,2023-05-03,Nicaragua - South Gabriel
+D001303,SH002979,Strike,2023-10-30,2023-11-04,Costa Rica - New Dawnborough
+D001304,SH002980,Documentation Issue,2025-12-04,2025-12-06,Burundi - East Eric
+D001305,SH002983,Customs Hold,2024-03-13,2024-03-14,Mexico - Lake Jerrymouth
+D001306,SH002984,Port Congestion,2025-05-04,2025-05-07,Rwanda - South Emmafort
+D001307,SH002985,Inspection,2025-06-20,2025-06-22,Burundi - New Evan
+D001308,SH002986,Customs Hold,2023-05-13,2023-05-14,Brazil - Johnsonton
+D001309,SH002988,Carrier Delay,2026-01-19,2026-01-21,Indonesia - New Brittany
+D001310,SH002989,Documentation Issue,2023-03-28,2023-03-29,El Salvador - Lake William
+D001311,SH002990,Strike,2025-03-19,2025-03-20,Kenya - North Gabriel
+D001312,SH002991,Strike,2023-08-08,2023-08-09,Burundi - New Susan
+D001313,SH002995,Carrier Delay,2023-09-09,2023-09-10,Kenya - Lake Jessicaport
+D001314,SH002998,Strike,2025-07-04,2025-07-06,Costa Rica - East Shanefort
+D001315,SH002999,Documentation Issue,2025-11-25,2025-11-28,Brazil - Jacksonchester
+D001316,SH003004,Inspection,2025-08-24,2025-08-25,Panama - Port Brandi
+D001317,SH003005,Inspection,2023-02-06,2023-02-08,Ethiopia - New Donna
+D001318,SH003006,Carrier Delay,2023-09-11,2023-09-12,Brazil - Garymouth
+D001319,SH003009,Strike,2025-09-07,2025-09-08,Kenya - Carlsonland
+D001320,SH003016,Documentation Issue,2025-11-03,2025-11-04,Brazil - South Paul
+D001321,SH003017,Customs Hold,2023-12-07,2023-12-08,Vietnam - North Jameshaven
+D001322,SH003018,Documentation Issue,2024-12-28,2024-12-29,Nicaragua - Serranoville
+D001323,SH003019,Port Congestion,2023-07-14,2023-07-15,Peru - South Rachel
+D001324,SH003022,Customs Hold,2023-11-25,2023-11-28,Vietnam - Port Amandaville
+D001325,SH003023,Customs Hold,2025-11-11,2025-11-12,Rwanda - South Donnaside
+D001326,SH003024,Weather Delay,2023-03-25,2023-03-26,Indonesia - Port Erikachester
+D001327,SH003025,Strike,2024-12-04,2024-12-09,Panama - Woodton
+D001328,SH003027,Carrier Delay,2023-02-25,2023-02-28,India - Perezfort
+D001329,SH003028,Weather Delay,2024-05-19,2024-05-21,Rwanda - Bellshire
+D001330,SH003029,Inspection,2024-01-19,2024-01-20,Vietnam - South Dennisfort
+D001331,SH003034,Customs Hold,2023-02-05,2023-02-06,Vietnam - Port Christopher
+D001332,SH003040,Carrier Delay,2023-12-25,2023-12-27,Brazil - Scotttown
+D001333,SH003048,Customs Hold,2025-01-11,2025-01-13,Vietnam - New Alexandrahaven
+D001334,SH003053,Inspection,2025-03-14,2025-03-18,Nicaragua - South Diamondmouth
+D001335,SH003055,Documentation Issue,2025-03-25,2025-03-27,Burundi - Coxberg
+D001336,SH003057,Customs Hold,2023-06-16,2023-06-20,Vietnam - Pearsonview
+D001337,SH003058,Carrier Delay,2024-07-18,2024-07-21,Costa Rica - Melissachester
+D001338,SH003060,Port Congestion,2024-05-24,2024-05-27,Peru - Cherylfurt
+D001339,SH003062,Weather Delay,2024-05-30,2024-05-31,Kenya - South Andrea
+D001340,SH003064,Inspection,2025-08-21,2025-08-22,Mexico - Whiteside
+D001341,SH003066,Port Congestion,2024-12-31,2025-01-02,Brazil - Kingport
+D001342,SH003067,Customs Hold,2023-09-16,2023-09-17,Indonesia - Kimfurt
+D001343,SH003068,Strike,2023-08-05,2023-08-07,Costa Rica - Port Michelle
+D001344,SH003069,Weather Delay,2024-05-16,2024-05-18,Costa Rica - Lake Jerryburgh
+D001345,SH003072,Strike,2024-12-18,2024-12-21,Nicaragua - East Williammouth
+D001346,SH003076,Inspection,2024-02-04,2024-02-08,Mexico - East Paultown
+D001347,SH003077,Customs Hold,2023-11-08,2023-11-15,Tanzania - Port Dustinchester
+D001348,SH003078,Documentation Issue,2025-06-19,2025-06-20,Vietnam - North Josestad
+D001349,SH003079,Inspection,2025-04-06,2025-04-07,Ethiopia - New Benjaminfurt
+D001350,SH003080,Documentation Issue,2025-07-06,2025-07-07,Tanzania - Mendezhaven
+D001351,SH003082,Carrier Delay,2025-06-10,2025-06-11,Tanzania - Jenniferton
+D001352,SH003084,Customs Hold,2023-11-04,2023-11-05,Costa Rica - Lake Troy
+D001353,SH003086,Port Congestion,2024-03-01,2024-03-02,Indonesia - East Melissahaven
+D001354,SH003087,Port Congestion,2024-07-14,2024-07-17,Vietnam - Jameshaven
+D001355,SH003088,Strike,2024-05-09,2024-05-12,Indonesia - New Gavin
+D001356,SH003090,Weather Delay,2024-01-10,2024-01-14,Tanzania - West Johntown
+D001357,SH003095,Customs Hold,2025-03-01,2025-03-02,Burundi - North Wendy
+D001358,SH003097,Strike,2023-05-05,2023-05-07,India - Gomezfurt
+D001359,SH003098,Port Congestion,2024-11-24,2024-11-27,Mexico - Willishaven
+D001360,SH003100,Customs Hold,2023-05-27,2023-05-30,Ethiopia - Lake Janeland
+D001361,SH003102,Strike,2025-03-12,2025-03-16,Costa Rica - Jessicaside
+D001362,SH003103,Carrier Delay,2023-07-06,2023-07-08,Costa Rica - Michaelview
+D001363,SH003108,Documentation Issue,2024-07-15,2024-07-18,Burundi - New Sylvia
+D001364,SH003109,Documentation Issue,2024-12-24,2024-12-26,Burundi - Spearsshire
+D001365,SH003112,Documentation Issue,2023-03-22,2023-03-25,India - West Gregoryhaven
+D001366,SH003113,Inspection,2024-08-30,2024-09-03,Costa Rica - New Charlesport
+D001367,SH003114,Weather Delay,2024-12-14,2024-12-15,Burundi - Staceyhaven
+D001368,SH003117,Documentation Issue,2025-05-30,2025-06-01,Vietnam - Nancyshire
+D001369,SH003119,Customs Hold,2023-03-21,2023-03-25,Peru - Heatherfurt
+D001370,SH003120,Weather Delay,2023-06-30,2023-07-01,Rwanda - Carrillomouth
+D001371,SH003121,Weather Delay,2024-12-07,2024-12-09,Mexico - Maldonadoshire
+D001372,SH003122,Customs Hold,2023-07-13,2023-07-17,Colombia - South Darrenland
+D001373,SH003133,Customs Hold,2025-11-10,2025-11-11,Mexico - Schultzbury
+D001374,SH003136,Inspection,2025-11-16,2025-11-17,Ethiopia - Port Leslie
+D001375,SH003138,Weather Delay,2024-12-26,2024-12-27,Ethiopia - Zacharytown
+D001376,SH003140,Customs Hold,2023-03-25,2023-03-29,Guatemala - Johnland
+D001377,SH003142,Carrier Delay,2025-09-19,2025-09-21,Ethiopia - Nunezmouth
+D001378,SH003143,Port Congestion,2025-06-11,2025-06-12,Peru - New Sarahfort
+D001379,SH003144,Inspection,2023-03-22,2023-03-29,Brazil - Michaelshire
+D001380,SH003146,Customs Hold,2025-09-23,2025-09-27,Thailand - Ianborough
+D001381,SH003148,Customs Hold,2025-12-21,2025-12-22,Peru - Mclaughlinbury
+D001382,SH003152,Port Congestion,2025-05-17,2025-05-18,Vietnam - Port Joseph
+D001383,SH003154,Customs Hold,2024-02-27,2024-02-28,Colombia - East Mary
+D001384,SH003158,Port Congestion,2025-03-26,2025-03-29,Vietnam - Ericville
+D001385,SH003159,Inspection,2024-05-14,2024-05-15,Vietnam - North Emmafort
+D001386,SH003166,Port Congestion,2025-01-07,2025-01-09,Ethiopia - Port Mercedeston
+D001387,SH003168,Documentation Issue,2024-09-02,2024-09-04,Vietnam - Watsonmouth
+D001388,SH003170,Strike,2024-08-16,2024-08-18,Colombia - Villanuevashire
+D001389,SH003171,Port Congestion,2025-04-18,2025-04-19,Costa Rica - Travishaven
+D001390,SH003175,Weather Delay,2023-01-15,2023-01-17,El Salvador - Raymondshire
+D001391,SH003180,Port Congestion,2025-07-19,2025-07-20,Mexico - North Alicia
+D001392,SH003181,Documentation Issue,2025-10-31,2025-11-01,Vietnam - Mendozaside
+D001393,SH003185,Documentation Issue,2023-05-11,2023-05-12,Indonesia - New Michaelburgh
+D001394,SH003186,Documentation Issue,2024-03-31,2024-04-03,Brazil - Brayhaven
+D001395,SH003187,Documentation Issue,2024-05-24,2024-05-26,Nicaragua - Stewarttown
+D001396,SH003189,Customs Hold,2024-08-08,2024-08-10,Nicaragua - Lake Jasonshire
+D001397,SH003190,Documentation Issue,2025-04-08,2025-04-09,Rwanda - West Michaelview
+D001398,SH003191,Customs Hold,2025-10-21,2025-10-25,Nicaragua - New Jose
+D001399,SH003193,Documentation Issue,2024-06-11,2024-06-15,Peru - Thomasmouth
+D001400,SH003195,Inspection,2025-07-19,2025-07-24,Costa Rica - Ivanchester
+D001401,SH003196,Inspection,2024-03-24,2024-03-25,Peru - South Jaclyn
+D001402,SH003198,Inspection,2024-12-18,2024-12-19,Brazil - Michaelfurt
+D001403,SH003203,Documentation Issue,2023-06-18,2023-06-19,Costa Rica - Shannonshire
+D001404,SH003204,Strike,2025-12-03,2025-12-06,Vietnam - New Gina
+D001405,SH003208,Customs Hold,2023-02-28,2023-03-03,Mexico - Lake Josephbury
+D001406,SH003210,Strike,2025-09-30,2025-10-01,Burundi - Chaseborough
+D001407,SH003211,Inspection,2024-12-16,2024-12-22,Guatemala - Port Susan
+D001408,SH003212,Strike,2024-01-03,2024-01-04,Mexico - South Linda
+D001409,SH003216,Weather Delay,2024-01-07,2024-01-08,Tanzania - South Victor
+D001410,SH003218,Customs Hold,2025-03-06,2025-03-09,Rwanda - Kristenport
+D001411,SH003220,Customs Hold,2024-07-01,2024-07-02,Kenya - Annashire
+D001412,SH003221,Strike,2023-08-10,2023-08-12,Burundi - South Coreyburgh
+D001413,SH003224,Weather Delay,2024-11-11,2024-11-14,Kenya - East Lisafort
+D001414,SH003225,Inspection,2023-08-11,2023-08-15,Costa Rica - South Julieview
+D001415,SH003227,Documentation Issue,2024-10-05,2024-10-06,Tanzania - Michaelside
+D001416,SH003229,Weather Delay,2023-03-15,2023-03-16,Vietnam - Mauricechester
+D001417,SH003230,Customs Hold,2025-12-10,2025-12-12,Ethiopia - West Michelleborough
+D001418,SH003231,Carrier Delay,2023-12-09,2023-12-12,Ethiopia - Port Justin
+D001419,SH003232,Weather Delay,2025-03-06,2025-03-09,Brazil - Emilyfort
+D001420,SH003233,Strike,2023-02-16,2023-02-18,Rwanda - Prestonfurt
+D001421,SH003235,Port Congestion,2024-11-15,2024-11-19,Peru - Stevenberg
+D001422,SH003236,Customs Hold,2024-01-30,2024-01-31,Costa Rica - Lake Lindsey
+D001423,SH003238,Port Congestion,2024-08-07,2024-08-10,Indonesia - Robertshire
+D001424,SH003239,Carrier Delay,2023-04-20,2023-04-21,Rwanda - Sweeneyland
+D001425,SH003245,Carrier Delay,2023-03-04,2023-03-08,India - East Matthewmouth
+D001426,SH003246,Strike,2024-11-13,2024-11-16,Burundi - Deniseview
+D001427,SH003247,Customs Hold,2023-10-08,2023-10-14,Indonesia - Nelsonmouth
+D001428,SH003249,Documentation Issue,2023-10-07,2023-10-11,Burundi - Juliehaven
+D001429,SH003251,Carrier Delay,2025-02-02,2025-02-04,Nicaragua - Gutierrezburgh
+D001430,SH003254,Customs Hold,2025-09-16,2025-09-19,Guatemala - East Jessicaview
+D001431,SH003255,Port Congestion,2025-01-21,2025-01-24,Tanzania - East Garrettville
+D001432,SH003259,Port Congestion,2024-07-10,2024-07-12,Vietnam - North Sharonfort
+D001433,SH003261,Weather Delay,2023-05-17,2023-05-19,Indonesia - North Kellihaven
+D001434,SH003264,Strike,2024-10-20,2024-10-22,Tanzania - North Joseberg
+D001435,SH003265,Weather Delay,2025-12-24,2025-12-29,Vietnam - Lake Sarahfurt
+D001436,SH003266,Inspection,2024-08-09,2024-08-10,Ethiopia - Jeromeport
+D001437,SH003268,Customs Hold,2025-10-23,2025-10-24,Thailand - Simsberg
+D001438,SH003269,Inspection,2023-12-18,2023-12-19,Indonesia - North Austin
+D001439,SH003270,Inspection,2025-05-01,2025-05-02,Mexico - Michellemouth
+D001440,SH003272,Inspection,2024-01-01,2024-01-02,Ethiopia - Mcdonaldside
+D001441,SH003273,Customs Hold,2024-04-22,2024-04-25,Vietnam - Amyberg
+D001442,SH003274,Port Congestion,2025-04-09,2025-04-11,Thailand - New Carla
+D001443,SH003275,Carrier Delay,2024-12-21,2024-12-23,Rwanda - Millsside
+D001444,SH003276,Strike,2023-08-22,2023-08-24,Indonesia - Reginafort
+D001445,SH003278,Carrier Delay,2024-08-24,2024-08-25,Tanzania - Port Christopher
+D001446,SH003281,Customs Hold,2024-10-07,2024-10-08,Costa Rica - Michaelview
+D001447,SH003282,Documentation Issue,2023-10-27,2023-10-29,Costa Rica - West Alex
+D001448,SH003286,Strike,2025-09-08,2025-09-09,Rwanda - West Justin
+D001449,SH003288,Inspection,2023-12-12,2023-12-13,Vietnam - Lake Sandrafort
+D001450,SH003289,Documentation Issue,2024-12-27,2024-12-28,Costa Rica - Albertchester
+D001451,SH003292,Carrier Delay,2025-04-30,2025-05-01,Vietnam - Carlatown
+D001452,SH003293,Port Congestion,2025-10-21,2025-10-24,Mexico - Jacobside
+D001453,SH003295,Port Congestion,2023-10-05,2023-10-07,Tanzania - Fosterburgh
+D001454,SH003298,Carrier Delay,2025-04-08,2025-04-09,Nicaragua - Claytonbury
+D001455,SH003307,Inspection,2024-01-26,2024-01-28,Kenya - Christianbury
+D001456,SH003308,Inspection,2023-06-02,2023-06-04,Costa Rica - Justinside
+D001457,SH003310,Carrier Delay,2024-11-22,2024-11-23,Tanzania - Robertland
+D001458,SH003313,Port Congestion,2024-08-19,2024-08-22,Peru - East Keith
+D001459,SH003315,Inspection,2023-08-29,2023-09-02,Vietnam - Williamsonview
+D001460,SH003316,Customs Hold,2024-09-06,2024-09-07,Indonesia - Lopeztown
+D001461,SH003317,Customs Hold,2024-02-26,2024-02-27,Mexico - North Tara
+D001462,SH003321,Documentation Issue,2025-05-08,2025-05-09,Guatemala - East Teresaport
+D001463,SH003322,Customs Hold,2023-05-06,2023-05-09,Peru - Davidmouth
+D001464,SH003323,Carrier Delay,2025-03-29,2025-03-30,Rwanda - East Christophertown
+D001465,SH003324,Inspection,2023-07-09,2023-07-10,Ethiopia - Robinsonchester
+D001466,SH003326,Carrier Delay,2024-10-06,2024-10-07,Ethiopia - Kristifort
+D001467,SH003329,Customs Hold,2023-06-02,2023-06-04,Mexico - Steventon
+D001468,SH003330,Weather Delay,2023-09-12,2023-09-13,Mexico - Christopherberg
+D001469,SH003341,Customs Hold,2025-08-07,2025-08-08,Rwanda - West Kimberlyland
+D001470,SH003343,Inspection,2024-12-16,2024-12-19,Costa Rica - Whiteview
+D001471,SH003344,Port Congestion,2025-07-05,2025-07-07,Kenya - Claytonville
+D001472,SH003347,Carrier Delay,2025-04-07,2025-04-08,Brazil - South Kelsey
+D001473,SH003348,Weather Delay,2025-08-24,2025-08-25,Colombia - Wrightton
+D001474,SH003350,Strike,2023-02-21,2023-02-22,India - South Jill
+D001475,SH003352,Carrier Delay,2025-07-21,2025-07-27,Tanzania - New Elizabethborough
+D001476,SH003355,Customs Hold,2023-10-25,2023-10-27,Vietnam - Priceport
+D001477,SH003356,Carrier Delay,2024-09-09,2024-09-10,Ethiopia - Ericton
+D001478,SH003364,Strike,2026-01-06,2026-01-08,Brazil - West Timothyport
+D001479,SH003365,Strike,2023-10-01,2023-10-02,El Salvador - West Paige
+D001480,SH003366,Inspection,2024-11-11,2024-11-12,Costa Rica - North Joel
+D001481,SH003369,Weather Delay,2025-12-06,2025-12-09,Vietnam - Nguyenburgh
+D001482,SH003370,Strike,2024-01-28,2024-01-31,Tanzania - Brendafurt
+D001483,SH003373,Weather Delay,2024-08-04,2024-08-06,Brazil - North Tanya
+D001484,SH003376,Weather Delay,2023-11-17,2023-11-19,Vietnam - Barkerberg
+D001485,SH003380,Carrier Delay,2023-11-07,2023-11-09,Indonesia - Kellibury
+D001486,SH003382,Weather Delay,2024-07-17,2024-07-20,Brazil - South Christopher
+D001487,SH003383,Documentation Issue,2024-12-15,2024-12-16,Peru - Sarahton
+D001488,SH003386,Weather Delay,2025-05-16,2025-05-17,Mexico - West Deannaside
+D001489,SH003387,Documentation Issue,2024-01-16,2024-01-17,Ethiopia - East Tonymouth
+D001490,SH003389,Documentation Issue,2025-09-11,2025-09-13,Thailand - Lindamouth
+D001491,SH003390,Weather Delay,2024-10-19,2024-10-21,Ethiopia - North Hannah
+D001492,SH003393,Inspection,2025-10-08,2025-10-10,Indonesia - Jenniferview
+D001493,SH003396,Documentation Issue,2023-08-06,2023-08-09,Nicaragua - South Jasmineside
+D001494,SH003398,Carrier Delay,2025-05-19,2025-05-22,Guatemala - Amyfort
+D001495,SH003402,Strike,2023-02-13,2023-02-16,Burundi - New Jacob
+D001496,SH003404,Customs Hold,2024-07-04,2024-07-08,Thailand - Mariomouth
+D001497,SH003408,Weather Delay,2025-12-19,2025-12-20,Vietnam - Mikaylaside
+D001498,SH003409,Customs Hold,2024-05-09,2024-05-14,Indonesia - North Amanda
+D001499,SH003412,Inspection,2024-05-24,2024-05-27,Costa Rica - Phillipsview
+D001500,SH003414,Strike,2023-05-22,2023-05-23,Vietnam - Shawnhaven
+D001501,SH003420,Port Congestion,2025-06-10,2025-06-12,Peru - Grosstown
+D001502,SH003424,Port Congestion,2023-03-20,2023-03-26,Colombia - Kimberlybury
+D001503,SH003425,Carrier Delay,2025-05-14,2025-05-15,Peru - Jenniferside
+D001504,SH003426,Weather Delay,2023-08-16,2023-08-17,Rwanda - Leefort
+D001505,SH003429,Weather Delay,2024-12-31,2025-01-01,Vietnam - New Justin
+D001506,SH003430,Customs Hold,2026-01-02,2026-01-04,Thailand - Davidsonville
+D001507,SH003431,Port Congestion,2023-05-23,2023-05-24,Indonesia - New Donnaton
+D001508,SH003437,Inspection,2025-01-14,2025-01-15,Ethiopia - East Morgan
+D001509,SH003438,Port Congestion,2023-12-16,2023-12-18,Thailand - North Todd
+D001510,SH003439,Strike,2024-09-08,2024-09-09,Rwanda - North Ashleyfurt
+D001511,SH003440,Documentation Issue,2023-04-09,2023-04-10,Tanzania - Foxshire
+D001512,SH003443,Port Congestion,2024-05-04,2024-05-08,Ethiopia - Brandonbury
+D001513,SH003446,Customs Hold,2023-11-28,2023-11-29,Peru - North Sarahborough
+D001514,SH003448,Carrier Delay,2024-01-24,2024-01-29,Burundi - Hebertland
+D001515,SH003450,Port Congestion,2023-04-12,2023-04-13,Peru - Owenton
+D001516,SH003456,Port Congestion,2023-10-02,2023-10-06,Vietnam - Angelachester
+D001517,SH003458,Carrier Delay,2023-10-10,2023-10-13,Brazil - Lauraton
+D001518,SH003460,Strike,2025-12-01,2025-12-02,Burundi - Allisonland
+D001519,SH003461,Port Congestion,2024-05-01,2024-05-04,Peru - Christianborough
+D001520,SH003462,Documentation Issue,2025-05-10,2025-05-12,Mexico - North Jessicaside
+D001521,SH003467,Documentation Issue,2024-06-27,2024-06-28,India - Lopezhaven
+D001522,SH003471,Port Congestion,2025-04-04,2025-04-05,El Salvador - New Colleen
+D001523,SH003476,Weather Delay,2023-09-01,2023-09-04,Tanzania - New Kara
+D001524,SH003481,Documentation Issue,2025-03-18,2025-03-19,Peru - Reeseshire
+D001525,SH003482,Customs Hold,2025-08-18,2025-08-19,Vietnam - Emilychester
+D001526,SH003484,Strike,2025-01-11,2025-01-14,Tanzania - East Lauraside
+D001527,SH003485,Documentation Issue,2023-06-30,2023-07-03,Kenya - Wagnerburgh
+D001528,SH003486,Inspection,2025-07-02,2025-07-05,Peru - Mahoneymouth
+D001529,SH003487,Carrier Delay,2024-01-08,2024-01-09,Indonesia - Meganchester
+D001530,SH003488,Carrier Delay,2024-02-15,2024-02-16,India - Mckenziemouth
+D001531,SH003489,Inspection,2025-07-16,2025-07-18,Peru - New Amy
+D001532,SH003491,Weather Delay,2025-04-15,2025-04-16,Mexico - Cannonview
+D001533,SH003495,Strike,2024-02-26,2024-02-27,Tanzania - Suzannemouth
+D001534,SH003500,Customs Hold,2025-01-21,2025-01-23,Brazil - Smithton
+D001535,SH003502,Customs Hold,2025-06-14,2025-06-17,Guatemala - Caitlinhaven
+D001536,SH003503,Customs Hold,2024-12-23,2024-12-27,Peru - West Adam
+D001537,SH003507,Port Congestion,2025-06-03,2025-06-05,Mexico - East Melissa
+D001538,SH003509,Strike,2025-09-29,2025-10-01,Mexico - Port Lynnview
+D001539,SH003511,Inspection,2025-04-14,2025-04-15,Mexico - North Benjamin
+D001540,SH003514,Weather Delay,2024-12-28,2024-12-30,Mexico - Ericview
+D001541,SH003516,Customs Hold,2023-12-07,2023-12-11,Indonesia - Pamelabury
+D001542,SH003517,Carrier Delay,2023-12-05,2023-12-06,Costa Rica - West Lisa
+D001543,SH003519,Strike,2023-09-08,2023-09-09,Ethiopia - New Ricardoborough
+D001544,SH003522,Port Congestion,2025-06-27,2025-06-29,Peru - Lake Markfort
+D001545,SH003523,Weather Delay,2025-01-11,2025-01-12,Brazil - South Margaret
+D001546,SH003524,Strike,2024-10-14,2024-10-17,Vietnam - New Dawnton
+D001547,SH003526,Port Congestion,2023-11-21,2023-11-23,Costa Rica - Millerton
+D001548,SH003527,Weather Delay,2024-03-03,2024-03-06,Rwanda - Michaelchester
+D001549,SH003528,Documentation Issue,2023-09-10,2023-09-13,Ethiopia - Conradville
+D001550,SH003529,Weather Delay,2024-09-29,2024-10-02,Nicaragua - Lake Denise
+D001551,SH003533,Strike,2025-01-30,2025-02-01,Ethiopia - Lake Kimberlyfurt
+D001552,SH003538,Customs Hold,2024-11-21,2024-11-22,Tanzania - West Alicemouth
+D001553,SH003539,Customs Hold,2025-04-21,2025-04-25,Kenya - West Wayne
+D001554,SH003540,Documentation Issue,2023-03-12,2023-03-13,Indonesia - East Brent
+D001555,SH003541,Carrier Delay,2023-09-30,2023-10-02,Vietnam - Maddoxshire
+D001556,SH003543,Inspection,2023-04-29,2023-04-30,Burundi - East Ryanfurt
+D001557,SH003544,Port Congestion,2023-08-04,2023-08-08,Tanzania - East Matthew
+D001558,SH003547,Inspection,2023-09-02,2023-09-05,Ethiopia - Duncanton
+D001559,SH003550,Documentation Issue,2024-08-21,2024-08-24,Peru - Bakerfurt
+D001560,SH003551,Strike,2023-10-06,2023-10-09,Kenya - Ayalaberg
+D001561,SH003552,Inspection,2025-10-16,2025-10-17,Brazil - South Anita
+D001562,SH003554,Customs Hold,2025-04-18,2025-04-23,Ethiopia - Fostershire
+D001563,SH003555,Inspection,2025-10-25,2025-10-28,Brazil - New Christina
+D001564,SH003559,Strike,2024-12-21,2024-12-23,Rwanda - East Charles
+D001565,SH003561,Weather Delay,2025-07-19,2025-07-20,El Salvador - Morrisshire
+D001566,SH003564,Carrier Delay,2025-04-06,2025-04-09,Vietnam - North Emilychester
+D001567,SH003566,Port Congestion,2024-08-30,2024-09-01,Rwanda - Michaelmouth
+D001568,SH003572,Port Congestion,2024-06-13,2024-06-16,Costa Rica - Brittneytown
+D001569,SH003573,Carrier Delay,2025-09-02,2025-09-05,Kenya - Garystad
+D001570,SH003577,Documentation Issue,2024-07-03,2024-07-05,Vietnam - Hansonmouth
+D001571,SH003580,Inspection,2023-03-31,2023-04-01,Peru - Port Jesusstad
+D001572,SH003581,Weather Delay,2023-11-04,2023-11-09,Kenya - Port Jessica
+D001573,SH003584,Documentation Issue,2023-04-06,2023-04-07,Rwanda - North Jodibury
+D001574,SH003586,Documentation Issue,2024-11-24,2024-11-28,Rwanda - Port Marissa
+D001575,SH003588,Carrier Delay,2024-08-14,2024-08-15,Mexico - Alexanderville
+D001576,SH003589,Strike,2025-07-22,2025-07-23,Rwanda - Shannontown
+D001577,SH003594,Strike,2024-06-19,2024-06-20,Colombia - Jasonside
+D001578,SH003595,Carrier Delay,2024-08-04,2024-08-09,Vietnam - East Amy
+D001579,SH003596,Carrier Delay,2025-12-02,2025-12-03,Costa Rica - Anaberg
+D001580,SH003598,Carrier Delay,2025-03-08,2025-03-09,Brazil - South Brandyhaven
+D001581,SH003599,Customs Hold,2025-05-26,2025-05-27,Peru - West Georgeport
+D001582,SH003603,Documentation Issue,2023-07-16,2023-07-22,Ethiopia - Port Heather
+D001583,SH003605,Inspection,2023-08-22,2023-08-23,Rwanda - Briantown
+D001584,SH003606,Documentation Issue,2024-09-02,2024-09-06,Mexico - South Donnastad
+D001585,SH003607,Weather Delay,2023-11-29,2023-12-02,Tanzania - North Kellyfurt
+D001586,SH003608,Port Congestion,2025-10-31,2025-11-01,Ethiopia - South William
+D001587,SH003609,Weather Delay,2024-08-27,2024-08-30,Brazil - West Toddside
+D001588,SH003610,Strike,2023-12-29,2024-01-02,Panama - East Jamesmouth
+D001589,SH003612,Customs Hold,2023-12-26,2023-12-27,Kenya - North Johnhaven
+D001590,SH003613,Port Congestion,2023-05-19,2023-05-22,Rwanda - Matthewfurt
+D001591,SH003615,Strike,2025-07-09,2025-07-12,Burundi - North Michael
+D001592,SH003617,Carrier Delay,2024-09-26,2024-09-27,Rwanda - Michaelport
+D001593,SH003620,Carrier Delay,2025-06-23,2025-06-27,Peru - New Joshua
+D001594,SH003623,Documentation Issue,2024-04-10,2024-04-12,Costa Rica - Lake Jonathanfurt
+D001595,SH003626,Inspection,2024-12-15,2024-12-18,Indonesia - New Stacybury
+D001596,SH003627,Strike,2023-08-07,2023-08-10,Peru - West Penny
+D001597,SH003629,Inspection,2024-12-09,2024-12-12,Peru - North Jessica
+D001598,SH003630,Carrier Delay,2024-02-01,2024-02-02,Brazil - South John
+D001599,SH003632,Port Congestion,2025-12-05,2025-12-07,Brazil - South Tara
+D001600,SH003634,Port Congestion,2025-02-22,2025-02-23,Peru - Shaneberg
+D001601,SH003639,Inspection,2023-05-15,2023-05-18,Tanzania - Lake Dillon
+D001602,SH003641,Carrier Delay,2025-06-03,2025-06-06,Rwanda - Port Devin
+D001603,SH003644,Carrier Delay,2025-01-06,2025-01-10,Peru - South Wendy
+D001604,SH003645,Weather Delay,2024-01-27,2024-01-28,Thailand - Lake Sarah
+D001605,SH003647,Customs Hold,2024-02-01,2024-02-02,Indonesia - West Carlos
+D001606,SH003653,Strike,2025-07-09,2025-07-10,Tanzania - East Lonnieberg
+D001607,SH003654,Strike,2024-12-28,2024-12-31,Peru - Port Lucaschester
+D001608,SH003656,Strike,2026-01-17,2026-01-19,Vietnam - Turnerview
+D001609,SH003657,Strike,2023-10-07,2023-10-08,Brazil - Port Jacob
+D001610,SH003658,Carrier Delay,2023-12-29,2024-01-01,India - East Anthony
+D001611,SH003659,Documentation Issue,2024-04-11,2024-04-14,Costa Rica - Catherinebury
+D001612,SH003661,Strike,2026-01-13,2026-01-15,Rwanda - East Grace
+D001613,SH003662,Inspection,2024-07-25,2024-07-26,Brazil - Christopherfort
+D001614,SH003663,Documentation Issue,2023-06-25,2023-06-26,Brazil - New Meghan
+D001615,SH003664,Strike,2023-04-08,2023-04-12,Vietnam - Josephstad
+D001616,SH003665,Port Congestion,2024-08-13,2024-08-14,Kenya - Port Paul
+D001617,SH003666,Carrier Delay,2024-03-21,2024-03-22,Mexico - Taylorborough
+D001618,SH003668,Inspection,2023-11-19,2023-11-22,Tanzania - North Ricky
+D001619,SH003671,Port Congestion,2025-03-09,2025-03-10,Rwanda - West Stephaniebury
+D001620,SH003674,Port Congestion,2025-08-06,2025-08-08,Indonesia - Port James
+D001621,SH003677,Customs Hold,2024-02-10,2024-02-13,Tanzania - South Michelle
+D001622,SH003679,Inspection,2024-03-01,2024-03-05,Costa Rica - Wattsmouth
+D001623,SH003680,Strike,2024-06-13,2024-06-14,Vietnam - South Richard
+D001624,SH003681,Inspection,2024-01-03,2024-01-05,Kenya - New Jillfurt
+D001625,SH003682,Carrier Delay,2023-07-17,2023-07-19,Peru - Phillipshire
+D001626,SH003689,Carrier Delay,2023-08-08,2023-08-09,Tanzania - New Danielmouth
+D001627,SH003691,Customs Hold,2023-09-29,2023-09-30,Indonesia - East Aprilfurt
+D001628,SH003693,Weather Delay,2025-06-19,2025-06-23,Burundi - New Paulton
+D001629,SH003698,Carrier Delay,2023-07-02,2023-07-05,Ethiopia - West Scott
+D001630,SH003701,Strike,2025-12-11,2025-12-12,Burundi - Kimport
+D001631,SH003704,Strike,2024-12-11,2024-12-15,Brazil - Jacksonport
+D001632,SH003705,Inspection,2023-12-31,2024-01-04,Peru - Lake Zacharyberg
+D001633,SH003712,Documentation Issue,2023-10-23,2023-10-24,Mexico - Gallegosmouth
+D001634,SH003714,Customs Hold,2024-07-27,2024-07-29,Brazil - Lake Vincentburgh
+D001635,SH003717,Documentation Issue,2024-12-08,2024-12-12,Kenya - South Robert
+D001636,SH003722,Customs Hold,2023-11-18,2023-11-22,Peru - Johnsonmouth
+D001637,SH003723,Port Congestion,2023-08-18,2023-08-20,Indonesia - South Christopher
+D001638,SH003729,Port Congestion,2023-09-22,2023-09-25,Peru - Heatherburgh
+D001639,SH003732,Weather Delay,2025-09-17,2025-09-18,Indonesia - North Dannymouth
+D001640,SH003735,Strike,2023-10-06,2023-10-11,Burundi - Christopherfurt
+D001641,SH003736,Inspection,2024-06-05,2024-06-08,Vietnam - South Andrea
+D001642,SH003737,Customs Hold,2024-09-16,2024-09-19,Indonesia - Port Georgemouth
+D001643,SH003738,Carrier Delay,2024-04-09,2024-04-12,Rwanda - East Misty
+D001644,SH003739,Documentation Issue,2023-10-17,2023-10-21,Vietnam - Port Jennifer
+D001645,SH003740,Carrier Delay,2023-07-27,2023-07-28,Mexico - Parkermouth
+D001646,SH003741,Strike,2025-09-21,2025-09-23,Vietnam - Courtneyville
+D001647,SH003744,Carrier Delay,2024-01-08,2024-01-12,Costa Rica - East Adam
+D001648,SH003745,Documentation Issue,2024-12-12,2024-12-15,Ethiopia - Alexanderfort
+D001649,SH003749,Strike,2023-03-18,2023-03-20,Tanzania - Stephenstown
+D001650,SH003750,Strike,2025-01-22,2025-01-24,Peru - Youngshire
+D001651,SH003751,Inspection,2023-01-17,2023-01-19,Burundi - Chavezmouth
+D001652,SH003752,Documentation Issue,2023-02-19,2023-02-22,Guatemala - New Carolbury
+D001653,SH003759,Strike,2024-02-02,2024-02-03,Mexico - Christineside
+D001654,SH003761,Documentation Issue,2023-03-28,2023-03-29,Rwanda - North Jack
+D001655,SH003763,Carrier Delay,2025-09-26,2025-09-27,Kenya - Lake Michaelberg
+D001656,SH003765,Carrier Delay,2024-03-21,2024-03-24,Rwanda - Lake Belindaport
+D001657,SH003766,Inspection,2025-01-14,2025-01-16,Ethiopia - Samanthaton
+D001658,SH003767,Inspection,2024-04-23,2024-04-26,Vietnam - South Victoriaburgh
+D001659,SH003769,Weather Delay,2024-03-24,2024-03-26,Vietnam - Cherylshire
+D001660,SH003770,Strike,2025-12-03,2025-12-06,Brazil - South Kara
+D001661,SH003771,Port Congestion,2023-02-06,2023-02-08,Costa Rica - Sarahland
+D001662,SH003772,Strike,2023-09-29,2023-09-30,Thailand - Marcusfurt
+D001663,SH003773,Carrier Delay,2025-03-20,2025-03-23,Kenya - Port Ronaldside
+D001664,SH003774,Inspection,2024-04-29,2024-04-30,Vietnam - West Thomasville
+D001665,SH003775,Customs Hold,2025-08-04,2025-08-07,Colombia - Markchester
+D001666,SH003776,Carrier Delay,2026-01-14,2026-01-16,Vietnam - Lake Jason
+D001667,SH003779,Strike,2025-02-06,2025-02-09,Mexico - North Ashleyhaven
+D001668,SH003783,Documentation Issue,2023-11-23,2023-11-27,Vietnam - South Jenniferport
+D001669,SH003784,Port Congestion,2024-10-02,2024-10-03,Indonesia - Lynchmouth
+D001670,SH003785,Strike,2023-02-17,2023-02-19,Indonesia - Aliciastad
+D001671,SH003786,Strike,2025-02-28,2025-03-01,Vietnam - New Anna
+D001672,SH003788,Strike,2024-04-19,2024-04-22,Kenya - Vasquezburgh
+D001673,SH003789,Weather Delay,2024-02-12,2024-02-13,Indonesia - Lake Kelly
+D001674,SH003792,Port Congestion,2025-07-17,2025-07-20,El Salvador - North David
+D001675,SH003797,Customs Hold,2024-11-30,2024-12-02,Indonesia - Garrettville
+D001676,SH003798,Customs Hold,2025-07-20,2025-07-24,Ethiopia - Port Christina
+D001677,SH003799,Customs Hold,2025-07-09,2025-07-10,Peru - Gutierrezmouth
+D001678,SH003800,Inspection,2025-11-07,2025-11-08,Costa Rica - Annborough
+D001679,SH003804,Inspection,2024-12-02,2024-12-04,Ethiopia - Lake Jamesport
+D001680,SH003805,Weather Delay,2023-06-03,2023-06-04,Vietnam - Kristyport
+D001681,SH003806,Carrier Delay,2023-06-27,2023-06-28,Mexico - Williammouth
+D001682,SH003807,Carrier Delay,2025-05-07,2025-05-10,Ethiopia - North Ginamouth
+D001683,SH003810,Weather Delay,2023-01-23,2023-01-25,Rwanda - Ramseytown
+D001684,SH003811,Carrier Delay,2023-09-02,2023-09-03,Kenya - East Mark
+D001685,SH003812,Weather Delay,2023-08-15,2023-08-19,Indonesia - Sandrafort
+D001686,SH003813,Inspection,2024-02-03,2024-02-06,Burundi - Roblesberg
+D001687,SH003814,Port Congestion,2024-04-25,2024-04-30,Mexico - Mooremouth
+D001688,SH003816,Port Congestion,2025-05-26,2025-05-29,Panama - Stevenchester
+D001689,SH003817,Inspection,2023-12-22,2023-12-26,Vietnam - Port Adrianashire
+D001690,SH003819,Strike,2025-03-27,2025-03-29,Kenya - Angelatown
+D001691,SH003820,Port Congestion,2024-01-31,2024-02-01,Mexico - New Gina
+D001692,SH003825,Inspection,2025-11-19,2025-11-20,Ethiopia - Carlberg
+D001693,SH003831,Carrier Delay,2025-05-23,2025-05-24,Brazil - Marymouth
+D001694,SH003832,Carrier Delay,2024-12-25,2024-12-26,Panama - Simsburgh
+D001695,SH003838,Documentation Issue,2025-05-09,2025-05-10,Nicaragua - Lopezville
+D001696,SH003839,Customs Hold,2025-11-20,2025-11-23,Nicaragua - Janetmouth
+D001697,SH003840,Inspection,2024-12-25,2024-12-26,Colombia - West Robertfort
+D001698,SH003843,Customs Hold,2023-09-10,2023-09-11,Peru - West Shannon
+D001699,SH003844,Customs Hold,2024-08-31,2024-09-01,Costa Rica - Javierport
+D001700,SH003848,Documentation Issue,2023-11-15,2023-11-18,Peru - North Neil
+D001701,SH003852,Customs Hold,2023-10-03,2023-10-04,Nicaragua - Port Jamesland
+D001702,SH003853,Documentation Issue,2024-10-26,2024-10-28,Indonesia - Hunterfort
+D001703,SH003857,Inspection,2024-10-15,2024-10-16,Vietnam - East Matthew
+D001704,SH003858,Customs Hold,2024-04-04,2024-04-05,Ethiopia - Oconnorhaven
+D001705,SH003865,Documentation Issue,2024-09-18,2024-09-21,Panama - Kimberlyberg
+D001706,SH003866,Strike,2023-05-30,2023-05-31,Peru - Port Tonihaven
+D001707,SH003867,Inspection,2024-12-07,2024-12-10,Rwanda - East Jenny
+D001708,SH003868,Port Congestion,2023-04-30,2023-05-02,Rwanda - Hugheshaven
+D001709,SH003874,Inspection,2025-06-14,2025-06-16,Ethiopia - North Larryton
+D001710,SH003876,Port Congestion,2025-12-16,2025-12-17,Mexico - West Steventon
+D001711,SH003878,Weather Delay,2024-02-01,2024-02-02,Peru - New Katieport
+D001712,SH003880,Port Congestion,2025-05-12,2025-05-15,Brazil - New Katherineborough
+D001713,SH003883,Inspection,2025-09-14,2025-09-18,Nicaragua - Jamesport
+D001714,SH003884,Weather Delay,2024-10-18,2024-10-21,Brazil - Amandamouth
+D001715,SH003886,Weather Delay,2025-05-14,2025-05-15,Indonesia - West Edwardview
+D001716,SH003887,Weather Delay,2024-10-16,2024-10-20,Rwanda - North Susanside
+D001717,SH003889,Documentation Issue,2024-06-28,2024-07-01,Vietnam - East Amyside
+D001718,SH003894,Carrier Delay,2023-12-13,2023-12-14,Brazil - Josephport
+D001719,SH003896,Inspection,2023-01-26,2023-01-28,Ethiopia - East Charles
+D001720,SH003898,Customs Hold,2025-10-27,2025-10-28,Guatemala - Amberton
+D001721,SH003900,Strike,2025-05-24,2025-05-25,Guatemala - North Thomas
+D001722,SH003902,Weather Delay,2025-01-21,2025-01-22,Ethiopia - North Patrickland
+D001723,SH003903,Strike,2023-10-23,2023-10-24,Tanzania - Myersshire
+D001724,SH003907,Carrier Delay,2024-02-06,2024-02-07,India - Jensenport
+D001725,SH003909,Port Congestion,2024-08-20,2024-08-21,Vietnam - Lisaside
+D001726,SH003910,Documentation Issue,2023-04-06,2023-04-10,Vietnam - Port Kathyshire
+D001727,SH003911,Inspection,2025-06-15,2025-06-18,Peru - North Lisa
+D001728,SH003914,Port Congestion,2023-04-10,2023-04-11,Guatemala - Davisport
+D001729,SH003917,Strike,2025-09-28,2025-09-30,Vietnam - Ruizbury
+D001730,SH003919,Strike,2025-01-01,2025-01-05,Indonesia - Port Paula
+D001731,SH003920,Weather Delay,2023-10-12,2023-10-14,Thailand - Robertafurt
+D001732,SH003923,Weather Delay,2023-01-30,2023-01-31,Peru - Lake Samantha
+D001733,SH003925,Strike,2023-04-16,2023-04-18,Ethiopia - Kristinamouth
+D001734,SH003927,Customs Hold,2025-08-16,2025-08-17,Costa Rica - Freemanland
+D001735,SH003928,Customs Hold,2025-09-29,2025-09-30,Ethiopia - Rodriguezfort
+D001736,SH003929,Carrier Delay,2025-04-05,2025-04-09,Mexico - Singletonport
+D001737,SH003932,Strike,2023-02-16,2023-02-20,Indonesia - Cassandraberg
+D001738,SH003937,Carrier Delay,2023-07-29,2023-07-30,Burundi - South Lisaville
+D001739,SH003940,Strike,2025-07-24,2025-07-26,Mexico - Angelaland
+D001740,SH003941,Customs Hold,2024-11-15,2024-11-17,Nicaragua - Amandafurt
+D001741,SH003942,Port Congestion,2025-12-08,2025-12-09,Mexico - Allenbury
+D001742,SH003943,Strike,2024-01-27,2024-01-30,Burundi - South Patrick
+D001743,SH003944,Documentation Issue,2023-07-12,2023-07-13,Vietnam - Jaredshire
+D001744,SH003945,Inspection,2024-11-28,2024-12-01,Ethiopia - Muellerchester
+D001745,SH003946,Carrier Delay,2024-09-15,2024-09-19,Costa Rica - Amybury
+D001746,SH003947,Inspection,2023-10-23,2023-10-26,Rwanda - Lake Elizabeth
+D001747,SH003954,Inspection,2024-07-15,2024-07-17,Kenya - Wilsonmouth
+D001748,SH003955,Customs Hold,2025-10-18,2025-10-22,Brazil - Angelamouth
+D001749,SH003956,Customs Hold,2025-08-04,2025-08-06,Mexico - West Stephanie
+D001750,SH003959,Port Congestion,2023-05-28,2023-05-30,Vietnam - New Danielfurt
+D001751,SH003961,Inspection,2025-02-16,2025-02-18,El Salvador - Troyton
+D001752,SH003962,Weather Delay,2025-01-17,2025-01-21,Kenya - East Lisashire
+D001753,SH003965,Carrier Delay,2023-06-18,2023-06-21,Vietnam - Port Dwayneberg
+D001754,SH003966,Customs Hold,2025-01-03,2025-01-06,Nicaragua - Schmidtfurt
+D001755,SH003969,Carrier Delay,2024-05-27,2024-05-29,El Salvador - Gonzalezmouth
+D001756,SH003976,Port Congestion,2024-07-25,2024-07-27,Mexico - Ashleyport
+D001757,SH003979,Documentation Issue,2025-03-09,2025-03-11,Vietnam - Robbinsstad
+D001758,SH003980,Inspection,2025-04-10,2025-04-11,Indonesia - New Alanhaven
+D001759,SH003982,Documentation Issue,2024-05-09,2024-05-12,Vietnam - Abbottport
+D001760,SH003985,Port Congestion,2025-08-12,2025-08-15,Thailand - West Rachelton
+D001761,SH003989,Carrier Delay,2025-07-24,2025-07-27,Indonesia - Lake Annstad
+D001762,SH003990,Weather Delay,2023-08-03,2023-08-06,Ethiopia - Port Juliantown
+D001763,SH003995,Inspection,2023-04-14,2023-04-16,Peru - South Jacqueline
+D001764,SH004002,Weather Delay,2025-05-10,2025-05-12,Mexico - Garrettfurt
+D001765,SH004004,Weather Delay,2023-11-15,2023-11-17,Costa Rica - Jamesside
+D001766,SH004005,Inspection,2023-11-27,2023-11-28,Indonesia - Lake Glenn
+D001767,SH004010,Customs Hold,2024-11-26,2024-11-29,Mexico - East Angela
+D001768,SH004012,Weather Delay,2024-11-27,2024-11-28,Peru - Maryberg
+D001769,SH004017,Customs Hold,2025-09-04,2025-09-05,Vietnam - Whitneyberg
+D001770,SH004020,Weather Delay,2024-05-14,2024-05-16,El Salvador - North Charles
+D001771,SH004021,Inspection,2025-01-11,2025-01-16,Burundi - East Jenniferfort
+D001772,SH004027,Weather Delay,2025-12-07,2025-12-08,Kenya - Proctorberg
+D001773,SH004028,Weather Delay,2025-09-12,2025-09-13,Ethiopia - East Dawnchester
+D001774,SH004030,Carrier Delay,2024-08-24,2024-08-25,Thailand - Englishchester
+D001775,SH004031,Port Congestion,2024-12-01,2024-12-02,Costa Rica - South William
+D001776,SH004035,Customs Hold,2025-09-06,2025-09-09,Tanzania - Cruzbury
+D001777,SH004038,Weather Delay,2025-04-10,2025-04-12,Vietnam - South Cassandra
+D001778,SH004044,Customs Hold,2024-08-01,2024-08-02,Nicaragua - Bradfordbury
+D001779,SH004047,Strike,2024-08-01,2024-08-03,Burundi - Robertside
+D001780,SH004049,Strike,2024-09-28,2024-09-30,Ethiopia - Arthurton
+D001781,SH004056,Strike,2023-08-14,2023-08-17,Guatemala - Bushville
+D001782,SH004059,Inspection,2023-03-26,2023-03-27,Costa Rica - Nixonland
+D001783,SH004062,Port Congestion,2024-06-17,2024-06-20,Mexico - Lake Jessica
+D001784,SH004063,Inspection,2023-07-15,2023-07-18,Kenya - Stevenland
+D001785,SH004064,Weather Delay,2024-12-11,2024-12-14,Nicaragua - East Thomasland
+D001786,SH004066,Customs Hold,2023-08-22,2023-08-23,Costa Rica - Chloemouth
+D001787,SH004068,Port Congestion,2025-12-01,2025-12-05,Panama - South Shawnfort
+D001788,SH004069,Carrier Delay,2024-07-21,2024-07-22,Burundi - Robertport
+D001789,SH004071,Weather Delay,2023-10-07,2023-10-08,Indonesia - Garyport
+D001790,SH004072,Strike,2024-12-19,2024-12-21,Indonesia - Bryanfort
+D001791,SH004075,Weather Delay,2024-02-13,2024-02-16,Kenya - New Brett
+D001792,SH004076,Carrier Delay,2024-01-08,2024-01-09,Vietnam - Lisatown
+D001793,SH004078,Inspection,2025-02-05,2025-02-09,Mexico - Toddberg
+D001794,SH004080,Weather Delay,2024-08-18,2024-08-20,Vietnam - Port Kristenview
+D001795,SH004085,Port Congestion,2024-10-27,2024-10-31,Mexico - New Juan
+D001796,SH004086,Inspection,2025-10-24,2025-10-27,Ethiopia - Alexisville
+D001797,SH004088,Strike,2023-05-15,2023-05-17,Brazil - New Joanne
+D001798,SH004089,Port Congestion,2025-11-13,2025-11-15,Tanzania - Woodburgh
+D001799,SH004090,Carrier Delay,2024-01-20,2024-01-24,Costa Rica - Kimberlybury
+D001800,SH004091,Strike,2024-03-22,2024-03-23,Tanzania - Whitehaven
+D001801,SH004092,Carrier Delay,2024-06-02,2024-06-07,Indonesia - West Traceyberg
+D001802,SH004093,Customs Hold,2023-12-24,2023-12-27,Costa Rica - Port Tyler
+D001803,SH004094,Customs Hold,2025-08-29,2025-08-31,Vietnam - Townsendbury
+D001804,SH004096,Customs Hold,2024-05-26,2024-05-30,India - Barberburgh
+D001805,SH004097,Weather Delay,2024-11-10,2024-11-12,Vietnam - New Jessica
+D001806,SH004098,Port Congestion,2025-11-09,2025-11-11,Ethiopia - Brianview
+D001807,SH004104,Carrier Delay,2024-12-14,2024-12-15,Nicaragua - North Garyfurt
+D001808,SH004108,Inspection,2023-11-13,2023-11-15,Vietnam - Turnerside
+D001809,SH004114,Weather Delay,2025-11-24,2025-11-25,Ethiopia - South Frances
+D001810,SH004119,Documentation Issue,2023-01-16,2023-01-19,Nicaragua - Wellsberg
+D001811,SH004121,Carrier Delay,2025-01-27,2025-01-30,Brazil - Smithmouth
+D001812,SH004123,Carrier Delay,2025-11-07,2025-11-12,Rwanda - Gregoryhaven
+D001813,SH004124,Port Congestion,2024-04-26,2024-05-03,Mexico - North Samanthastad
+D001814,SH004125,Strike,2024-06-27,2024-06-29,Rwanda - Bishopview
+D001815,SH004134,Inspection,2025-07-21,2025-07-22,Nicaragua - Josephville
+D001816,SH004138,Port Congestion,2025-04-24,2025-04-27,Rwanda - Destinyfurt
+D001817,SH004141,Documentation Issue,2023-05-30,2023-05-31,Brazil - Mejiabury
+D001818,SH004142,Port Congestion,2025-09-04,2025-09-05,Ethiopia - New Matthew
+D001819,SH004143,Carrier Delay,2024-09-18,2024-09-21,Kenya - West Amy
+D001820,SH004145,Strike,2024-07-18,2024-07-23,Vietnam - Port Carloschester
+D001821,SH004146,Documentation Issue,2025-10-27,2025-10-30,Guatemala - New Daltonmouth
+D001822,SH004149,Customs Hold,2025-11-27,2025-12-01,Burundi - Jeffreyport
+D001823,SH004156,Strike,2024-02-25,2024-02-26,Mexico - Jamestown
+D001824,SH004160,Customs Hold,2024-10-23,2024-10-27,Brazil - North Sheenaborough
+D001825,SH004161,Weather Delay,2025-01-15,2025-01-17,India - Lake Susanland
+D001826,SH004162,Inspection,2024-12-13,2024-12-16,Rwanda - South Diana
+D001827,SH004165,Customs Hold,2024-09-28,2024-09-30,Panama - North Heather
+D001828,SH004172,Inspection,2025-09-13,2025-09-15,Panama - Kennethland
+D001829,SH004175,Port Congestion,2024-07-20,2024-07-22,Tanzania - Livingstonview
+D001830,SH004176,Strike,2025-08-13,2025-08-14,Kenya - Schwartzmouth
+D001831,SH004181,Strike,2023-11-30,2023-12-01,India - Fernandoland
+D001832,SH004185,Documentation Issue,2025-05-12,2025-05-13,Guatemala - Kimberlyfurt
+D001833,SH004186,Carrier Delay,2023-01-26,2023-01-27,Ethiopia - Cookton
+D001834,SH004188,Weather Delay,2024-04-13,2024-04-14,Tanzania - Stephanieview
+D001835,SH004194,Strike,2023-12-10,2023-12-14,Brazil - South Chad
+D001836,SH004195,Carrier Delay,2024-11-30,2024-12-03,Indonesia - New Philip
+D001837,SH004196,Customs Hold,2025-08-22,2025-08-24,El Salvador - Rodriguezside
+D001838,SH004197,Port Congestion,2024-02-27,2024-03-01,Ethiopia - Robinsonville
+D001839,SH004200,Port Congestion,2024-12-17,2024-12-19,Ethiopia - Baldwinville
+D001840,SH004201,Documentation Issue,2023-04-27,2023-04-28,Burundi - North Chadview
+D001841,SH004203,Strike,2023-10-22,2023-10-23,Kenya - Smithfort
+D001842,SH004205,Carrier Delay,2024-03-16,2024-03-17,Ethiopia - Lake Danielle
+D001843,SH004206,Inspection,2025-05-27,2025-05-28,Costa Rica - Lake Peterberg
+D001844,SH004215,Port Congestion,2025-11-21,2025-11-23,Peru - Rebeccashire
+D001845,SH004219,Inspection,2025-12-15,2025-12-18,Ethiopia - New Jasminefort
+D001846,SH004220,Port Congestion,2025-07-13,2025-07-15,Ethiopia - Grahamland
+D001847,SH004221,Weather Delay,2025-03-07,2025-03-09,Rwanda - North Patrick
+D001848,SH004225,Documentation Issue,2025-02-20,2025-02-21,Peru - Martinezside
+D001849,SH004226,Strike,2024-10-02,2024-10-06,Mexico - Mathewport
+D001850,SH004227,Strike,2025-11-13,2025-11-16,Kenya - Brownland
+D001851,SH004229,Strike,2023-09-30,2023-10-03,Rwanda - Amandamouth
+D001852,SH004236,Carrier Delay,2024-02-15,2024-02-16,Vietnam - Port Steveport
+D001853,SH004237,Weather Delay,2025-12-05,2025-12-08,Indonesia - East Angela
+D001854,SH004238,Inspection,2025-06-19,2025-06-20,Brazil - Guerreroport
+D001855,SH004240,Customs Hold,2025-03-14,2025-03-17,Vietnam - Mosleystad
+D001856,SH004243,Port Congestion,2025-01-14,2025-01-16,Burundi - Millermouth
+D001857,SH004247,Port Congestion,2025-06-22,2025-06-24,Tanzania - East Austin
+D001858,SH004249,Port Congestion,2023-10-06,2023-10-10,Mexico - Lake Wendybury
+D001859,SH004250,Port Congestion,2025-09-29,2025-09-30,Indonesia - Priceside
+D001860,SH004252,Inspection,2025-10-07,2025-10-13,Ethiopia - Victormouth
+D001861,SH004255,Port Congestion,2023-04-25,2023-04-26,Colombia - North Matthewmouth
+D001862,SH004258,Documentation Issue,2023-10-20,2023-10-22,Tanzania - South Davidhaven
+D001863,SH004261,Strike,2024-09-01,2024-09-02,Thailand - Bentleyside
+D001864,SH004263,Customs Hold,2023-02-04,2023-02-06,Brazil - Lake Beth
+D001865,SH004269,Inspection,2024-03-21,2024-03-23,Rwanda - North Jillfort
+D001866,SH004270,Weather Delay,2024-12-07,2024-12-08,Vietnam - South Rebeccaton
+D001867,SH004271,Carrier Delay,2023-11-03,2023-11-04,Vietnam - Lake Deborah
+D001868,SH004280,Carrier Delay,2023-04-09,2023-04-11,Costa Rica - East Cynthiaport
+D001869,SH004283,Documentation Issue,2025-06-04,2025-06-05,Kenya - South Cherylshire
+D001870,SH004287,Inspection,2025-05-25,2025-05-26,Indonesia - Port Lisaville
+D001871,SH004293,Port Congestion,2024-01-01,2024-01-02,Kenya - Larsonbury
+D001872,SH004295,Carrier Delay,2025-09-07,2025-09-10,Mexico - Port Jamesmouth
+D001873,SH004298,Port Congestion,2024-03-16,2024-03-17,Peru - Nguyenshire
+D001874,SH004299,Documentation Issue,2024-11-30,2024-12-01,Brazil - West Mary
+D001875,SH004301,Strike,2023-12-15,2023-12-17,Mexico - Port Brandon
+D001876,SH004303,Strike,2023-04-24,2023-04-25,Ethiopia - West Bryan
+D001877,SH004306,Customs Hold,2024-11-20,2024-11-22,Ethiopia - Donaldchester
+D001878,SH004309,Inspection,2023-02-05,2023-02-08,Indonesia - Lake Mitchell
+D001879,SH004311,Weather Delay,2023-06-22,2023-06-24,Tanzania - South John
+D001880,SH004312,Port Congestion,2024-09-06,2024-09-08,Mexico - East Craigfurt
+D001881,SH004314,Weather Delay,2023-08-05,2023-08-06,Peru - North Nichole
+D001882,SH004316,Inspection,2024-01-12,2024-01-13,Ethiopia - North Adrianland
+D001883,SH004319,Strike,2026-01-20,2026-01-23,Ethiopia - Robertfort
+D001884,SH004321,Customs Hold,2024-03-08,2024-03-11,Costa Rica - East Douglas
+D001885,SH004323,Weather Delay,2025-08-02,2025-08-06,Rwanda - Alexandrachester
+D001886,SH004324,Customs Hold,2023-08-13,2023-08-15,Kenya - East Cheryl
+D001887,SH004325,Documentation Issue,2023-12-27,2023-12-31,Kenya - New Hectorfort
+D001888,SH004329,Carrier Delay,2024-12-06,2024-12-09,Burundi - Lake Margaretport
+D001889,SH004331,Inspection,2025-12-31,2026-01-02,Peru - Robertside
+D001890,SH004332,Strike,2025-10-21,2025-10-25,Peru - East David
+D001891,SH004333,Customs Hold,2024-05-12,2024-05-13,Tanzania - New Michaelside
+D001892,SH004334,Documentation Issue,2024-11-12,2024-11-13,Ethiopia - South Kaylee
+D001893,SH004341,Weather Delay,2024-09-26,2024-09-27,Brazil - West Brian
+D001894,SH004343,Weather Delay,2025-07-09,2025-07-12,Peru - Port Edwardfort
+D001895,SH004345,Customs Hold,2025-10-13,2025-10-14,Ethiopia - Thompsonton
+D001896,SH004347,Strike,2025-08-31,2025-09-03,Tanzania - Lake Michaelborough
+D001897,SH004348,Documentation Issue,2024-01-21,2024-01-24,Burundi - Kingmouth
+D001898,SH004349,Documentation Issue,2024-01-16,2024-01-17,Brazil - North Joyside
+D001899,SH004350,Documentation Issue,2023-02-20,2023-02-23,Mexico - East Kristen
+D001900,SH004352,Customs Hold,2024-06-27,2024-06-29,Indonesia - Robertsonland
+D001901,SH004354,Customs Hold,2025-09-15,2025-09-16,Peru - Lake Sean
+D001902,SH004355,Port Congestion,2023-05-02,2023-05-06,Guatemala - Robertmouth
+D001903,SH004363,Documentation Issue,2025-03-20,2025-03-21,Costa Rica - Port Daniel
+D001904,SH004365,Customs Hold,2024-05-27,2024-05-28,Brazil - North Joel
+D001905,SH004366,Customs Hold,2024-08-18,2024-08-23,Vietnam - Kanefurt
+D001906,SH004367,Port Congestion,2024-07-15,2024-07-16,Rwanda - North Thomas
+D001907,SH004370,Documentation Issue,2025-06-07,2025-06-10,Mexico - Brownchester
+D001908,SH004371,Carrier Delay,2024-06-03,2024-06-04,Mexico - East Sarah
+D001909,SH004374,Inspection,2023-05-05,2023-05-08,Vietnam - Thompsonstad
+D001910,SH004375,Port Congestion,2025-12-23,2025-12-24,Mexico - South Jennifer
+D001911,SH004379,Strike,2026-01-10,2026-01-13,Nicaragua - Theresaborough
+D001912,SH004381,Inspection,2025-11-24,2025-11-29,Brazil - Davidshire
+D001913,SH004386,Port Congestion,2024-12-08,2024-12-09,Ethiopia - West Derekmouth
+D001914,SH004387,Port Congestion,2024-08-27,2024-08-30,Brazil - Barnesmouth
+D001915,SH004389,Port Congestion,2025-07-30,2025-07-31,Peru - West Cassandra
+D001916,SH004390,Strike,2024-11-11,2024-11-13,Mexico - New Tara
+D001917,SH004394,Carrier Delay,2024-11-16,2024-11-17,Burundi - North Robert
+D001918,SH004398,Customs Hold,2025-10-22,2025-10-23,Indonesia - Atkinsborough
+D001919,SH004399,Carrier Delay,2023-11-22,2023-11-23,Mexico - Hoodview
+D001920,SH004402,Customs Hold,2023-07-26,2023-07-29,Thailand - Lake Ronniebury
+D001921,SH004404,Documentation Issue,2025-06-18,2025-06-19,Burundi - West Ryan
+D001922,SH004405,Documentation Issue,2023-04-30,2023-05-01,Kenya - New Sophia
+D001923,SH004407,Port Congestion,2024-10-23,2024-10-24,Kenya - South Tinaton
+D001924,SH004408,Port Congestion,2024-06-07,2024-06-09,Peru - Quinnhaven
+D001925,SH004409,Weather Delay,2025-02-26,2025-02-28,India - South Amandafort
+D001926,SH004410,Weather Delay,2024-03-07,2024-03-10,Costa Rica - South Tylerland
+D001927,SH004411,Weather Delay,2023-11-06,2023-11-07,Costa Rica - Lake Jessicaborough
+D001928,SH004416,Port Congestion,2025-12-10,2025-12-12,India - West Kenneth
+D001929,SH004417,Carrier Delay,2026-01-29,2026-01-30,Indonesia - North Timothyport
+D001930,SH004418,Weather Delay,2024-09-29,2024-10-02,Rwanda - Lake Stephen
+D001931,SH004423,Documentation Issue,2024-09-20,2024-09-26,Nicaragua - South Stevenberg
+D001932,SH004426,Carrier Delay,2025-06-21,2025-06-24,Vietnam - Lopezstad
+D001933,SH004430,Port Congestion,2025-03-29,2025-03-30,Costa Rica - Padillatown
+D001934,SH004434,Customs Hold,2024-03-20,2024-03-23,Mexico - South Patriciamouth
+D001935,SH004435,Strike,2025-02-20,2025-02-21,Tanzania - West Ronaldview
+D001936,SH004437,Customs Hold,2025-09-28,2025-09-29,Guatemala - Port Gail
+D001937,SH004440,Weather Delay,2023-10-21,2023-10-23,Costa Rica - Jillton
+D001938,SH004445,Documentation Issue,2024-03-13,2024-03-15,Mexico - Pamelaville
+D001939,SH004447,Inspection,2023-09-07,2023-09-08,El Salvador - Diazton
+D001940,SH004449,Documentation Issue,2023-05-26,2023-05-27,Brazil - Michaelside
+D001941,SH004450,Strike,2023-03-26,2023-03-29,Colombia - New Jennaborough
+D001942,SH004451,Port Congestion,2024-10-09,2024-10-13,Rwanda - West John
+D001943,SH004452,Strike,2024-12-09,2024-12-10,Rwanda - Lake Timothyshire
+D001944,SH004453,Customs Hold,2024-08-24,2024-08-25,Brazil - Port Julie
+D001945,SH004454,Port Congestion,2023-09-06,2023-09-09,Ethiopia - West Michael
+D001946,SH004455,Customs Hold,2025-05-25,2025-06-01,Mexico - Wesleychester
+D001947,SH004456,Port Congestion,2025-12-28,2025-12-31,Kenya - Brianstad
+D001948,SH004457,Weather Delay,2025-12-09,2025-12-10,India - Shaunhaven
+D001949,SH004458,Weather Delay,2024-09-02,2024-09-03,Indonesia - South Jenniferside
+D001950,SH004460,Carrier Delay,2023-10-18,2023-10-19,Brazil - Shannonstad
+D001951,SH004463,Weather Delay,2025-04-18,2025-04-19,Ethiopia - East Patriciamouth
+D001952,SH004464,Customs Hold,2023-07-24,2023-07-25,Burundi - North Peterburgh
+D001953,SH004466,Customs Hold,2023-07-27,2023-08-02,Indonesia - Susanland
+D001954,SH004467,Customs Hold,2025-05-02,2025-05-03,Mexico - East Joshuaberg
+D001955,SH004470,Customs Hold,2025-07-23,2025-07-24,Brazil - Hernandezborough
+D001956,SH004472,Documentation Issue,2025-05-08,2025-05-11,Vietnam - West Robertside
+D001957,SH004473,Documentation Issue,2025-10-19,2025-10-22,Mexico - South Michael
+D001958,SH004474,Documentation Issue,2024-06-22,2024-06-23,Rwanda - Rojastown
+D001959,SH004480,Customs Hold,2024-06-16,2024-06-18,Guatemala - Jaimetown
+D001960,SH004481,Documentation Issue,2023-03-18,2023-03-24,Nicaragua - Port Stacey
+D001961,SH004483,Strike,2024-06-23,2024-06-26,Ethiopia - Robertmouth
+D001962,SH004484,Port Congestion,2023-05-03,2023-05-08,Vietnam - Toddhaven
+D001963,SH004485,Strike,2023-05-19,2023-05-21,Costa Rica - Ellisshire
+D001964,SH004487,Carrier Delay,2025-03-25,2025-03-26,Mexico - Port Kirk
+D001965,SH004488,Inspection,2024-11-09,2024-11-10,Brazil - Jeremystad
+D001966,SH004491,Weather Delay,2025-07-20,2025-07-22,Costa Rica - Kaylaton
+D001967,SH004494,Customs Hold,2023-06-18,2023-06-21,Vietnam - West Justin
+D001968,SH004495,Inspection,2026-01-14,2026-01-15,Kenya - New Sandra
+D001969,SH004498,Strike,2025-09-08,2025-09-11,Ethiopia - Ianburgh
+D001970,SH004500,Weather Delay,2026-01-01,2026-01-02,Indonesia - East John
+D001971,SH004503,Weather Delay,2025-10-22,2025-10-25,Burundi - West Autumnmouth
+D001972,SH004504,Weather Delay,2024-03-12,2024-03-15,Ethiopia - Mikeborough
+D001973,SH004506,Port Congestion,2024-12-10,2024-12-11,Guatemala - Lake Loganstad
+D001974,SH004509,Documentation Issue,2024-08-13,2024-08-15,Indonesia - West Shane
+D001975,SH004511,Strike,2025-06-04,2025-06-06,India - New Kevin
+D001976,SH004515,Carrier Delay,2025-03-31,2025-04-03,Kenya - South Sarahberg
+D001977,SH004520,Customs Hold,2025-06-13,2025-06-14,Kenya - Reillyberg
+D001978,SH004521,Customs Hold,2025-01-29,2025-01-30,Costa Rica - Lake Amyhaven
+D001979,SH004523,Strike,2024-03-23,2024-03-27,Mexico - Deborahport
+D001980,SH004524,Port Congestion,2024-08-21,2024-08-22,Guatemala - Kempshire
+D001981,SH004525,Weather Delay,2023-11-28,2023-11-29,Rwanda - Port Annette
+D001982,SH004526,Strike,2024-01-16,2024-01-19,Ethiopia - Morganville
+D001983,SH004530,Documentation Issue,2023-11-14,2023-11-16,Guatemala - Mcculloughberg
+D001984,SH004533,Port Congestion,2025-11-30,2025-12-03,Tanzania - West Angelbury
+D001985,SH004535,Port Congestion,2024-04-29,2024-04-30,Kenya - Howardmouth
+D001986,SH004537,Carrier Delay,2025-09-09,2025-09-13,Indonesia - New Danielleshire
+D001987,SH004538,Weather Delay,2025-02-26,2025-02-27,Kenya - Port Shari
+D001988,SH004540,Inspection,2023-09-29,2023-10-02,Rwanda - Jamesland
+D001989,SH004547,Inspection,2024-05-30,2024-06-02,Kenya - Rhodesland
+D001990,SH004548,Strike,2024-05-04,2024-05-05,El Salvador - Leemouth
+D001991,SH004552,Weather Delay,2023-03-13,2023-03-16,Brazil - Lake Michaelberg
+D001992,SH004553,Weather Delay,2023-05-29,2023-05-30,Indonesia - Woodstad
+D001993,SH004556,Customs Hold,2024-04-10,2024-04-11,India - West Michaelport
+D001994,SH004557,Customs Hold,2025-12-31,2026-01-01,Vietnam - Sawyerland
+D001995,SH004558,Strike,2025-11-19,2025-11-20,Mexico - Lake Pamela
+D001996,SH004559,Documentation Issue,2024-08-30,2024-09-02,Tanzania - Laraport
+D001997,SH004560,Weather Delay,2024-12-02,2024-12-04,Brazil - Port Jessica
+D001998,SH004561,Port Congestion,2024-03-29,2024-04-02,Guatemala - Chandlerchester
+D001999,SH004563,Inspection,2025-12-26,2025-12-30,Costa Rica - Port Brenda
+D002000,SH004565,Port Congestion,2024-05-20,2024-05-21,Rwanda - East Jaredfort
+D002001,SH004567,Weather Delay,2023-03-31,2023-04-01,Nicaragua - Carlshire
+D002002,SH004571,Documentation Issue,2023-03-22,2023-03-23,Kenya - Davischester
+D002003,SH004580,Inspection,2023-03-03,2023-03-04,Ethiopia - Robertside
+D002004,SH004583,Carrier Delay,2025-07-06,2025-07-07,Guatemala - Pageberg
+D002005,SH004584,Strike,2024-11-21,2024-11-25,Burundi - East Marisa
+D002006,SH004588,Strike,2023-05-25,2023-05-26,Brazil - Angelaton
+D002007,SH004589,Strike,2023-05-16,2023-05-17,Kenya - Maryport
+D002008,SH004591,Strike,2025-03-08,2025-03-10,Brazil - Hansenmouth
+D002009,SH004592,Weather Delay,2025-04-06,2025-04-08,Peru - North Kylie
+D002010,SH004593,Port Congestion,2023-12-07,2023-12-10,Peru - West Kevin
+D002011,SH004594,Port Congestion,2023-01-28,2023-01-30,El Salvador - Martinezport
+D002012,SH004601,Weather Delay,2023-05-21,2023-05-24,Mexico - Whitebury
+D002013,SH004602,Port Congestion,2024-11-14,2024-11-17,Costa Rica - North Kathyfort
+D002014,SH004605,Carrier Delay,2024-02-01,2024-02-03,El Salvador - New Julieshire
+D002015,SH004613,Weather Delay,2024-01-09,2024-01-12,Mexico - Cunninghamview
+D002016,SH004614,Port Congestion,2025-11-06,2025-11-09,Ethiopia - Mccannville
+D002017,SH004617,Carrier Delay,2023-01-30,2023-02-01,Ethiopia - Williamshire
+D002018,SH004618,Strike,2024-08-06,2024-08-08,Mexico - Port Jordanshire
+D002019,SH004621,Weather Delay,2024-12-06,2024-12-08,Colombia - East Luisberg
+D002020,SH004622,Carrier Delay,2023-05-03,2023-05-07,Rwanda - Frankview
+D002021,SH004626,Strike,2023-05-16,2023-05-17,Colombia - Robertstad
+D002022,SH004631,Port Congestion,2023-08-28,2023-08-29,Thailand - West Kellyland
+D002023,SH004633,Port Congestion,2025-10-28,2025-10-30,India - Port Courtney
+D002024,SH004634,Port Congestion,2025-02-14,2025-02-21,Ethiopia - New Karenside
+D002025,SH004635,Inspection,2025-12-10,2025-12-11,Tanzania - Moniqueport
+D002026,SH004637,Carrier Delay,2024-01-23,2024-01-26,Vietnam - Ginastad
+D002027,SH004639,Strike,2023-06-29,2023-06-30,Nicaragua - New Bettyberg
+D002028,SH004645,Weather Delay,2023-04-24,2023-04-25,Peru - East Aprilstad
+D002029,SH004646,Documentation Issue,2023-08-07,2023-08-09,Brazil - Jenkinsburgh
+D002030,SH004647,Inspection,2024-01-18,2024-01-21,Rwanda - East Ericbury
+D002031,SH004648,Customs Hold,2025-01-06,2025-01-08,Vietnam - Port Penny
+D002032,SH004650,Carrier Delay,2025-08-15,2025-08-17,Peru - South Stevenland
+D002033,SH004652,Documentation Issue,2024-05-22,2024-05-23,Thailand - Port Davidtown
+D002034,SH004654,Port Congestion,2025-08-18,2025-08-20,Costa Rica - Baileystad
+D002035,SH004657,Documentation Issue,2024-10-17,2024-10-18,Vietnam - Port Scott
+D002036,SH004658,Weather Delay,2025-08-09,2025-08-11,Kenya - Geraldport
+D002037,SH004659,Customs Hold,2024-04-27,2024-05-01,Mexico - Lake Lisabury
+D002038,SH004662,Documentation Issue,2024-03-05,2024-03-06,Kenya - Port Heather
+D002039,SH004663,Carrier Delay,2025-09-02,2025-09-03,Colombia - West David
+D002040,SH004664,Weather Delay,2023-09-30,2023-10-02,Vietnam - North Roger
+D002041,SH004665,Strike,2025-12-02,2025-12-04,Mexico - North Andrewfort
+D002042,SH004666,Documentation Issue,2023-02-25,2023-02-26,Colombia - Williamsville
+D002043,SH004667,Documentation Issue,2024-01-23,2024-01-25,Peru - Port Donnashire
+D002044,SH004668,Port Congestion,2025-06-02,2025-06-06,Brazil - South Davidview
+D002045,SH004670,Documentation Issue,2024-03-29,2024-04-01,Vietnam - North Kevintown
+D002046,SH004672,Weather Delay,2026-01-26,2026-01-28,Thailand - Port Davidborough
+D002047,SH004673,Inspection,2024-06-30,2024-07-01,Peru - East Ellen
+D002048,SH004674,Documentation Issue,2025-05-24,2025-05-25,Vietnam - North Dustinview
+D002049,SH004676,Weather Delay,2024-09-07,2024-09-09,Burundi - Michaelhaven
+D002050,SH004677,Port Congestion,2024-04-15,2024-04-17,Indonesia - New Ashley
+D002051,SH004678,Inspection,2024-11-04,2024-11-05,Guatemala - Port Belindatown
+D002052,SH004680,Strike,2025-03-19,2025-03-20,Kenya - Lake James
+D002053,SH004682,Carrier Delay,2025-03-31,2025-04-01,El Salvador - Georgeside
+D002054,SH004684,Inspection,2024-12-19,2024-12-21,Indonesia - Lake Coreyborough
+D002055,SH004686,Customs Hold,2025-09-30,2025-10-04,India - Richardsonshire
+D002056,SH004687,Port Congestion,2024-11-10,2024-11-15,Vietnam - South Emily
+D002057,SH004688,Documentation Issue,2024-09-14,2024-09-19,Panama - East Maryfurt
+D002058,SH004689,Customs Hold,2023-08-12,2023-08-16,Tanzania - Lewisbury
+D002059,SH004692,Port Congestion,2023-06-23,2023-06-24,Vietnam - Rodriguezmouth
+D002060,SH004693,Documentation Issue,2024-01-09,2024-01-11,Tanzania - South Danielberg
+D002061,SH004697,Documentation Issue,2026-01-18,2026-01-21,Indonesia - Farmerport
+D002062,SH004700,Carrier Delay,2023-09-21,2023-09-23,Burundi - North Markville
+D002063,SH004702,Strike,2023-09-10,2023-09-12,Colombia - Campbellport
+D002064,SH004703,Customs Hold,2025-06-13,2025-06-14,Vietnam - Perezchester
+D002065,SH004706,Documentation Issue,2024-02-22,2024-02-23,Costa Rica - Tracichester
+D002066,SH004709,Documentation Issue,2024-09-14,2024-09-15,Vietnam - Port Chad
+D002067,SH004712,Carrier Delay,2025-07-07,2025-07-11,Kenya - Crosbystad
+D002068,SH004713,Inspection,2025-12-21,2025-12-22,Guatemala - North Yolanda
+D002069,SH004716,Documentation Issue,2025-10-24,2025-10-25,India - Powersfurt
+D002070,SH004717,Documentation Issue,2025-07-11,2025-07-12,Peru - Millsland
+D002071,SH004718,Customs Hold,2024-12-09,2024-12-10,Brazil - East Ralphshire
+D002072,SH004720,Weather Delay,2023-09-10,2023-09-12,Colombia - Lake Saraburgh
+D002073,SH004725,Port Congestion,2025-11-14,2025-11-15,Kenya - West Theresamouth
+D002074,SH004728,Inspection,2025-06-25,2025-06-26,El Salvador - New Megan
+D002075,SH004730,Inspection,2023-04-28,2023-04-30,Mexico - Martinezchester
+D002076,SH004735,Inspection,2023-03-25,2023-03-27,El Salvador - Ramirezshire
+D002077,SH004736,Port Congestion,2023-01-21,2023-01-22,Ethiopia - Katelynfurt
+D002078,SH004739,Inspection,2023-03-17,2023-03-18,Mexico - Thomasfurt
+D002079,SH004740,Customs Hold,2023-12-09,2023-12-12,Colombia - Dixonberg
+D002080,SH004742,Weather Delay,2026-01-12,2026-01-14,Colombia - Rodriguezview
+D002081,SH004748,Inspection,2025-09-02,2025-09-07,Peru - Crawfordberg
+D002082,SH004749,Inspection,2024-11-25,2024-11-26,Costa Rica - North Joanland
+D002083,SH004751,Port Congestion,2024-08-07,2024-08-08,Rwanda - Gregoryburgh
+D002084,SH004752,Inspection,2023-03-20,2023-03-21,Panama - Jacobsmouth
+D002085,SH004753,Port Congestion,2023-04-13,2023-04-14,Colombia - West Christy
+D002086,SH004760,Inspection,2025-05-06,2025-05-09,Indonesia - Port Charleshaven
+D002087,SH004761,Documentation Issue,2024-10-01,2024-10-02,Vietnam - Sparksborough
+D002088,SH004764,Weather Delay,2025-01-15,2025-01-19,Burundi - Ebonyfort
+D002089,SH004765,Port Congestion,2025-11-23,2025-11-28,Burundi - Amyside
+D002090,SH004768,Customs Hold,2023-08-25,2023-08-26,Peru - Port Anthonychester
+D002091,SH004769,Inspection,2025-05-13,2025-05-14,Costa Rica - South Shannonfurt
+D002092,SH004773,Weather Delay,2023-10-01,2023-10-04,Peru - Stevenston
+D002093,SH004775,Strike,2024-03-25,2024-03-27,Kenya - New Donna
+D002094,SH004777,Customs Hold,2023-02-06,2023-02-07,Peru - Nicoleburgh
+D002095,SH004778,Strike,2023-02-12,2023-02-13,Peru - Jordanport
+D002096,SH004780,Documentation Issue,2025-09-16,2025-09-18,Vietnam - Freemanville
+D002097,SH004781,Strike,2025-07-09,2025-07-10,Kenya - Kellerside
+D002098,SH004783,Documentation Issue,2024-09-04,2024-09-09,Mexico - Alvarezburgh
+D002099,SH004786,Customs Hold,2023-07-14,2023-07-20,Thailand - South Joseshire
+D002100,SH004787,Port Congestion,2024-09-20,2024-09-22,Burundi - Jensenstad
+D002101,SH004788,Customs Hold,2023-12-17,2023-12-18,Peru - Luketown
+D002102,SH004789,Port Congestion,2025-11-21,2025-11-22,Thailand - East Marystad
+D002103,SH004793,Carrier Delay,2023-10-30,2023-11-01,Peru - Port Patriciamouth
+D002104,SH004795,Port Congestion,2023-08-08,2023-08-09,Kenya - Davisstad
+D002105,SH004796,Carrier Delay,2023-03-19,2023-03-20,Costa Rica - Robertton
+D002106,SH004798,Inspection,2026-01-03,2026-01-05,Nicaragua - East Jimmy
+D002107,SH004799,Strike,2023-12-13,2023-12-16,Burundi - Brittanyland
+D002108,SH004803,Weather Delay,2026-01-03,2026-01-05,Ethiopia - Dannyburgh
+D002109,SH004804,Strike,2024-12-12,2024-12-15,Indonesia - New Markmouth
+D002110,SH004805,Customs Hold,2024-01-10,2024-01-12,Burundi - Bradleychester
+D002111,SH004807,Customs Hold,2025-02-13,2025-02-14,Indonesia - Andrewfort
+D002112,SH004810,Carrier Delay,2025-10-28,2025-10-31,Costa Rica - West Nicholasfurt
+D002113,SH004812,Inspection,2025-02-07,2025-02-11,Ethiopia - Ashleyfort
+D002114,SH004813,Documentation Issue,2025-03-03,2025-03-09,Burundi - Lake Emilymouth
+D002115,SH004814,Documentation Issue,2023-03-30,2023-04-03,India - Shawmouth
+D002116,SH004816,Weather Delay,2025-11-21,2025-11-23,Nicaragua - New Kevin
+D002117,SH004819,Port Congestion,2024-12-09,2024-12-10,Brazil - Harrisland
+D002118,SH004821,Port Congestion,2025-01-01,2025-01-03,Ethiopia - West Joseph
+D002119,SH004824,Inspection,2025-01-12,2025-01-18,Ethiopia - Wendyfurt
+D002120,SH004825,Weather Delay,2026-01-10,2026-01-12,Indonesia - New Julia
+D002121,SH004826,Inspection,2024-10-27,2024-10-28,Peru - Lake Meganville
+D002122,SH004827,Strike,2025-12-01,2025-12-02,Thailand - Joshuashire
+D002123,SH004833,Weather Delay,2024-06-09,2024-06-11,Indonesia - Simmonsstad
+D002124,SH004834,Inspection,2023-06-13,2023-06-14,India - Lake Madisonhaven
+D002125,SH004837,Customs Hold,2024-11-10,2024-11-12,Vietnam - Ryanside
+D002126,SH004838,Port Congestion,2023-05-14,2023-05-17,Guatemala - Jamesfurt
+D002127,SH004839,Documentation Issue,2026-01-15,2026-01-17,Rwanda - Colleenmouth
+D002128,SH004842,Weather Delay,2023-03-24,2023-03-25,Costa Rica - North Courtney
+D002129,SH004845,Weather Delay,2025-03-04,2025-03-08,Ethiopia - New Victor
+D002130,SH004847,Documentation Issue,2024-08-04,2024-08-05,Thailand - Adamsside
+D002131,SH004851,Port Congestion,2024-07-18,2024-07-20,Peru - Michaelton
+D002132,SH004853,Customs Hold,2023-11-22,2023-11-28,Peru - West Steven
+D002133,SH004854,Strike,2024-08-21,2024-08-23,Peru - East Julie
+D002134,SH004855,Strike,2025-03-12,2025-03-15,Mexico - Meganchester
+D002135,SH004856,Carrier Delay,2023-05-23,2023-05-25,Tanzania - Michelleland
+D002136,SH004860,Documentation Issue,2025-10-29,2025-11-01,El Salvador - Port Robert
+D002137,SH004864,Strike,2024-05-02,2024-05-03,Brazil - Debbieview
+D002138,SH004865,Customs Hold,2025-10-18,2025-10-22,Brazil - South John
+D002139,SH004866,Strike,2025-08-12,2025-08-13,Nicaragua - East Anthony
+D002140,SH004870,Documentation Issue,2023-08-19,2023-08-20,Ethiopia - Stevenside
+D002141,SH004871,Carrier Delay,2024-06-24,2024-06-26,Vietnam - Hendersonton
+D002142,SH004872,Documentation Issue,2024-09-25,2024-09-26,Peru - East Joseph
+D002143,SH004873,Weather Delay,2025-11-23,2025-11-26,Ethiopia - West Kristineview
+D002144,SH004875,Inspection,2024-06-04,2024-06-05,Peru - Lake Melissa
+D002145,SH004876,Port Congestion,2024-05-23,2024-05-24,Indonesia - Caseyton
+D002146,SH004878,Customs Hold,2023-02-12,2023-02-15,El Salvador - West Carolynland
+D002147,SH004879,Strike,2024-07-16,2024-07-18,Costa Rica - Mosleyland
+D002148,SH004880,Carrier Delay,2024-04-28,2024-04-29,Costa Rica - Hahnberg
+D002149,SH004881,Port Congestion,2023-12-24,2023-12-28,Mexico - North Ashley
+D002150,SH004882,Inspection,2025-06-04,2025-06-05,Peru - New Elizabethshire
+D002151,SH004883,Documentation Issue,2023-02-16,2023-02-17,Costa Rica - Tylerland
+D002152,SH004884,Documentation Issue,2024-03-21,2024-03-23,Costa Rica - New David
+D002153,SH004890,Strike,2024-06-06,2024-06-07,Burundi - Markshire
+D002154,SH004894,Carrier Delay,2024-07-18,2024-07-19,Rwanda - Shafferbury
+D002155,SH004895,Strike,2023-06-20,2023-06-21,Peru - Robinsonville
+D002156,SH004897,Strike,2023-02-19,2023-02-20,Vietnam - East Tara
+D002157,SH004898,Strike,2024-01-19,2024-01-21,Rwanda - Ortizshire
+D002158,SH004899,Port Congestion,2025-09-20,2025-09-23,Ethiopia - South Amandaville
+D002159,SH004905,Documentation Issue,2024-12-22,2024-12-25,Rwanda - Amyfort
+D002160,SH004907,Documentation Issue,2023-04-03,2023-04-09,Peru - West Natasha
+D002161,SH004910,Weather Delay,2024-10-23,2024-10-25,Brazil - West Thomas
+D002162,SH004911,Inspection,2024-05-19,2024-05-20,Panama - Loritown
+D002163,SH004912,Inspection,2023-12-16,2023-12-17,Vietnam - Port Joditon
+D002164,SH004913,Weather Delay,2024-07-12,2024-07-15,Costa Rica - West Angela
+D002165,SH004914,Strike,2024-10-18,2024-10-20,Brazil - Daniellestad
+D002166,SH004917,Documentation Issue,2025-07-31,2025-08-04,Mexico - New Michellemouth
+D002167,SH004918,Documentation Issue,2023-10-13,2023-10-14,Thailand - Smithfurt
+D002168,SH004923,Port Congestion,2024-07-15,2024-07-16,Guatemala - Kevinbury
+D002169,SH004924,Inspection,2023-02-27,2023-03-03,Rwanda - Jasonburgh
+D002170,SH004926,Documentation Issue,2024-07-17,2024-07-18,Costa Rica - Welchchester
+D002171,SH004928,Documentation Issue,2024-12-23,2024-12-25,Indonesia - West Michellefort
+D002172,SH004929,Documentation Issue,2023-10-07,2023-10-08,Brazil - Mclaughlinmouth
+D002173,SH004930,Strike,2023-05-17,2023-05-20,Brazil - Mcdowellville
+D002174,SH004931,Customs Hold,2025-06-05,2025-06-08,Costa Rica - Lake Jose
+D002175,SH004935,Documentation Issue,2025-06-17,2025-06-18,Ethiopia - West Robertside
+D002176,SH004937,Customs Hold,2025-03-26,2025-03-28,Vietnam - Shawntown
+D002177,SH004938,Port Congestion,2024-03-28,2024-03-29,Brazil - Lake Darlenemouth
+D002178,SH004939,Customs Hold,2023-02-27,2023-02-28,Mexico - North Richard
+D002179,SH004940,Port Congestion,2024-09-01,2024-09-02,Thailand - Leeland
+D002180,SH004943,Customs Hold,2025-06-14,2025-06-15,Guatemala - East Johnberg
+D002181,SH004944,Carrier Delay,2024-05-11,2024-05-12,Tanzania - Sparksmouth
+D002182,SH004947,Customs Hold,2025-10-18,2025-10-20,Vietnam - Mendozaberg
+D002183,SH004953,Documentation Issue,2025-11-26,2025-12-01,Ethiopia - Glennshire
+D002184,SH004955,Weather Delay,2023-08-07,2023-08-11,Nicaragua - Laurenborough
+D002185,SH004961,Weather Delay,2024-02-23,2024-02-27,Tanzania - South Michaelfurt
+D002186,SH004964,Weather Delay,2023-12-03,2023-12-05,Mexico - Duffyshire
+D002187,SH004967,Port Congestion,2023-07-14,2023-07-19,Thailand - North Stacy
+D002188,SH004968,Documentation Issue,2025-01-03,2025-01-05,Tanzania - North Terri
+D002189,SH004969,Inspection,2023-05-12,2023-05-13,Panama - West Jacqueline
+D002190,SH004972,Strike,2023-06-05,2023-06-06,Thailand - North Richard
+D002191,SH004974,Weather Delay,2023-09-18,2023-09-21,Kenya - Burkeberg
+D002192,SH004979,Documentation Issue,2025-07-12,2025-07-13,Ethiopia - West Georgeshire
+D002193,SH004980,Customs Hold,2023-04-08,2023-04-10,Peru - North Jenniferchester
+D002194,SH004981,Documentation Issue,2023-01-24,2023-01-25,Burundi - Wilcoxfort
+D002195,SH004986,Documentation Issue,2025-01-23,2025-01-25,Nicaragua - East Jenniferborough
+D002196,SH004991,Strike,2024-12-19,2024-12-25,Costa Rica - Keithfort
+D002197,SH004995,Weather Delay,2025-04-10,2025-04-11,Ethiopia - Andersonborough
+D002198,SH004996,Documentation Issue,2024-10-22,2024-10-23,Panama - Port Justin
+D002199,SH004997,Port Congestion,2024-12-24,2024-12-25,Costa Rica - South Henry
+D002200,SH004998,Customs Hold,2024-06-09,2024-06-12,Vietnam - North Kelly
+D002201,SH005000,Inspection,2024-08-12,2024-08-14,Tanzania - Joemouth

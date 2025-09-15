@@ -1,0 +1,13 @@
+product_id,product_name,bean_type,storage_condition,avg_shelf_life_days
+PET-YRG,Ethiopian Yirgacheffe,Arabica,"cool, dry warehouse",120
+PCO-SUP,Colombian Supremo,Arabica,temperature-controlled facility,150
+PBR-SAN,Brazil Santos,Arabica,"cool, dry warehouse",180
+PVN-ROB,Vietnamese Robusta,Robusta,"cool, dry warehouse",90
+PKE-AA,Kenyan AA,Arabica,temperature-controlled facility,140
+PGT-ANT,Guatemalan Antigua,Arabica,"cool, dry warehouse",160
+PID-MAN,Sumatra Mandheling,Arabica,temperature-controlled facility,100
+PPE-CHA,Peruvian Chanchamayo,Arabica,"cool, dry warehouse",130
+PMX-OAX,Mexican Oaxaca,Arabica,"cool, dry warehouse",110
+PHN-CAT,Honduran Catuai,Arabica,temperature-controlled facility,125
+PTZ-PEA,Tanzanian Peaberry,Arabica,"cool, dry warehouse",95
+PIN-ROB,Indian Robusta,Robusta,"cool, dry warehouse",80

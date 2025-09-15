@@ -1,0 +1,41 @@
+supplier_id,supplier_name,country_of_origin,reliability_score,avg_lead_time_days
+S001,"Rodriguez, Figueroa and Sanchez Farm",Vietnam,0.879,28
+S002,Doyle Ltd Farm,Ethiopia,0.835,26
+S003,"Mcclain, Miller and Henderson Farm",Mexico,0.81,12
+S004,Davis and Sons Farm,Peru,0.725,10
+S005,"Guzman, Hoffman and Baldwin Farm",Peru,0.906,20
+S006,"Gardner, Robinson and Lawrence Farm",Kenya,0.792,16
+S007,Blake and Sons Farm,Vietnam,0.854,29
+S008,"Henderson, Ramirez and Lewis Farm",Rwanda,0.832,22
+S009,Garcia-James Farm,Brazil,0.937,24
+S010,Abbott-Munoz Farm,Burundi,0.909,10
+S011,Blair PLC Farm,Costa Rica,0.782,13
+S012,Dudley Group Farm,Colombia,0.812,25
+S013,Arnold Ltd Farm,Ethiopia,0.846,17
+S014,"Mcclure, Ward and Lee Farm",Brazil,0.788,14
+S015,Williams and Sons Farm,Indonesia,0.801,32
+S016,Galloway-Wyatt Farm,Peru,0.757,14
+S017,James Group Farm,El Salvador,0.876,11
+S018,"Flowers, Martin and Kelly Farm",Thailand,0.903,35
+S019,"Adams, Zuniga and Wong Farm",Ethiopia,0.859,25
+S020,"Reid, Ferguson and Sanchez Farm",Rwanda,0.798,21
+S021,Gray-Mayo Farm,Indonesia,0.852,32
+S022,"Watts, Robinson and Nguyen Farm",Rwanda,0.947,22
+S023,Perez Inc Farm,Costa Rica,0.889,19
+S024,Morales-Jones Farm,Peru,0.864,9
+S025,"Walter, Edwards and Rios Farm",Nicaragua,0.739,11
+S026,Wilkerson-Day Farm,Burundi,0.85,19
+S027,Baker and Sons Farm,Mexico,0.855,17
+S028,"Hoffman, Baker and Richards Farm",Ethiopia,0.861,20
+S029,"Ross, Robinson and Bright Farm",Guatemala,0.856,5
+S030,"Snyder, Campos and Callahan Farm",Costa Rica,0.832,8
+S031,Burton Ltd Farm,Tanzania,0.849,24
+S032,Carlson-Cruz Farm,Mexico,0.732,22
+S033,"Ferrell, Rice and Maddox Farm",Kenya,0.826,23
+S034,Frazier Inc Farm,Indonesia,0.835,39
+S035,"Dyer, Potter and Mack Farm",Tanzania,0.899,31
+S036,Rodriguez-Graham Farm,Vietnam,0.835,22
+S037,Smith-Bowen Farm,Brazil,0.916,24
+S038,"Baker, Mason and White Farm",Panama,0.935,8
+S039,Harrell LLC Farm,Vietnam,0.837,30
+S040,"Romero, Gonzalez and Brooks Farm",India,0.933,29
